@@ -1,0 +1,16 @@
+## Generating a type-safe model
+
+When generating type-safe models, codes will be generated based on your `DataStoreModel` (i.e `DataStore`) from `HelloWorld.Model` project.
+
+_**Note:** It is necessary to always rebuild the `HelloWorld.Generated` project first before running the custom tool._
+
+1. On the `HelloWorld.Model`, right-click the file `Generate.tt` and select **Run Custom Tool**. 
+
+![Run Custom Tool](https://raw.githubusercontent.com/j-prox/hello-world/master/11-RunCustomTool.png)
+
+2. After running the custom tool, on the `HelloWorld.Generated` project, expand the folders to see the generated files.
+
+![Generated Files](https://raw.githubusercontent.com/j-prox/hello-world/master/12-GeneratedFiles.png)
+
+You've successfully generated the type-safe models for blueprint41 entities.
+You haven't created a new instance of blueprint41 entity, next step will guide you on how to create a new instance of blueprint41 entity, persisting and querying it.
