@@ -1,0 +1,67 @@
+## Blueprint41 CRUD
+
+The following steps will guide you on how to create a new instance of the `Greeting` entity, read, update and delete it.
+
+### Setup the database connection and the datastore model 
+
+Before your application can access the database using Blueprint41, we need to let it know where the database is, and what model of data that is stored in it.
+
+1. On the `HelloWorld` project, select the file `Program.cs`. Then include the following namespaces:
+
+![using Namespaces](https://raw.githubusercontent.com/j-prox/hello-world/master/13-UsingNamespaces.png)
+
+2. Setup the database connection, specify the database server and its authentication credentials.
+
+![Setup DB Connection](https://raw.githubusercontent.com/j-prox/hello-world/master/14-SetupDBConnection.png)
+
+3. Create an instance of your datastore model `DataStore` and perform a database upgrade.
+
+![Datastore Upgrade](https://raw.githubusercontent.com/j-prox/hello-world/master/15-DataStoreModel-Upgrade.png)
+
+### Creating `Greeting` record
+
+1. Create the static method `CreateGreetings`. In the method, create a transaction and instantiate new objects for the `Greeting` entity. Then call the `CreateGreetings` method in the `Main` method.
+
+![GreetingInstance](https://raw.githubusercontent.com/j-prox/hello-world/master/16-CreateGreetings.png)
+
+_**Important:** Always commit the transaction to persist the objects created._
+
+2.  Run the **"HelloWorld"** application. Select **Debug > Start Debugging** or you can press **F5**.
+
+You have successfully created 2 records of the `Greeting` entity.
+
+**Note:** _After creating the records, in the `Main` method, comment the line where the method `CreateGreetings` is called so that it won't create new records._
+
+### Reading all `Greeting` records
+
+1. To display the `Greeting` records with its properties `GreetMessage` and `PersonName`, 
+create the static method `GetAllGreetings`. In the method, create a transaction and use the `Greeting.GetAll()`
+method to get all `Greeting` records. In the `Main` method, call the `GetAllGreetings` method after the `CreateGreetings` method and perform the `Console.Read` method so that you can see the message in the console.
+
+![DisplayGreeting](https://raw.githubusercontent.com/j-prox/hello-world/master/17-ReadAllGreetings.png)
+
+2. Press **F5** to run the **"HelloWorld"** application.
+
+![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/18-DisplayToConsole.png)
+
+### Updating a `Greeting` record
+
+1. To update a `Greeting` record, create the static method `UpdateGreeting`. In the method, create a transaction and get the `Greeting` record by calling the `Greeting.LoadByPersonName(string)` method and set personName parameter value to "Neo". Update the property `greeting.GreetMessage`. In the `Main` method, call the `UpdateGreetings` method after the `CreateGreetings` method and before the `ReadAllGreetingsMethod` method.
+
+![UpdateRecord](https://raw.githubusercontent.com/j-prox/hello-world/master/19-UpdateGreeting.png)
+
+2. Press **F5** to run the **"HelloWorld"** application.
+
+![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/20-DisplayToConsole-Update.png)
+
+**Note:** _After updating the record, in the `Main` method, comment the line where the method `UpdateGreetings` is called._
+
+### Deleting a `Greeting` record
+
+1. To delete the last `Greeting` record, create the static method `DeleteGreeting`. In the method, create a transaction and get the `Greeting` record by calling the `Greeting.LoadByPersonName(string)` method and set personName parameter value to "Morpheus". After getting the record, use the method `greeting.Delete()` to delete this record. In the `Main` method, call the `DeleteGreeting` method after the `UpdateGreetings` method and before the `ReadAllGreetingsMethod` method. 
+
+![UpdateRecord](https://raw.githubusercontent.com/j-prox/hello-world/master/21-DeleteGreeting.png)
+
+2. Press **F5** to run the **"HelloWorld"** application.
+
+![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/22-DisplayToConsole-Delete.png)
