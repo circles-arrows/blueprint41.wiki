@@ -45,7 +45,7 @@ create the static method `GetAllGreetings`. Then in the method, create a transac
 
 ![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/18-DisplayToConsole.png)
 
-After you've successfully displayed all the `Greeting` records. Next steps will guide you on how to update your `Greeting` records.
+You've successfully displayed all the `Greeting` records. Next steps will guide you on how to update your `Greeting` records.
 
 ### Updating a `Greeting` record
 
