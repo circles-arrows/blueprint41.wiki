@@ -6,7 +6,7 @@ The following steps will guide you on how to create, read, update and delete an 
 
 Before your application can access the database using Blueprint41, we need to let it know where the database is, and what model of data that is stored in it.
 
-1. On the `HelloWorld` project, select the file `Program.cs`. Then include the following namespaces:
+1. On the `HelloWorld` project, select the file `Program.cs`, then include the following namespaces:
 
 ![using Namespaces](https://raw.githubusercontent.com/j-prox/hello-world/master/13-UsingNamespaces.png)
 
@@ -85,6 +85,6 @@ After you've successfully displayed all the `Greeting` records. Next steps will 
 
 ![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/22-DisplayToConsole-Delete.png)
 
-You've successfully created, read, updated and deleted a `Greeting` record. Next topic, we will change the way on how we get the `Greeting` records by using [Blueprint41 query](#).
+You've successfully created, read, updated and deleted a `Greeting` record. Next topic, we will change the way on how we get the `Greeting` records by using [Blueprint41 query](https://github.com/xirqlz/blueprint41/wiki/Blueprint41-Query).
 
-### **Next :** [Blueprint41 Query](#)
+### **Next :** [Blueprint41 Query](https://github.com/xirqlz/blueprint41/wiki/Blueprint41-Query)
