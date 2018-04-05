@@ -18,7 +18,7 @@ Start by creating the `Greeting` entity in the `HelloWorld.Model` project.
 
 ![Define Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/10-GreetingEntity-Definition.png)
 
-The `Entities.New(string)` method will create the new entity `Greeting`. It accepts the parameter as type string for its entity name.
+The `Entities.New(string)` method will create the entity `Greeting` and accepts a parameter as type string for its entity name.
 
 The `AddProperty(string, type, boolean)` method accepts parameters for the property name, property type, and boolean for allowing null values or not.
 
