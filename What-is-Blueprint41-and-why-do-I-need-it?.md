@@ -1,5 +1,5 @@
 # Who should use Blueprint41?
-- You a DOT NET developer
+- You are a DOT NET developer
 - You want to write an application that uses Neo4j
 
 # Why should I use Blueprint41?
