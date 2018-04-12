@@ -1,3 +1,20 @@
+# Who should use Blueprint41?
+- You a DOT NET developer
+- You want to write an application that uses Neo4j
+
+# Why should I use Blueprint41?
+- It will map your graph to objects, just like an ORM
+- No need for any hard coded magic strings, full type safety and full intellisense
+- Refactor your data/database directly from C# without using Cypher queries
+- Write your data model only once, and let Blueprint41 keep your data objects and database content in sync
+- Support for CRUD manipulations and optimized queries for reading (CQRS)
+- Out of the box support for event handling
+
+# Why is it called Blueprint41?
+- Neo (from the Matrix) is also called "the One".
+- A database schema is the blueprint of a data model.
+
+
 # Blueprint41
 An Object Graph Mapper for CSharp and Neo4j. 
 
