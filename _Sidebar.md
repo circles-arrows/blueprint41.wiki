@@ -11,5 +11,5 @@
       * [Update](https://github.com/xirqlz/blueprint41/wiki/Blueprint41-CRUD#updating-a-greeting-record)
       * [Delete](https://github.com/xirqlz/blueprint41/wiki/Blueprint41-CRUD#deleting-a-greeting-record)
   * [Blueprint41 Query](https://github.com/xirqlz/blueprint41/wiki/Blueprint41-Query)
-
+  * [Refactoring Model](https://github.com/xirqlz/blueprint41/wiki/Refactoring-Model)
 
