@@ -1,4 +1,4 @@
-* [What is Blueprint41 and why do I need it?](https://github.com/xirqlz/blueprint41/wiki/What-is-Blueprint41-and-why-do-I-need-it%3F)
+* [What is Blueprint41 and why do I need it?](https://github.com/xirqlz/blueprint41/wiki)
 * [Getting Started](https://github.com/xirqlz/blueprint41/wiki/Getting-Started)
   * [Create a Hello World project](https://github.com/xirqlz/blueprint41/wiki/Hello-World)
   * [Create an Entity](https://github.com/xirqlz/blueprint41/wiki/Creating-Entity)
