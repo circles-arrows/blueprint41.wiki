@@ -6,6 +6,10 @@ Start by creating the `Greeting` entity in the `HelloWorld.Model` project.
 
 1. On the `HelloWorld.Model` project, select the file `Datastore.cs`. Declare a property for the `Greeting` entity.
 
+```csharp
+    public Entity Greeting { get; private set; }
+```
+
 ![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/08-GreetingEntity-Property.png)
 
 **Note:** Removed the line of codes that will throw `NotImplementedException`.
@@ -15,6 +19,14 @@ Start by creating the `Greeting` entity in the `HelloWorld.Model` project.
 ![Functional ID](https://raw.githubusercontent.com/j-prox/hello-world/master/09-Functional-ID.png)
 
 3. Defining the `Greeting` entity. In the `Initial` method, add new properties `GreetMessage`, `PersonName` and `Uid` of type `string` and set `Uid` as key. Use the `FunctionalIds.Default` for the `Greeting` entity.
+
+```csharp
+    Greeting = Entities.New("Greeting", FunctionalIds.Default)
+                  .AddProperty("GreetMessage", typeof(string), false)
+                  .AddProperty("PersonName", typeof(string), false)
+                  .AddProperty("Uid", typeof(string), false, IndexType.Unique)
+                  .SetKey("Uid", true);
+```
 
 ![Define Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/10-GreetingEntity-Definition.png)
 
