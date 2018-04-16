@@ -1,5 +1,7 @@
 # Get started with Blueprint41
-Install [Blueprint41 extension](https://github.com/j-prox/hello-world/blob/master/Blueprint41ProjectTemplate.vsix?raw=true) for project template in Visual Studio 2017
+Install and [configure](https://github.com/xirqlz/blueprint41/wiki/Extension-and-Plugins#blueprint41-visual-studio-extension) the [Blueprint41 extension](https://github.com/j-prox/hello-world/blob/master/Blueprint41ProjectTemplate.vsix?raw=true) for project template in Visual Studio 2017.
+
+Download the Neo4j [plugins](https://github.com/xirqlz/blueprint41/wiki/Extension-and-Plugins#neo4j-plugins) required for Blueprint41.
 
 You can get started using Blueprint41 by following these step-by-step tutorials.
 
