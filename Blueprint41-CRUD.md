@@ -8,15 +8,15 @@ Before your application can access the database using Blueprint41, we need to le
 
 1. On the `HelloWorld` project, select the file `Program.cs`, then include the following namespaces:
 
-![using Namespaces](https://raw.githubusercontent.com/j-prox/hello-world/master/13-UsingNamespaces.png)
+![using Namespaces](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/CRUD-01.png)
 
 2. Setup the database connection, specify the database server and its authentication credentials.
 
-![Setup DB Connection](https://raw.githubusercontent.com/j-prox/hello-world/master/14-SetupDBConnection.png)
+![Setup DB Connection](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/CRUD-02.png)
 
 3. Create an instance of your datastore model `DataStore` and call the `Execute` method to perform a database upgrade if it exists or creates the database if it's not.
 
-![Datastore Upgrade](https://raw.githubusercontent.com/j-prox/hello-world/master/15-DataStoreModel-Upgrade.png)
+![Datastore Upgrade](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/CRUD-03.png)
 
 You've successfully set up your database and the database model. Next, we will create data for the `Greeting` entity.
 
@@ -24,13 +24,13 @@ You've successfully set up your database and the database model. Next, we will c
 
 1. Create a static method `CreateGreetings`. In the method, create a transaction and instantiate the new objects for the `Greeting` entity.
 
-![GreetingInstance](https://raw.githubusercontent.com/j-prox/hello-world/master/16-CreateGreetings-Method.png)
+![GreetingInstance](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/CRUD-04.png)
 
 _**Important:** Always commit the transaction to persist the objects created._
 
 2. In the `Main` method, call the `CreateGreetings` method.
 
-![GreetingInstance](https://raw.githubusercontent.com/j-prox/hello-world/master/16-CreateGreetings-Main.png)
+![GreetingInstance](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/CRUD-05.png)
 
 3.  Run the **"HelloWorld"** application. Select **Debug > Start Debugging** or you can press **F5**.
 
@@ -43,15 +43,15 @@ You have successfully created 2 records of the `Greeting` entity.
 1. To display the `Greeting` records with its properties `GreetMessage` and `PersonName`, 
 create the static method `GetAllGreetings`. Then in the method, create a transaction and use the `Greeting.GetAll()` method to get all `Greeting` records. 
 
-![DisplayGreeting](https://raw.githubusercontent.com/j-prox/hello-world/master/17-ReadAllGreetings-Method.png)
+![DisplayGreeting](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/CRUD-06.png)
 
 2. In the `Main` method, call the `GetAllGreetings` method after the `CreateGreetings` method and perform the `Console.Read` method so that you can see the message in the console.
 
-![DisplayGreeting](https://raw.githubusercontent.com/j-prox/hello-world/master/17-ReadAllGreetings-Main.png)
+![DisplayGreeting](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/CRUD-07.png)
 
 3. Press **F5** to run the **"HelloWorld"** application.
 
-![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/18-DisplayToConsole.png)
+![RunApplication](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/CRUD-08.png)
 
 After you've successfully displayed all the `Greeting` records. Next steps will guide you on how to update your `Greeting` records.
 
@@ -59,15 +59,15 @@ After you've successfully displayed all the `Greeting` records. Next steps will 
 
 1. To update a `Greeting` record, create the static method `UpdateGreeting`. In the method, create a transaction and get the `Greeting` record by calling the `Greeting.LoadByPersonName(string)` method and set personName parameter value to `"Neo"`. Change the value of the property `greeting.GreetMessage` to `"Hello World! I'm {0}."`. 
 
-![UpdateRecord](https://raw.githubusercontent.com/j-prox/hello-world/master/19-UpdateGreeting-Method.png)
+![UpdateRecord](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/CRUD-09.png)
 
 2. In the `Main` method, call the `UpdateGreetings` method after the `CreateGreetings` method and before the `ReadAllGreetingsMethod` method.
 
-![DisplayGreeting](https://raw.githubusercontent.com/j-prox/hello-world/master/19-UpdateGreeting-Main.png)
+![DisplayGreeting](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/CRUD-10.png)
 
 3. Press **F5** to run the **"HelloWorld"** application.
 
-![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/20-DisplayToConsole-Update.png)
+![RunApplication](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/CRUD-11.png)
 
 **Note:** _After updating the record, in the `Main` method, comment the line where the method `UpdateGreetings` is called._
 
@@ -75,15 +75,15 @@ After you've successfully displayed all the `Greeting` records. Next steps will 
 
 1. To delete the last `Greeting` record, create the static method `DeleteGreeting`. In the method, create a transaction and get the `Greeting` record by calling the `Greeting.LoadByPersonName(string)` method and set personName parameter value to `"Morpheus"`. After getting the record, use the method `greeting.Delete()` to delete this record.
 
-![UpdateRecord](https://raw.githubusercontent.com/j-prox/hello-world/master/21-DeleteGreeting-Method.png)
+![UpdateRecord](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/CRUD-12.png)
 
 2. In the `Main` method, call the `DeleteGreeting` method after the `UpdateGreetings` method and before the `ReadAllGreetingsMethod` method. 
 
-![DisplayGreeting](https://raw.githubusercontent.com/j-prox/hello-world/master/21-DeleteGreeting-Main.png)
+![DisplayGreeting](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/CRUD-13.png)
 
 3. Press **F5** to run the **"HelloWorld"** application.
 
-![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/22-DisplayToConsole-Delete.png)
+![RunApplication](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/CRUD-14.png)
 
 You've successfully created, read, updated and deleted a `Greeting` record. Next topic, we will change the way on how we get the `Greeting` records by using [Blueprint41 query](https://github.com/xirqlz/blueprint41/wiki/Blueprint41-Query).
 
