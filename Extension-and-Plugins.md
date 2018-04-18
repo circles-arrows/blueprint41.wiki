@@ -11,15 +11,15 @@ You can download Blueprint41 visual studio extension [here](https://github.com/j
 
 1. Installing Blueprint41 visual studio extension.
 
-![01-Blueprint41-VSIX](https://raw.githubusercontent.com/j-prox/hello-world/master/01-Blueprint41-VSIX.png)
+![Blueprint41 VSIX](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Extensions-Plugins-01.png)
 
 2. Updating configuration for Visual Studio.
 
-![01-Blueprint41-VSIX](https://raw.githubusercontent.com/j-prox/hello-world/master/02-Blueprint41-VSIX.png)
+![Blueprint41 VSIX](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Extensions-Plugins-02.png)
 
 3. Installation Complete.
 
-![01-Blueprint41-VSIX](https://raw.githubusercontent.com/j-prox/hello-world/master/03-Blueprint41-VSIX.png)
+![01-Blueprint41-VSIX](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Extensions-Plugins-03.png)
 
 ***
 
@@ -32,7 +32,7 @@ Here are the required Neo4j plugins  for Blueprint41:
 
 ### Installation
 
-* Download Blueprint41 plugin [here](https://github.com/j-prox/hello-world/blob/master/blueprint41-1.0.1.jar).
+* Download Blueprint41 plugin [here](https://github.com/xirqlz/functionalid/blob/master/blueprint41-1.0.1.jar?raw=true).
 * Download APOC plugin [here](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#_download_latest_release).
 
 1. After you've downloaded the plugins, stop the neo4j service.
