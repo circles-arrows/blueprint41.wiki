@@ -6,18 +6,17 @@ Start by creating the `Greeting` entity in the `HelloWorld.Model` project.
 
 1. On the `HelloWorld.Model` project, select the file `Datastore.cs`. Declare a property for the `Greeting` entity.
 
-
-![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/08-GreetingEntity-Property.png)
+![Declare Entity](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Create-Entity-01.png)
 
 **Note:** Removed the line of codes that will throw `NotImplementedException`.
 
 2. Creating `FunctionalId` for the `Greeting` entity. Functional Id's can be generated via a procedure on Neo4j (version 3+). The database is used to persist the Functional Id state. For more details, see [Functional ID](https://github.com/xirqlz/functionalid/blob/master/README.md).
 
-![Functional ID](https://raw.githubusercontent.com/j-prox/hello-world/master/09-Functional-ID.png)
+![Functional ID](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Create-Entity-02.png)
 
 3. Defining the `Greeting` entity. In the `Initial` method, add new properties `GreetMessage`, `PersonName` and `Uid` of type `string` and set `Uid` as key. Use the `FunctionalIds.Default` for the `Greeting` entity.
 
-![Define Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/10-GreetingEntity-Definition.png)
+![Define Entity](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Create-Entity-03.png)
 
 The `Entities.New(string)` method will create the entity `Greeting` and accepts a parameter as type string for its entity name.
 
