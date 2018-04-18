@@ -10,3 +10,4 @@ You can get started using Blueprint41 by following these step-by-step tutorials.
 * [Generating type-safe model by running T4 custom tool](https://github.com/xirqlz/blueprint41/wiki/Generating-Type-Safe-Model)
 * [CRUD](https://github.com/xirqlz/blueprint41/wiki/Blueprint41-CRUD)
 * [Blueprint41 Query](https://github.com/xirqlz/blueprint41/wiki/Blueprint41-Query)
+* [Refactoring Model](https://github.com/xirqlz/blueprint41/wiki/Refactoring-Model)
