@@ -7,7 +7,7 @@
 	
 ### Installation
 
-You can download Blueprint41 visual studio extension [here](https://github.com/j-prox/hello-world/blob/master/Blueprint41ProjectTemplate.vsix?raw=true).
+You can download Blueprint41 visual studio extension [here](https://marketplace.visualstudio.com/items?itemName=Xirqlz.Blueprint41).
 
 1. Installing Blueprint41 visual studio extension.
 
