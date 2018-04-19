@@ -4,7 +4,7 @@ This topic contains a step-by-step introduction to building a simple C# .NET con
 ## Prerequisites
 * Install [Neo4j](https://neo4j.com) server on your machine.
 * Download the Neo4j [plugins](https://github.com/xirqlz/blueprint41/wiki/Extension-and-Plugins#neo4j-plugins).
-* Install the [Blueprint41 extension](https://github.com/j-prox/hello-world/blob/master/Blueprint41ProjectTemplate.vsix?raw=true) for Visual Studio project template.
+* Install the [Blueprint41 extension](https://marketplace.visualstudio.com/items?itemName=Xirqlz.Blueprint41) for Visual Studio project template.
 
 ## A simple Hello World application
 Begin by creating a "Hello World" project solution. Follow these steps:
