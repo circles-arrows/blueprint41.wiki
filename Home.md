@@ -1,3 +1,5 @@
+### What is Blueprint41?
+
 An Object Graph Mapper for CSharp and Neo4j. 
 
 It has support for defining the object model as a schema. 
