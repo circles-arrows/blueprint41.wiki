@@ -1,6 +1,6 @@
 ## What is a Model and Entity?
 
-Before we begin, there are some terms that we need to know. 
+Before we begin, there are some terms that we need to explain. 
 
 A **Model** represents the future desired database schema.
 
