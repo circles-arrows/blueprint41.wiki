@@ -2,7 +2,7 @@
 
 Before installing Graph Modeller tool, we need to install the **[Microsoft .NET framework](https://www.microsoft.com/en-us/download/details.aspx?id=30653)** first at least **.NET 4.7.1**.
 
-Then, [download](https://www.blueprint41.com/download/Blueprint41ModellerSetup.exe)  and install Graph Modeller to get started.
+[Download](https://www.blueprint41.com/download/Blueprint41ModellerSetup.exe)  and install Graph Modeller to get started.
 
 You can start by defining the **Main Model** by following these step-by-step tutorials.
 
