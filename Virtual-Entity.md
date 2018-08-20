@@ -36,4 +36,4 @@ You have successfully created a **Virtual** entity type and used it as a base en
 
 Let's proceed on creating the entity relationships.
 
-### Next : [Creating Relationships](https://github.com/xirqlz/blueprint41/wiki/Creating-Relationships)
+### Next : [Creating Relationships](https://github.com/xirqlz/blueprint41/wiki/Entity-Relationships)
