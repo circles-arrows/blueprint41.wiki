@@ -22,6 +22,6 @@ You can now see in the properties pane that **"Facebook"**, **"Twitter"** and **
 
 ![Inherits Properties](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/25-GraphModeller.png)
 
-You have successfully created an **Abstract** entity type and used it as base entity of the other entities. Next, we'll create another type of abstract entity which is the [virtual](https://github.com/xirqlz/blueprint41/wiki/Virtual-Entity) entity type.
+You have successfully created an **Abstract** entity type and used it as a base entity of the other entities. Next, we'll create another type of abstract entity which is the [virtual](https://github.com/xirqlz/blueprint41/wiki/Virtual-Entity) entity type.
 
 ### Next : [Creating Virtual Entity](https://github.com/xirqlz/blueprint41/wiki/Virtual-Entity)
