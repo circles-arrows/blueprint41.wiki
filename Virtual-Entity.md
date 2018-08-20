@@ -10,7 +10,7 @@
 
 ![Set Virtual Entity](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/27-GraphModeller.png)
 
-As you've noticed, the **Abstract** entity is automatically checked. This is because **Virtual** entity is also an **Abstract** entity type.
+As you've noticed, the **Abstract** entity is automatically checked. This is because the**Virtual** entity is also an **Abstract** entity type.
 
 3. Set the base entity for **“Person”**, **“Title”**, **“Greeting”** and **"SocialMedia"**. Go to properties pane, select the **"BaseEntity"** for their base entity.
 
@@ -34,6 +34,6 @@ You can continue deleting the **"Uid"** property for the **“Title”**, **“G
 
 You have successfully created a **Virtual** entity type and used it as a base entity of the other entities. 
 
-Let's proceed on creating the entity relationships.
+Let's look at how the creation of entity relationships works.
 
 ### Next : [Creating Relationships](https://github.com/xirqlz/blueprint41/wiki/Entity-Relationships)
