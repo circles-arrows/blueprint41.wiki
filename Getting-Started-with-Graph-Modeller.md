@@ -1,4 +1,4 @@
-# Getting Started with Graph Modeller
+# Getting Started
 
 Before installing Graph Modeller tool, we need to install the **[Microsoft .NET framework](https://www.microsoft.com/en-us/download/details.aspx?id=30653)** first at least **.NET 4.7.1**.
 
