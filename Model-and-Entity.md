@@ -21,4 +21,4 @@ An **Entity** represents an object type that can be added in your model.
 
 Now, we are ready to get started on graph modeller.
 
-### Next : [Getting Started](https://github.com/xirqlz/blueprint41/wiki/Getting-Started-on-Graph-Modeller)
+### Next : [Getting Started](https://github.com/xirqlz/blueprint41/wiki/Getting-Started-with-Graph-Modeller)
