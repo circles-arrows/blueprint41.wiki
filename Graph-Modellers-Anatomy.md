@@ -1,4 +1,4 @@
-## Graph Modeler's Anatomy
+## Graph Modeller's Anatomy
 
 ![Graph Modeller's Anatomy](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/41-GraphModeller.png)
 
