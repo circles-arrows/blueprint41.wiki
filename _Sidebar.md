@@ -27,7 +27,7 @@
     * [Abstract Entity](https://github.com/xirqlz/blueprint41/wiki/Abstract-Entity)
     * [Virtual Entity](https://github.com/xirqlz/blueprint41/wiki/Virtual-Entity)
   * [Entity Relationships](https://github.com/xirqlz/blueprint41/wiki/Entity-Relationships)
-  * [Graph Modeler's Anatomy](https://github.com/xirqlz/blueprint41/wiki/Graph-Modellers-Anatomy)
+  * [Graph Modeller's Anatomy](https://github.com/xirqlz/blueprint41/wiki/Graph-Modellers-Anatomy)
   * [Creating Sub-Models](https://github.com/xirqlz/blueprint41/wiki/Creating-SubModels)
   * [Code Generation](https://github.com/xirqlz/blueprint41/wiki/Code-Generation)
 
