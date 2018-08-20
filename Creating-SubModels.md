@@ -12,7 +12,7 @@ Now, let's take a look on how to create a sub-model.
 
 ![New Sub-Model](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/43-GraphModeller.png)
 
-_Note: The **Chapter** field is used for sorting models. The **Is Laborartory** checkbox is used to specify that the sub-model is only used for the playground or experiment and not an actual database model._
+_Note: The **Chapter** field is used for sorting models. The **Is Laboratory** checkbox is used to specify that the sub-model is only used for the playground or experiment and not an actual database model._
 
 3. You can specify the description/explanation of your sub-model and can use text formatting.
 
