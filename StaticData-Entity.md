@@ -6,7 +6,7 @@
 
 ![Insert New Entity](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/17-GraphModeller.png)
 
-2. To set the entity type as **StaticData**, check the **StaticData** checkbox in properties pane.
+2. To set the entity type as **StaticData**, check the **StaticData** checkbox in the properties pane.
 
 ![Check Static Data](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/18-GraphModeller.png)
 
