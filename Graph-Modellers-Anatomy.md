@@ -2,9 +2,9 @@
 
 ![Graph Modeller's Anatomy](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/41-GraphModeller.png)
 
-1. **New** - Creates the model and save it as XML file.
+1. **New** - Creates the model and save it as an XML file.
 2. **Open** - Open the model from the XML file.
-3. **Save** - Saved your model as XML file. 
+3. **Save** - Saved your model as an XML file. 
 4. **Zoom In** - Zooms in the model board.
 5. **Zoom Out** - Zooms out the model board.
 6. **Span** - Spans the model board.
@@ -20,9 +20,11 @@
 16. **Functional ID Selection** - Selects a Functional ID.
 17. **Manage Static Data** - Manages the created Static Data.
 18. **Entity Types** - Choose the entity types.
-19. **Properties (Direct from Entity)** - Properties direct from entity.
-20. **Properties (Inherited from Base Entity)** - Properties inherited from base entity.
-21. **Relationships (Direct from Entity)** - Relationships direct from entity.
-22. **Relationships (Inherited from Base Entity)** - Relationships inherited from entity.
+19. **Properties (Direct from Entity)** - Properties direct from the entity.
+20. **Properties (Inherited from Base Entity)** - Properties inherited from the base entity.
+21. **Relationships (Direct from Entity)** - Relationships direct from the entity.
+22. **Relationships (Inherited from Base Entity)** - Relationships inherited from the entity.
+
+Let's take a look at how to create sub-models.
 
 ### Next : [Creating Sub-Models](https://github.com/xirqlz/blueprint41/wiki/Creating-SubModels)
