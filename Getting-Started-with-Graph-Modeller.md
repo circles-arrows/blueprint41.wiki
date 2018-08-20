@@ -2,7 +2,7 @@
 
 **Microsoft .NET 4.7.1** is minimum requirements for the Graph Modeller.
 
-[Download](https://www.blueprint41.com/download/Blueprint41ModellerSetup.exe) and install the Graph Modeller tool and start modeling.
+[Download](https://www.blueprint41.com/download/Blueprint41ModellerSetup.exe) and install the Graph Modeller tool and start modelling.
 
 You can start defining the **Main Model** by following these step-by-step tutorials.
 
@@ -22,7 +22,7 @@ After saving your model in a file, you can start adding entities and their relat
 
 ### Normal Entity
 
-1. Right click in the layout board and select **Insert New Entity**.
+1. Right-click in the layout board and select **Insert New Entity**.
 
 ![Insert New Entity](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/03-GraphModeller.png)
 
