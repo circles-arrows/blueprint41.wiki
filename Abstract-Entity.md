@@ -6,7 +6,7 @@
 
 ![Insert New Entity](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/21-GraphModeller.png)
 
-2. Set the **“SocialMedia”** as **Abstract** entity type.
+2. Set the **“SocialMedia”** as an **Abstract** entity type.
 
 ![Check Static Data](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/22-GraphModeller.png)
 
