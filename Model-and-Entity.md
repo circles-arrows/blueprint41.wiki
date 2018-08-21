@@ -2,11 +2,11 @@
 
 Before we begin, there are some terms that we need to explain. 
 
-A **Model** represents the future desired database schema.
+An **Entity** represents an object type that can contain properties.
+
+A **Model** represents the database schema that holds the entities.
 
 The **Graph Modeller** helps you maintain the models explicitly in a metadata format.
-
-An **Entity** represents an object type that can be added in your model.
 
 ### Types of Model
 
@@ -19,6 +19,6 @@ An **Entity** represents an object type that can be added in your model.
 * **Virtual Entity** - it can be used as a base entity but it can't be stored in the graph database
 * **StaticData Entity** - it can't be used as a base entity but it can contain static data
 
-Now, we are ready to get started on graph modeller.
+Now, we're ready to get started with Graph Modeller.
 
 ### Next : [Getting Started](https://github.com/xirqlz/blueprint41/wiki/Getting-Started-with-Graph-Modeller)
