@@ -8,7 +8,7 @@ The **“Person”** entity will have a **“Greetings”** property with a coll
 
 ![Create Relationship](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/33-GraphModeller.png)
 
-2. Let's create relationship between **“Person”** and **“Title”** entities. Select the **“Person”** entity and then right-click the **“Title”** entity. Select **Insert Relationship > (Source Property Type) Lookup > (Target Property Type) Lookup**
+2. Let's create a relationship between **“Person”** and **“Title”** entities. Select the **“Person”** entity and then right-click the **“Title”** entity. Select **Insert Relationship > (Source Property Type) Lookup > (Target Property Type) Lookup**
 
 ![Manage Relationship](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/35-GraphModeller.png)
 
@@ -16,7 +16,7 @@ The **“Person”** entity will have a **“Title”** property with a lookup t
 
 ![Manage Relationship](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/36-GraphModeller.png)
 
-3. Create relationship between **“Person”** and **“SocialMedia”** entities. Select the **“Person”** entity and then right-click the **“SocialMedia”** entity. Select **Insert Relationship > (Source Property Type) Lookup > (Target Property Type) Lookup**
+3. Create a relationship between **“Person”** and **“SocialMedia”** entities. Select the **“Person”** entity and then right-click the **“SocialMedia”** entity. Select **Insert Relationship > (Source Property Type) Lookup > (Target Property Type) Lookup**
 
 ![Manage Relationship](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/37-GraphModeller.png)
 
