@@ -1,8 +1,8 @@
 # Getting Started with Graph Modeller
 
-Before installing Graph Modeller tool, we need to install the **[Microsoft .NET framework](https://www.microsoft.com/en-us/download/details.aspx?id=30653)** first at least **.NET 4.7.1**.
+Before installing Graph Modeller tool, install first the **[Microsoft .NET Framework](https://www.microsoft.com/en-us/download/details.aspx?id=30653)** at least **.NET 4.7.1**.
 
-[Download](https://www.blueprint41.com/download/Blueprint41ModellerSetup.exe)  and install Graph Modeller to get started.
+[Download](https://www.blueprint41.com/download/Blueprint41ModellerSetup.exe) and install Graph Modeller to get started.
 
 You can start by defining the **Main Model** by following these step-by-step tutorials.
 
@@ -36,7 +36,7 @@ After saving your model in a file, you can start adding entities and their relat
 
 ![New Properties](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/06-GraphModeller.png)
 
-4. After creating the **“Greeting”** entity, insert another entity. Right-click to the layout board and click **Insert New Entity**.
+4. After creating the **“Greeting”** entity, insert another one. Right-click to the layout board and click **Insert New Entity**.
 
 ![Insert New Entity](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/07-GraphModeller.png)
 
