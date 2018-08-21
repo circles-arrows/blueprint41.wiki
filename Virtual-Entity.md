@@ -6,11 +6,11 @@
 
 ![Insert New Entity](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/26-GraphModeller.png)
 
-2. Set the **“BaseEntity”** as **Virtual** entity type. 
+2. Set the **“BaseEntity”** as a **Virtual** entity type. 
 
 ![Set Virtual Entity](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/27-GraphModeller.png)
 
-As you've noticed, the **Abstract** entity is automatically checked. This is because the**Virtual** entity is also an **Abstract** entity type.
+As you've noticed, the **Abstract** entity has automatically checked. It is because the **Virtual** entity type is also an **Abstract** entity type.
 
 3. Set the base entity for **“Person”**, **“Title”**, **“Greeting”** and **"SocialMedia"**. Go to properties pane, select the **"BaseEntity"** for their base entity.
 
@@ -24,16 +24,16 @@ But there's a problem: the entities that inherit the **"BaseEntity"** now contai
 
 ![Duplicate Properties](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/30-GraphModeller.png)
 
-To resolve this, we need delete the property **"Uid"** from **"Person"**, **"Greeting"**, **"Title"** and **"SocialMedia"** entities. 
+To resolve this, we need to delete the property **"Uid"** from **"Person"**, **"Greeting"**, **"Title"** and **"SocialMedia"** entities. 
 
-4. Select **Person** entity in the properties pane. Select the row for property **"Uid"** and press **Delete** key on your keyboard. 
+4. Select the **Person** entity and in the properties pane, select the row for property **"Uid"** and press **Delete** key on your keyboard. 
 
 ![Set Base Entity](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/31-GraphModeller.png)
 
 You can continue deleting the **"Uid"** property for the **“Title”**, **“Greeting”** and **"SocialMedia"** entities.
 
-You have successfully created a **Virtual** entity type and used it as a base entity of the other entities. 
+You have successfully created a **Virtual** entity type and have used it as a base entity.
 
-Let's look at how the creation of entity relationships works.
+Let's take a look at how to create relationships between entities.
 
 ### Next : [Creating Relationships](https://github.com/xirqlz/blueprint41/wiki/Entity-Relationships)
