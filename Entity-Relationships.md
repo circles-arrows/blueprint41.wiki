@@ -29,6 +29,6 @@ To update the relationships, click the entity and go to the **Properties** pane 
 ![Manage Relationship](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/39-GraphModeller.png)
 
 Congratulations! :tada: You have successfully defined your **Main Model**. 
-Now, let's take a look at the Graph Modeller's Anatomy.
+Now, let's take a look at the anatomy of Graph Modeller.
 
 ### Next : [Graph Modeller's Anatomy](https://github.com/xirqlz/blueprint41/wiki/Graph-Modellers-Anatomy)
