@@ -5,7 +5,7 @@ Graph Modeller is a tool that allows developers to model their graph database, v
 ## Features
  
 Graph Modeller can:
-* Design future database model
+* Design future graph database model
 * Generate code based on the model
 
 ### Next : [What is a Model and an Entity?](https://github.com/xirqlz/blueprint41/wiki/Model-and-Entity)
