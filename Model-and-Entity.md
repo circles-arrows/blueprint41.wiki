@@ -1,10 +1,19 @@
 ## What is a Model and Entity?
 
-An **Entity** represents an object type that can contain properties.
+In the graph database, data is presented as **nodes** and can have **labels** that represent roles in the database.
 
-A **Model** represents the database schema that holds the entities.
+The **nodes** can contain properties and can have **relationships** to other **nodes**.
+
+![Graph Database](https://s3.amazonaws.com/dev.assets.neo4j.com/wp-content/uploads/20170731095054/Property-Graph-Concepts-Simple.svg) 
+image from [www.neo4j.com](www.neo4j.com)
+
+In graph modeller, **Model** represents as the database schema and **Entity** represents as labels of the nodes.
+
+![Person Model](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/PersonModel.png)
 
 The **Graph Modeller** helps you maintain the models explicitly in a metadata format.
+
+
 
 ### Types of Model
 
