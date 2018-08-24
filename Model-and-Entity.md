@@ -1,7 +1,5 @@
 ## What is a Model and Entity?
 
-Before we begin, there are some terms that we need to explain. 
-
 An **Entity** represents an object type that can contain properties.
 
 A **Model** represents the database schema that holds the entities.
