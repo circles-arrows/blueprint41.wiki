@@ -8,4 +8,6 @@ Graph Modeller can:
 * Design future graph database model
 * Generate code based on the model
 
+Before we proceed, there are some terms that we need to explain. 
+
 ### Next : [What is a Model and an Entity?](https://github.com/xirqlz/blueprint41/wiki/Model-and-Entity)
