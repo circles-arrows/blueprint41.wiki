@@ -1,6 +1,6 @@
 ## What is a Model and Entity?
 
-In the graph database, data is presented as **nodes** and can have **labels** that represent roles in the database.
+In the graph database, data is presented as **nodes** and can have **labels** on it that represent roles in the database.
 
 The **nodes** can contain properties and can have **relationships** to other **nodes**.
 
