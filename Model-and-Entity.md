@@ -2,7 +2,7 @@
 
 In the graph database, data is presented as **nodes** and can have **labels** on it that represent roles in the database.
 
-The **nodes** can contain properties and can have **relationships** to other **nodes**.
+The data or **nodes** can contain properties and can have **relationships** to other **nodes**.
 
 ![Graph Database](https://s3.amazonaws.com/dev.assets.neo4j.com/wp-content/uploads/20170731095054/Property-Graph-Concepts-Simple.svg) 
 image from [www.neo4j.com](www.neo4j.com)
