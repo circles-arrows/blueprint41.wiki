@@ -4,12 +4,12 @@ In the graph database, data is presented as **nodes** and can have **labels** on
 
 **Labels** represent as roles of the data in the database.
 
-The **nodes** can contain properties and can have **relationships** to other **nodes**.
+**Nodes** can contain properties and can have **relationships** to the other **nodes**.
 
 ![Graph Database](https://s3.amazonaws.com/dev.assets.neo4j.com/wp-content/uploads/20170731095054/Property-Graph-Concepts-Simple.svg) 
 image from [www.neo4j.com](www.neo4j.com)
 
-When defining a graph database in the **Graph Modeller**, a **Model** represents as the database schema and **Entity** represents as labels of the nodes.
+When defining the database in the **Graph Modeller**, a **Model** represents as the database schema and **Entity** represents as labels of the nodes.
 
 ![Person Model](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/PersonModel.png)
 
