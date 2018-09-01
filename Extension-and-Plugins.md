@@ -11,15 +11,15 @@ You can download Blueprint41 visual studio extension [here](https://marketplace.
 
 1. Installing Blueprint41 visual studio extension.
 
-![Blueprint41 VSIX](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Extensions-Plugins-01.png)
+![Blueprint41 VSIX](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Extensions-Plugins-01.png)
 
 2. Updating configuration for Visual Studio.
 
-![Blueprint41 VSIX](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Extensions-Plugins-02.png)
+![Blueprint41 VSIX](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Extensions-Plugins-02.png)
 
 3. Installation Complete.
 
-![01-Blueprint41-VSIX](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Extensions-Plugins-03.png)
+![01-Blueprint41-VSIX](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Extensions-Plugins-03.png)
 
 ***
 
@@ -28,11 +28,11 @@ Neo4j plugins contains user defined procedures that are implemented in Java.
 
 Here are the required Neo4j plugins  for Blueprint41:
 * **APOC (Awesome Procedures On Cypher)**. See [APOC: An Introduction to User-Defined Procedures and APOC](https://neo4j.com/blog/intro-user-defined-procedures-apoc).
-* **Blueprint41 Plugin** - contains Blueprint41 neo4j procedures (e.g [Functional ID](https://github.com/xirqlz/functionalid/blob/master/README.md))
+* **Blueprint41 Plugin** - contains Blueprint41 neo4j procedures (e.g [Functional ID](https://github.com/circles-arrows/functionalid/blob/master/README.md))
 
 ### Installation
 
-* Download Blueprint41 plugin [here](https://github.com/xirqlz/functionalid/blob/master/blueprint41-1.0.1.jar?raw=true).
+* Download Blueprint41 plugin [here](https://github.com/circles-arrows/functionalid/blob/master/blueprint41-1.0.1.jar?raw=true).
 * Download APOC plugin [here](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#_download_latest_release).
 
 1. After you've downloaded the plugins, stop the neo4j service.

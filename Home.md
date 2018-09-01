@@ -28,4 +28,4 @@ Blueprint41 ships as a [NuGet package](https://www.nuget.org/packages/Blueprint4
 	
 To install it, run `Install-Package Blueprint41` (you can supply a specific version number also if you do not want to automatically use the latest version) in the NuGet Package Manager Console.
 
-[Get started](https://github.com/xirqlz/blueprint41/wiki/Getting-Started) with Blueprint41.
+[Get started](https://github.com/circles-arrows/blueprint41/wiki/Getting-Started) with Blueprint41.

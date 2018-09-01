@@ -1,6 +1,6 @@
 ## Graph Modeller's Anatomy
 
-![Graph Modeller's Anatomy](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/41-GraphModeller.png)
+![Graph Modeller's Anatomy](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/41-GraphModeller.png)
 
 1. **New** - Creates the model and save it as an XML file.
 2. **Open** - Open the model from the XML file.
@@ -27,4 +27,4 @@
 
 Let's take a look at how to create sub-models.
 
-### Next : [Creating Sub-Models](https://github.com/xirqlz/blueprint41/wiki/Creating-SubModels)
+### Next : [Creating Sub-Models](https://github.com/circles-arrows/blueprint41/wiki/Creating-SubModels)

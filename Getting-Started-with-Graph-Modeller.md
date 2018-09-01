@@ -54,7 +54,7 @@ You have successfully created the normal type of entity.
 
 Next, we need to add functional Id for the entities that we created. 
 
-For more details, see [Functional ID](https://github.com/xirqlz/functionalid/blob/master/README.md).
+For more details, see [Functional ID](https://github.com/circles-arrows/functionalid/blob/master/README.md).
 
 #### Adding Functional ID
 
@@ -70,6 +70,6 @@ For more details, see [Functional ID](https://github.com/xirqlz/functionalid/blo
 
 ![Add Functional ID](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/13-GraphModeller.png)
 
-After adding the **Functional ID**s, we'll take a look on how to create a [StaticData](https://github.com/xirqlz/blueprint41/wiki/StaticData-Entity) entity type.
+After adding the **Functional ID**s, we'll take a look on how to create a [StaticData](https://github.com/circles-arrows/blueprint41/wiki/StaticData-Entity) entity type.
 
-### Next : [Creating StaticData Entity](https://github.com/xirqlz/blueprint41/wiki/StaticData-Entity)
+### Next : [Creating StaticData Entity](https://github.com/circles-arrows/blueprint41/wiki/StaticData-Entity)

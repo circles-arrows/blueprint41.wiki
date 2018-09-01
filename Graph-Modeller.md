@@ -10,4 +10,4 @@ Graph Modeller can:
 
 Before we proceed, there are some terms that we need to explain. 
 
-### Next : [What is a Model and an Entity?](https://github.com/xirqlz/blueprint41/wiki/Model-and-Entity)
+### Next : [What is a Model and an Entity?](https://github.com/circles-arrows/blueprint41/wiki/Model-and-Entity)

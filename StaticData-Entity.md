@@ -4,20 +4,20 @@
 
 1. Insert a new entity and name it as **“Title”** and add new properties _(Uid and Name)_.
 
-![Insert New Entity](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/17-GraphModeller.png)
+![Insert New Entity](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/17-GraphModeller.png)
 
 2. To set the entity type as **StaticData**, check the **StaticData** checkbox in the properties pane.
 
-![Check Static Data](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/18-GraphModeller.png)
+![Check Static Data](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/18-GraphModeller.png)
 
 3. To manage static data, click the **Edit Data** button.
 
-![Edit Data](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/19-GraphModeller.png)
+![Edit Data](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/19-GraphModeller.png)
 
 4. On **Manage Static Data** dialog, insert records/data and click the **Save** button.
 
-![Manage Static Data](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/20-GraphModeller.png)
+![Manage Static Data](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/20-GraphModeller.png)
 
-You have successfully created a **StaticData** entity type and added some data into it. Next, we'll create the [abstract](https://github.com/xirqlz/blueprint41/wiki/Abstract-Entity) entity type.
+You have successfully created a **StaticData** entity type and added some data into it. Next, we'll create the [abstract](https://github.com/circles-arrows/blueprint41/wiki/Abstract-Entity) entity type.
 
-### Next : [Creating Abstract Entity](https://github.com/xirqlz/blueprint41/wiki/Abstract-Entity)
+### Next : [Creating Abstract Entity](https://github.com/circles-arrows/blueprint41/wiki/Abstract-Entity)

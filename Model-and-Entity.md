@@ -11,7 +11,7 @@ image from [www.neo4j.com](www.neo4j.com)
 
 When defining the database in the **Graph Modeller**, a **Model** represents as the database schema and **Entity** represents as labels of the nodes.
 
-![Person Model](https://raw.githubusercontent.com/xirqlz/blueprint41/master/Documentation/Graph%20Modeller/PersonModel.png)
+![Person Model](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/PersonModel.png)
 
 The **Graph Modeller** helps you maintain the models explicitly in a metadata format.
 
@@ -30,4 +30,4 @@ The **Graph Modeller** helps you maintain the models explicitly in a metadata fo
 
 Now, we're ready to get started with Graph Modeller.
 
-### Next : [Getting Started](https://github.com/xirqlz/blueprint41/wiki/Getting-Started-with-Graph-Modeller)
+### Next : [Getting Started](https://github.com/circles-arrows/blueprint41/wiki/Getting-Started-with-Graph-Modeller)
