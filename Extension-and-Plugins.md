@@ -24,9 +24,9 @@ You can download Blueprint41 visual studio extension [here](https://marketplace.
 ***
 
 # Neo4j Plugins
-Neo4j plugins contains user defined procedures that are implemented in Java.
+Neo4j plugins contain user defined procedures that are implemented in Java.
 
-Here are the required Neo4j plugins  for Blueprint41:
+Here are the required Neo4j plugins for Blueprint41:
 * **APOC (Awesome Procedures On Cypher)**. See [APOC: An Introduction to User-Defined Procedures and APOC](https://neo4j.com/blog/intro-user-defined-procedures-apoc).
 * **Blueprint41 Plugin** - contains Blueprint41 neo4j procedures (e.g [Functional ID](https://github.com/circles-arrows/functionalid/blob/master/README.md))
 
