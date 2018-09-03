@@ -1,33 +1,22 @@
-## What is a Model and Entity?
+## Why Model? 
 
-In the graph database, data is presented as **nodes** and can have **labels** on it. 
-
-**Labels** represent as roles of the data in the database.
-
-**Nodes** can contain properties and can have **relationships** to the other **nodes**.
-
-![Graph Database](https://s3.amazonaws.com/dev.assets.neo4j.com/wp-content/uploads/20170731095054/Property-Graph-Concepts-Simple.svg) 
-image from [www.neo4j.com](www.neo4j.com)
-
-When defining the database in the **Graph Modeller**, a **Model** represents as the database schema and **Entity** represents as labels of the nodes.
-
-![Person Model](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/PersonModel.png)
-
-The **Graph Modeller** helps you maintain the models explicitly in a metadata format.
+> "It is tempting today to model the data as you go. Schema-less or self-describing data helps a piece of the way. But you are still at risk of using bad assumptions and create flaws. For example not realizing that you are looking at a many-to-many relationship can be a difficult structural flaw to change two months down the line." -- [Graph Data Modeling](http://graphdatamodeling.com/Graph%20Data%20Modeling/DataModeling.html)
 
 
+## What is Graph Modeller? 
 
-### Types of Model
+> "Since a data model is meant to communicate to people, you must be as visually mesmerizing as you can do it. Using graphs to represent data models really changes the way we look at data models." -- [Graph Data Modeling](http://graphdatamodeling.com/Graph%20Data%20Modeling/DataModeling.html)
 
-* **Main Model** - contains all the entities and relationships
-* **Sub-Model** - is used to limit the display of the entities and relationships for a specific domain requirements
-    
-### Types of Entity
-* **Normal Entity** - it is the basic entity and can't be used as a base entity
-* **Abstract Entity** - it can be used as a base entity
-* **Virtual Entity** - it can be used as a base entity but can't be stored in the graph database
-* **StaticData Entity** - it can't be used as a base entity but can contain static data
+**Graph Modeller** is a tool that allows developers to model their graph database, visually represented by circles and arrows. It also enables non-developers to give feedback about the model to check if it really represents the model of their business to improve the quality of the model.
 
-Now, we're ready to get started with Graph Modeller.
+> "Visualizing structure and meaning is the goal; because that focus greatly improves the communication to business stakeholders as well as to developers." -- [Graph Data Modeling](http://graphdatamodeling.com/Graph%20Data%20Modeling/DataModeling.html)
 
-### Next : [Getting Started](https://github.com/circles-arrows/blueprint41/wiki/Getting-Started-with-Graph-Modeller)
+## Features
+ 
+Graph Modeller can:
+* Design future graph database model
+* Generate code based on the model
+
+Before we proceed, there are some terms that we need to explain. 
+
+### Next : [What is a Model and an Entity?](https://github.com/circles-arrows/blueprint41/wiki/Model-and-Entity)
