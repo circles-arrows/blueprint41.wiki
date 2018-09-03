@@ -1,5 +1,5 @@
 # Create a C# Hello World console application with Blueprint41
-This topic contains a step-by-step introduction to building a simple C# .NET console application with Blueprint41. 
+This topic contains a step-by-step introduction to build a simple C# .NET console application with Blueprint41. 
 
 ## Prerequisites
 * Install [Neo4j](https://neo4j.com) server on your machine.
