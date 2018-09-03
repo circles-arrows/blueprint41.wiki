@@ -20,8 +20,9 @@ It also supports the generation of type-safe data objects, so you know at compil
 - Out of the box support for event handling
 
 ### Why is it called Blueprint41?
-- Neo (from the Matrix) is also called "the One".
 - A database schema is the blueprint of a data model.
+- Neo (from the Matrix) is also called "the One".
+- Blueprint For (4) the One (1).
 
 ### Getting the Library
 Blueprint41 ships as a [NuGet package](https://www.nuget.org/packages/Blueprint41/).	
