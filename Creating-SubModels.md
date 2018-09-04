@@ -58,6 +58,6 @@ _**Remove from Diagram** will remove the entity from the sub-model only._
 
 Congratulations! You have successfully created the **Social Media** sub-model. 
 
-Next, we'll gonna see how the code generation works.
+Next, we'll see how the code generation works.
 
 ### Next : [Code Generation](https://github.com/circles-arrows/blueprint41/wiki/Code-Generation)
