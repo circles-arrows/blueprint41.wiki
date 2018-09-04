@@ -53,7 +53,7 @@ create the static method `GetAllGreetings`. Then in the method, create a transac
 
 ![RunApplication](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/CRUD-08.png)
 
-After you've successfully displayed all the `Greeting` records. Next steps will guide you on how to update your `Greeting` records.
+After you've successfully displayed all the `Greeting` records, next steps will guide you on how to update your `Greeting` records.
 
 ### Updating a `Greeting` record
 
