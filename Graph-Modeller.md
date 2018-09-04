@@ -11,7 +11,7 @@
 
 **Graph Modeller** is a tool that allows developers to model their graph database, visually represented by circles and arrows. It also enables non-developers to give feedback about the model to check if it really represents the model of their business to improve the quality of the model.
 
-> "Visualizing structure and meaning is the goal; because that focus greatly improves the communication to business stakeholders as well as to developers." - [GraphDataModeling.com](http://graphdatamodeling.com/Graph%20Data%20Modeling/DataModeling.html)
+> "Visualizing structure and meaning is the goal; because that focus greatly improves the communication to business stakeholders as well as to developers." **- [GraphDataModeling.com](http://graphdatamodeling.com/Graph%20Data%20Modeling/DataModeling.html)**
 
 ## Features
  
