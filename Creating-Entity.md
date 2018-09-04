@@ -24,8 +24,8 @@ The `AddProperty(string, type, boolean)` method accepts parameters for the prope
 
 _**Important:** When creating an entity that has not inherit from other entity or if it has base entity but has not set any property as its key, make sure that you have a property that is set as the key. You must specify in the `AddProperty` method its `IndexType` as `Unique` and perform the `SetKey` method and pass the property name as the first argument and set the second argument as a boolean value to allow auto-generated key or not._
 
-_**Note:** Neo4j has a reserved property `Id`. Don't add `Id` as property so that it won't experience unexpected behaviors._
+_**Note:** Neo4j has a reserved property `Id`. Don't add `Id` as property so that it won't experience unexpected behaviours._
 
-You've successfully created and defined the `Greeting` entity. Next topic will guide us on how to [generate type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model) based on the entity that we have created on `DataStore` class.
+You've successfully created and defined the `Greeting` entity. Next topic will guide us on how to [generate type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model) based on the entity that we have created in `DataStore` class.
 
 ### **Next :** [Generating Type-Safe Model](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model)
