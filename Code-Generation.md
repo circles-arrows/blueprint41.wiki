@@ -26,6 +26,6 @@ Now, let's get started on how the code generation works.
 
 ![Code Generation](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/58-GraphModeller.png)
 
-Congratulations! :tada: You have successfully defined models, entities, and knows how the code generation works.
+Congratulations! :tada: You have successfully defined models, entities, and now know how the code generation works.
 
 Enjoy modelling on **Graph Modeller Tool**! :smile:
