@@ -1,12 +1,26 @@
 # Getting Started with Graph Modeller
 
-Before installing Graph Modeller tool, install first the **[Microsoft .NET Framework](https://www.microsoft.com/en-us/download/details.aspx?id=30653)** at least **.NET 4.7.1**.
+## Prerequisites
+
+Before installing Graph Modeller tool, we need to have the **[Microsoft .NET Framework](https://www.microsoft.com/en-us/download/details.aspx?id=30653)** (version **4.7.1** or higher) installed.
 
 [Download](https://www.blueprint41.com/download/Blueprint41ModellerSetup.exe) and install Graph Modeller to get started.
 
-You can start by defining the **Main Model** by following these step-by-step tutorials.
+## The "MovieGraph" Dataset
 
-## Defining Your First Model
+Let's use the **Movie Graph** dataset from Neo4j to create our graph model using the **Graph Modeller**.
+
+![MovieGraph](https://s3.amazonaws.com/dev.assets.neo4j.com/wp-content/uploads/20170712113752/movies.png)
+
+### The Desired "MovieGraph" Model:
+![](https://)
+![Graph Model](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/41-GraphModeller.png)
+![](https://)
+
+
+You can start defining the **Main Model** by following these step-by-step tutorials.
+
+## <a id="DefiningModel"></a>Defining the "MovieGraph" Model
 
 1. Open the **Blueprint41 Graph Modeller** tool and select **File > New** from the menu bar or you can click the **New** button.
 
@@ -18,9 +32,11 @@ You can start by defining the **Main Model** by following these step-by-step tut
 
 After saving your model in a file, you can start adding entities and their relationships.
 
-## Creating Entities
+## <a id="CreatingEntities"></a>Creating Entities
 
-### Normal Entity
+Now, let's begin by creating the **"Person"** and **"Movie"** entities.
+
+### <a id="NormalEntity"></a>Normal Entity
 
 1. Right-click in the layout board and select **Insert New Entity**.
 
@@ -28,48 +44,70 @@ After saving your model in a file, you can start adding entities and their relat
 
 ![New Entity](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/04-GraphModeller.png)
 
-2. Rename the newly created entity. Select the new entity and on the **Properties** pane, set the value as **“Greeting”** for **Neo4j Label** and **Entity Name**.
+2. Rename the newly created entity. Select the new entity and on the **Properties** pane, set the value as **“Person”** for **Neo4j Label** and **Entity Name**.
 
 ![Rename Entity](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/05-GraphModeller.png)
 
-3. Add new properties _(Uid, Message)_ to the **“Greeting”** entity.
+3. Add new properties _(Uid, Born, Name)_ to the **“Person”** entity.
+
+| Name     | Is Key        | Optional  | Type     | Index  |
+| ---------|:-------------:|:---------:|:---------|:-------|
+| Uid      | True          | False     | string   | Unique |
+| Born     | False         | False     | DateTime | None   |
+| Name     | False         | False     | string   | None   |
 
 ![New Properties](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/06-GraphModeller.png)
 
-4. After creating the **“Greeting”** entity, insert another one. Right-click to the layout board and click **Insert New Entity**.
+4. After creating the **“Person”** entity, insert another one. Right-click to the layout board and click **Insert New Entity**.
 
 ![Insert New Entity](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/07-GraphModeller.png)
 
 ![Insert New Entity](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/08-GraphModeller.png)
 
-5. Rename the newly added entity as **"Person"**.
+5. Rename the newly added entity as **"Movie"**.
 
 ![Rename Entity](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/09-GraphModeller.png)
 
-6. Add new properties _(Uid and Name)_ to the **“Person”** entity.
+6. Add new properties _(Uid, Tagline, Title and Released)_ to the **“Movie”** entity.
+
+| Name     | Is Key        | Optional  | Type     | Index  |
+| ---------|:-------------:|:---------:|:--------:|:------:|
+| Uid      | True          | False     | string   | Unique |
+| Tagline  | False         | False     | string   | None   |
+| Title    | False         | False     | string   | None   |
+| Released | False         | False     | DateTime | None   |
 
 ![New Properties](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/10-GraphModeller.png)
 
 You have successfully created the normal type of entity. 
 
-Next, we need to add functional Id for the entities that we created. 
+### <a id="FunctionalID"></a>Functional ID
 
+Next, we need to add **Functional Id** for the entities that we created. 
+
+**Functional Id** will be the one that generates the key/id for the entities.
 For more details, see [Functional ID](https://github.com/circles-arrows/functionalid/blob/master/README.md).
 
-#### Adding Functional ID
-
-1. Add functional Id for **“Greeting”** entity. Select the **"Greeting"** entity and click **Add Functional ID** button to set the **Functional ID**.
+1. Add functional Id for the **“Person”** entity. Select the **"Person"** entity and click **Add Functional ID** button to set its **Functional ID**.
 
 ![Add Functional ID](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/11-GraphModeller.png)
 
-2. On the **Update Functional Id** dialog, set the type as **“Numeric”**, name as **“Greeting”**, prefix as **“G_”** and then click **Save** button.
+2. On the **Update Functional Id** dialog, set the type as **“Hash”**, name as **“Person”**, prefix as **“P_”** and then click **Save** button.
 
 ![Add Functional ID](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/12-GraphModeller.png)
 
-3. Add a functional Id for the **“Person”** entity, set the type as **“Numeric”**, name as **“Person”**, prefix as **“P_”** and then click **Save** button.
+3. Add a functional Id for the **“Movie”** entity, set the type as **“Hash”**, name as **“Movie”**, prefix as **“M_”** and then click **Save** button.
 
 ![Add Functional ID](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/13-GraphModeller.png)
 
-After adding the **Functional ID**s, we'll take a look on how to create a [StaticData](https://github.com/circles-arrows/blueprint41/wiki/StaticData-Entity) entity type.
+To make changes on the **Functional Id**, go to the settings toolbar and select **Manage Functional Id**.
+
+![Add Functional ID](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/14-GraphModeller.png)
+
+You can create new, update or delete existing **Functional Id**.
+
+![Add Functional ID](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/15-GraphModeller.png)
+
+After adding the **Functional ID**s, we'll take a look at how to create a [StaticData](https://github.com/circles-arrows/blueprint41/wiki/StaticData-Entity) entity.
 
 ### Next : [Creating StaticData Entity](https://github.com/circles-arrows/blueprint41/wiki/StaticData-Entity)
