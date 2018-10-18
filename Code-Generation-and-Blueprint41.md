@@ -1,4 +1,4 @@
-# Wiki-Code Generation and Blueprint41 Project
+# Code Generation and Blueprint41 Project
 
 In this tutorial, we will see how to generate codes and use it on a Blueprint41 project.
 
