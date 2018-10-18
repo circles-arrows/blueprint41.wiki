@@ -26,7 +26,5 @@
     * [StaticData Entity](https://github.com/circles-arrows/blueprint41/wiki/StaticData-Entity)
     * [Abstract and Virtual Entity](https://github.com/circles-arrows/blueprint41/wiki/Abstract-and-Virtual-Entity)
   * [Entity Relationships](https://github.com/circles-arrows/blueprint41/wiki/Entity-Relationships)
+  * [Code Generation and Blueprint41](https://github.com/circles-arrows/blueprint41/wiki/Code-Generation-and-Blueprint41)
   * [Creating Sub-Models](https://github.com/circles-arrows/blueprint41/wiki/Creating-Sub-Models)
-  * [Code Generation](https://github.com/circles-arrows/blueprint41/wiki/Code-Generation-and-Blueprint41)
-
-
