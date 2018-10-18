@@ -1,8 +1,13 @@
-## Creating Entities
+# Creating Entities
 
 ### StaticData Entity
 
-1. Insert a new entity and name it as **“Title”** and add new properties _(Uid and Name)_.
+1. Insert a new entity and name it as **“Genre”** and add new properties _(Uid and Name)_.
+
+| Name     | Is Key        | Optional  | Type     | Index  |
+| ---------|:-------------:|:---------:|:--------:|:------:|
+| Uid      | True          | False     | string   | Unique |
+| Name     | False         | False     | string   | None   |
 
 ![Insert New Entity](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/17-GraphModeller.png)
 
@@ -18,6 +23,8 @@
 
 ![Manage Static Data](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/20-GraphModeller.png)
 
-You have successfully created a **StaticData** entity type and added some data into it. Next, we'll create the [abstract](https://github.com/circles-arrows/blueprint41/wiki/Abstract-Entity) entity type.
+You have successfully created a **StaticData** entity type and added data into it. 
 
-### Next : [Creating Abstract Entity](https://github.com/circles-arrows/blueprint41/wiki/Abstract-Entity)
+Next, we'll create the abstract and virtual entity type.
+
+### Next : [Creating Abstract and Virtual Entity](https://github.com/circles-arrows/blueprint41/wiki/Abstract-Virtual-Entity)
