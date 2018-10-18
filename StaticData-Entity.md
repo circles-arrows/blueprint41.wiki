@@ -27,4 +27,4 @@ You have successfully created a **StaticData** entity type and added data into i
 
 Next, we'll create the abstract and virtual entity type.
 
-### Next : [Creating Abstract and Virtual Entity](https://github.com/circles-arrows/blueprint41/wiki/Abstract-Virtual-Entity)
+### Next : [Creating Abstract and Virtual Entity](https://github.com/circles-arrows/blueprint41/wiki/Abstract-and-Virtual-Entity)
