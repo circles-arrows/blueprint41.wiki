@@ -73,7 +73,7 @@ Select **Tools > NuGet Package Manager > Package Manager Console** from the menu
 
 16. After you've created the "MovieGraph" project, select the file `Program.cs`, then include the following namespaces: 
 
-```csharp=1
+```csharp
 using Blueprint41;
 using Blueprint41.Core;
 using Blueprint41.Neo4j.Persistence;
@@ -84,21 +84,21 @@ using System;
 
 17. On the `Main` method, setup your neo4j database connection. Specify the database server and its authentication credentials.
 
-```csharp=14
+```csharp
     PersistenceProvider.CurrentPersistenceProvider =
         new Neo4JPersistenceProvider($"bolt://localhost:7687", $"neo4j", $"neo");
 ```
 
 18. On the `Main` method, create an instance of your datastore `MovieGraph.Model` and call the `Execute` method to perform a database upgrade if it exists or creates the database if it's not.
 
-```csharp=17
+```csharp
     Datastore model = new Datastore();
     model.Execute(true);
 ```
 
 19. To insert records on `MovieGraph` database, create the `InsertRecords` method.
 
-```csharp=23
+```csharp
 private static void InsertRecords()
 {
     using (Transaction.Begin())
@@ -174,7 +174,7 @@ private static void InsertRecords()
 
 20. Invoke the `InsertRecords` method from the `Main` method.
 
-```csharp=
+```csharp
 static void Main(string[] args)
 {
     PersistenceProvider.CurrentPersistenceProvider =
@@ -197,7 +197,7 @@ static void Main(string[] args)
 
 22. Open the Neo4j browser and execute the following script:
 
-```
+```csharp
 MATCH p=()-->() RETURN p LIMIT 25
 ```
 
