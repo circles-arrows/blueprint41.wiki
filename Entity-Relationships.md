@@ -30,6 +30,8 @@ To fix this, go to **View > Sugiyama**.
 
 ![Show Labels](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/78-GraphModeller.png)
 
+Tada! :sparkles: You can now see labels orderly.
+
 ![Show Labels](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/79-GraphModeller.png)
 
 You can adjust it manually to look more presentable.
