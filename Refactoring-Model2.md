@@ -1,0 +1,111 @@
+# Refactoring Model
+This topic will guide you on how to refactor the Blueprint41 datastore model.
+
+The database meta-model is defined in C# code and represents a stricter version of the neo4j schema. It defines the types of nodes, which properties they have and the relations the node type can have. For the relations, it defines the multiplicity of the relationships. The database meta-model feels more like a class definition than a graph definition, which makes sense when you realize that the data eventually needs to be loaded into objects. Having a database meta-model in this way has the added advantage that the refactor actions can be applied to the data in the database as well as to the type safe model.
+
+## Refactor the `Movie` and `Person` entity
+
+To adjust the casing of the properties for the `Movie` and `Person` entity, go to "MovieGraph.Model" project, and select the file "Datastore.cs".
+
+1. Create a new method `RefactorProperties` and implement the code for refactoring the `Movie` and `Person` entity properties. Please refer to the table below for the property changes:
+
+    <table>
+      <tr>
+        <th>Entity</th>
+        <th>CurrentProperty</th>
+        <th>NewProperty</th>
+      </tr>
+      <tr>
+        <td rowspan="3">Movie</td>
+        <td>title</td>
+        <td><b>T</b>itle</td>    
+      </tr>
+      <tr>
+        <td>tagline</td>
+        <td><b>T</b>agline</td>
+      </tr>
+      <tr>
+        <td>released</td>
+        <td><b>R</b>eleased</td>
+      </tr>
+      <tr>
+        <td rowspan="2">Person</td>
+        <td>name</td>
+        <td><b>N</b>ame</td>
+      </tr>
+      <tr>
+        <td>born</td>
+        <td><b>B</b>orn</td>
+      </tr>
+    </table>
+
+**Important:** Don't forget to set a `Version` attribute for the `RefactorProperties` method so that it will be included in the database update when running the application.
+
+```csharp=
+[Version(1, 0, 1)]
+protected void RefactorProperties()
+{
+    Entities["Movie"].Properties["title"].Refactor.Rename("Title");
+    Entities["Movie"].Properties["tagline"].Refactor.Rename("Tagline");
+    Entities["Movie"].Properties["released"].Refactor.Rename("Released");
+
+    Entities["Person"].Properties["name"].Refactor.Rename("Name");
+    Entities["Person"].Properties["born"].Refactor.Rename("Born");
+}
+```
+
+2. After implementing the code for refactoring the datastore model, next step is to generate the type-safe models based on the updated data store model. Make sure to Build the `MovieGraph.Model` and `Run Custom Tool` the `Generate.tt` on `MovieGraph.Generated`. See [generate type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model).
+
+3.  Run the **"MovieGraph"** application. Select **Debug > Start Debugging** or you can press **F5**.
+
+       Oopps! There are errors while compiling the "MovieGraph" project.
+
+![Refactor-Compile Error](https://i.imgur.com/aK9KYpJ.png)
+
+Since the database meta-model has changed by generating the type-safe models, the `Movie` and `Person` entity properties have now changed. Now, you need to update the codes that still uses the previous properties.
+
+4.  To fix the errors, click each item in the error list and you will go directly to the line of codes that needs to be fixed.
+
+![Refactor-Compile Error](https://i.imgur.com/SaAXhAW.png)
+
+To fix the query in the `DisplayMoviesForActorName` method, focus the cursor to the `name` and press **Ctrl + Space** to display the available members of the `Person` entity and select `Name`. You can also do the same to fix other properties of `Person` and `Movie` entity.
+
+![Fix](https://i.imgur.com/6LwZcKw.png)
+
+![Fix](https://i.imgur.com/MtVc7HH.png)
+
+To fix the `UpdateMovie` and `DeleteMovie` methods, it uses the method `LoadBytitle(string)` but since the `title` property has changed to `Title`, the method `Movie.LoadBytitle(string)` will also changed its name to `Movie.LoadByTitle(string)`.
+
+Focus the cursor to the `Movie.LoadBytitle(string)` method and press **Ctrl + Space**, then select the `Movie.LoadByTitle(string)` method.
+
+![Fix_UpdateMovie](https://i.imgur.com/Iq8bxtg.png)
+
+![Fix_DeleteMovie](https://i.imgur.com/RbLGYaV.png)
+
+For the other errors, you can fix it similarly by applying the steps mentioned above.
+
+After updating the codes, build the **"MovieGraph"** project to check if there are still errors.
+
+5.  After the errors have been fixed and successfully build the project, perform this statement `MATCH (g:Movie) RETURN g` in the Neo4j browser to check the current properties of the `Movie` entity.
+
+![Fix](https://i.imgur.com/UPulm6m.png)
+
+As you can see, the `Movie` property names has not yet changed.
+
+6.  Comment the lines where these methods called `CreateMoviesAndActors`, `DeleteMovie`, `UpdateMovie` and `DisplayMoviesForActorName`. Leave the method `GetMoviesAndTheActors` uncommented, then press **F5** to run the **"MovieGraph"** application.
+
+![RunApplication](https://i.imgur.com/Wc5jDsd.png)
+
+Voila! Your console application works perfectly again.
+
+7.   In the Neo4j browser, perform this statement `MATCH (r:RefactorVersion) RETURN r` to verify that your upgrade script `Version 1.0.1` has successfully executed in the database.
+
+![RefactorVersion](https://i.imgur.com/26SJU4p.png)
+
+8.  Perform this statement `MATCH (r:RefactorVersion) RETURN r`  in the Neo4j browser to check if the `Movie` entity successfully updated its property names.
+
+![Refactor_Movie](https://i.imgur.com/noZm0HL.png)
+
+![Refactor_Person](https://i.imgur.com/p1c3lGF.png)
+
+Congratulations! You've executed your upgrade script and refactored the `Movie` and `Person` entity successfully.
