@@ -1,0 +1,18 @@
+## Generating a type-safe model
+
+When generating the type-safe models, codes will be generated based on your `DataStoreModel` (i.e `DataStore`) from `MovieGraph.Model` project.
+
+_**Important:** It is necessary to always rebuild the `MovieGraph.Model` project first before running the custom tool._
+
+1. On the `MovieGraph.Generated` project, right-click the file `Generate.tt` and select **Run Custom Tool**.
+
+![](https://i.imgur.com/BLKJYWY.png)
+
+2. After running the custom tool, on the `MovieGraph.Generated` project, expand the folders to see the generated files.
+
+![](https://i.imgur.com/UA9QKs0.png)
+
+You've successfully generated the type-safe models from blueprint41 data store model.
+You haven’t yet created a new instance of a blueprint41 entity. Next topic will guide you on how to [create, retrieve, manipulate and delete a node](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-CRUD).
+
+### **Next :** [Blueprint41 CRUD](https://hackmd.io/dLoLbIBAQZqsqzk90K_X5Q?view)
