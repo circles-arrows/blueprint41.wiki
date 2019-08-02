@@ -1,3 +1,22 @@
+# Neo4j Plugins
+Before getting started with Blueprint41 we must first install required plugins for Neo4j.
+
+* **APOC (Awesome Procedures On Cypher)**. See [APOC: An Introduction to User-Defined Procedures and APOC](https://neo4j.com/blog/intro-user-defined-procedures-apoc).
+* **Blueprint41 Plugin** - contains Blueprint41 neo4j procedures (e.g [Functional ID](https://github.com/circles-arrows/functionalid/blob/master/README.md))
+
+### Installation
+
+* Download Blueprint41 plugin [here](https://github.com/circles-arrows/functionalid/blob/master/blueprint41-1.0.1.jar?raw=true).
+* Download APOC plugin [here](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#_download_latest_release).
+
+1. After you've downloaded the plugins, stop the neo4j service.
+2. Put the plugins (jar-file) into your `<neo4j-home>\plugins` folder (e.g `C:\neo4j\plugins`).
+3. Start the neo4j service.
+
+**Important:** When using Neo4j 3.2 and above, security for procedures and functions has increased. To allow procedures, edit the configuration file `<neo4j-home>\conf\neo4j.conf` with `dbms.security.procedures.unrestricted=apoc.*,blueprint41.*`. See [Neo4j APOC Procedures](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#_notices).
+
+***
+
 # Blueprint41 Visual Studio Extension
 
 * The Blueprint41 visual studio extension contains a project template that helps to organized your projects and items in your solution.
@@ -20,23 +39,3 @@ You can download Blueprint41 visual studio extension [here](https://marketplace.
 3. Installation Complete.
 
 ![01-Blueprint41-VSIX](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Extensions-Plugins-03.png)
-
-***
-
-# Neo4j Plugins
-Neo4j plugins contain user defined procedures that are implemented in Java.
-
-Here are the required Neo4j plugins for Blueprint41:
-* **APOC (Awesome Procedures On Cypher)**. See [APOC: An Introduction to User-Defined Procedures and APOC](https://neo4j.com/blog/intro-user-defined-procedures-apoc).
-* **Blueprint41 Plugin** - contains Blueprint41 neo4j procedures (e.g [Functional ID](https://github.com/circles-arrows/functionalid/blob/master/README.md))
-
-### Installation
-
-* Download Blueprint41 plugin [here](https://github.com/circles-arrows/functionalid/blob/master/blueprint41-1.0.1.jar?raw=true).
-* Download APOC plugin [here](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#_download_latest_release).
-
-1. After you've downloaded the plugins, stop the neo4j service.
-2. Put the plugins (jar-file) into your `<neo4j-home>\plugins` folder (e.g `C:\neo4j\plugins`).
-3. Start the neo4j service.
-
-**Important:** When using Neo4j 3.2 and above, security for procedures and functions has increased. To allow procedures, edit the configuration file `<neo4j-home>\conf\neo4j.conf` with `dbms.security.procedures.unrestricted=apoc.*,blueprint41.*`. See [Neo4j APOC Procedures](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#_notices).
