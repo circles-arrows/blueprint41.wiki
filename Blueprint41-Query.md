@@ -2,7 +2,7 @@
 
 Blueprint41 Query is based on cypher query language. See [Cypher Query Language](https://neo4j.com/developer/cypher-query-language).
 
-Using the database model, we generate classes that you can use to construct cypher queries in a fully type-safe manner. Unlike the magic string equivalent of these queries, their type safe cousins give you full intellisense support. The good thing is that manually written one-off code will generate a compile-time error as soon as the database model has refactored in an incompatible manner. This means that generated code and manually added tweaks would be guaranteed to be compatible.
+Using the database model, we generate classes that you can use to construct cypher queries in a fully type-safe manner. Unlike the magic string equivalent of these queries, their type safe cousins give you full IntelliSense support. The good thing is that manually written one-off code will generate a compile-time error as soon as the database model has refactored in an incompatible manner. This means that generated code and manually added tweaks would be guaranteed to be compatible.
 
 ### Create Compiled Query 
 
@@ -120,6 +120,6 @@ DisplayMoviesForActorName("Johnny Depp");
 
 You've successfully created the `Blueprint41` query and used to get the `Movie` records by `Person.name` (actor's name).
 
-Next topic will guide you on how to refactor the `MovieGraph` data store model.
+Next topic will guide you on how to refactor the `MovieGraph` datastore model.
 
-### **Next :** [Refactoring Model](https://hackmd.io/5uF86h-FSEaKoFNSqaXWmA?view)
+### **Next :** [Refactoring Model](https://github.com/circles-arrows/blueprint41/wiki/Refactoring-Model)
