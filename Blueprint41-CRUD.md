@@ -290,4 +290,4 @@ static void Main(string[] args)
 
 You've successfully created, read, updated and deleted a `Movie` record. Next topic, we will change the way on how we get the `Movie` records by using [Blueprint41 query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query).
 
-### **Next :** [Blueprint41 Query](https://hackmd.io/4glSdtriQ2Oridg_UeGM7g?view)
+### **Next :** [Blueprint41 Query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query)
