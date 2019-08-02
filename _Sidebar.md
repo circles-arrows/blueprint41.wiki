@@ -2,7 +2,7 @@
 * [What is Blueprint41 and why do I need it?](https://github.com/circles-arrows/blueprint41/wiki)
 * [Extension and Plugins](https://github.com/circles-arrows/blueprint41/wiki/Extension-and-Plugins)
 * [Getting Started](https://github.com/circles-arrows/blueprint41/wiki/Getting-Started)
-  * [Create Console Application Project](https://github.com/circles-arrows/blueprint41/wiki/C%23-console-application)
+  * [Create Console Application](https://github.com/circles-arrows/blueprint41/wiki/C%23-console-application)
   * [Define MovieGraph Model](https://github.com/circles-arrows/blueprint41/wiki/MovieGraph-Model)
   * [Generate Type-Safe Model](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model)
   * [CRUD](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-CRUD)
