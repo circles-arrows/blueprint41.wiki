@@ -1,11 +1,10 @@
 ## Defining the MovieGraph model
 
-
-
 In this topic, you will define the MovieGraph data store model, create entities, relationships and static data.
 
 Start by creating the default `FunctionalId` for the `MovieGraph` project.
 
+## Functional ID
 **Functional Id** is responsible for generating custom unique Id for a specific entity or node. The default functional ID will be used automatically to every entity that doesn’t have its own.
 
 **Important:** Always set the `FunctionalIds.Default` to avoid issues when running the blueprint41.
@@ -17,6 +16,8 @@ FunctionalIds.Default = FunctionalIds.New("Shared", "SH_", IdFormat.Numeric, 0);
 ```
 
 **Note:** Remove the line of code that will throw `NotImplementedException`.
+
+## Entities
 
 2.  Define the `Movie` entity. In the `Initial` method, add new properties `title`, `tagline` and `released` of type `string`. Add the new property `Uid` of type `int`, set `nullable` to `false` and set its `IndexType` to `IndexType.Unique`. Set the `Uid` property as the key for the `Movie` entity.
 
@@ -66,6 +67,8 @@ _**Important:** A Key is inherent to the Entity. The Entity can acquire Key from
 
 _**Warning:** Neo4j has a reserved property name `Id`. Don't add `Id` as property so that it won't experience unexpected behaviours._
 
+## Relationships
+
 3. Create relationships between entities. To create a relationship between `Person` (actor) and `Movie`, write or copy the following codes:
 
 ```csharp
@@ -77,7 +80,6 @@ Relations.New(Entities["Person"], Entities["Movie"], "ACTED_IN", "ACTED_IN")
 The `Relations.New(Entity, Entity, string, string)` method will create a relationship between the `Person` and the `Movie` entity.
 
 It accepts the following parameters:
-
 |Type   | Name                  | Description                             |
 |-------|-----------------------|-----------------------------------------|
 |Entity | inEntity              | Source entity                           |
@@ -124,6 +126,8 @@ Relations.New(Entities["Movie"], Entities["Genre"], "CONTAINS_GENRE", "CONTAINS_
          .SetInProperty("Genres", PropertyType.Collection);
 ```
 
+## Static Data
+
 4. Create static data for the `Genre` entity. Write or copy the codes below for the creation of static data.
 
 ```csharp
@@ -146,6 +150,7 @@ Entities["Genre"].Refactor.CreateNode(new { Uid = "15", Name = "Thriller" });
 
 **Important:** Make sure you have set the `HasStaticData` to `true` for the `Genre` entity.
 
+## Movie Graph Model
 5. Below is the final code for the definition of the `MovieGraph` data store model.
 
 ```csharp
