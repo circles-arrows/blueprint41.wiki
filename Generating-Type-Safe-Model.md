@@ -15,4 +15,4 @@ _**Important:** It is necessary to always rebuild the `MovieGraph.Model` project
 You've successfully generated the type-safe models from blueprint41 data store model.
 You haven’t yet created a new instance of a blueprint41 entity. Next topic will guide you on how to [create, retrieve, manipulate and delete a node](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-CRUD).
 
-### **Next :** [Blueprint41 CRUD](https://hackmd.io/dLoLbIBAQZqsqzk90K_X5Q?view)
+### **Next :** [Blueprint41 CRUD](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-CRUD)
