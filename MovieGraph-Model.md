@@ -246,4 +246,4 @@ protected void Initial()
 
 You've successfully created and defined the `MovieGraph` data store model. Next topic will guide you on how to [generate type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model) based on the entity that you have created in `DataStore` class.
 
-### **Next :** [Generating Type-Safe Model](https://hackmd.io/mcdYIrGxQPCmQ-ZCVGkDjw?view)
+### **Next :** [Generating Type-Safe Model](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model)
