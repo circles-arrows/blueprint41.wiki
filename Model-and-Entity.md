@@ -9,7 +9,7 @@
  ![Graph Database](https://s3.amazonaws.com/dev.assets.neo4j.com/wp-content/uploads/20170731095054/Property-Graph-Concepts-Simple.svg) 
 image from [www.neo4j.com](www.neo4j.com)
 
-When defining the database in the **Graph Modeller**, a **Model** represents as the database schema and **Entity** represents as labels of the nodes.
+When defining the database in the **Graph Modeller**, a **Model** represents the database schema and **Entity** represents as labels of the nodes.
  
 ![Person Model](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/PersonModel.png)
 
