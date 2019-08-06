@@ -2,7 +2,7 @@
 
 Blueprint41 Query is based on cypher query language. See [Cypher Query Language](https://neo4j.com/developer/cypher-query-language).
 
-Using the database model, we generate classes that you can use to construct cypher queries in a fully type-safe manner. Unlike the magic string equivalent of these queries, their type safe cousins give you full IntelliSense support. The good thing is that manually written one-off code will generate a compile-time error as soon as the database model has refactored in an incompatible manner. This means that generated code and manually added tweaks would be guaranteed to be compatible.
+Using the database model, we generate classes that you can use to construct cypher queries in a fully type-safe manner. Unlike the magic string equivalent of these queries, their type-safe cousins give you full IntelliSense support. The good thing is that a manually written one-off code will generate a compile-time error as soon as the database model has refactored in an incompatible manner. This means that generated code and manually added tweaks would be guaranteed to be compatible.
 
 ### Create Compiled Query 
 
@@ -25,7 +25,7 @@ private static void DisplayMoviesForActorName(string actorName)
             .Compile();
     }
     
-    List<Movie> movies = Movie.LoadWhere(query, new Parameter("ActorName", actorName
+    List<Movie> movies = Movie.LoadWhere(query, new Parameter("ActorName", actorName));
     
     if (movies.Count > 0)
     {
@@ -44,9 +44,9 @@ private static void DisplayMoviesForActorName(string actorName)
 }
 ```
 
-2. Getting the list of movies by an actor is pretty straightforward. The `Movie` class contains lots of convenience methods. For now we will be using the `LoadWhere` method.
+2. Getting the list of movies by an actor is pretty straightforward. The `Movie` class contains lots of convenience methods. For now, we will be using the `LoadWhere` method.
 
-The `LoadWhere` methods accepts a `CompileQuery` and an optional `Parameters`.
+The `LoadWhere` method accepts a `CompileQuery` and an optional `Parameters`.
 
 ```csharp
 List<Movie> movies = Movie.LoadWhere(query, new Parameter("ActorName", actorName));
@@ -120,6 +120,6 @@ DisplayMoviesForActorName("Johnny Depp");
 
 You've successfully created the `Blueprint41` query and used to get the `Movie` records by `Person.name` (actor's name).
 
-Next topic will guide you on how to refactor the `MovieGraph` datastore model.
+The next topic will guide you on how to refactor the `MovieGraph` datastore model.
 
 ### **Next :** [Refactoring Model](https://github.com/circles-arrows/blueprint41/wiki/Refactoring-Model)
