@@ -1,7 +1,7 @@
 # Refactoring Model
 This topic will guide you on how to refactor the Blueprint41 datastore model.
 
-The database meta-model is defined in C# code and represents a stricter version of the neo4j schema. It defines the types of nodes, which properties they have and the relations the node type can have. For the relations, it defines the multiplicity of the relationships. The database meta-model feels more like a class definition than a graph definition, which makes sense when you realize that the data eventually needs to be loaded into objects. Having a database meta-model in this way has the added advantage that the refactor actions can be applied to the data in the database as well as to the type safe model.
+The database meta-model is defined in C# code and represents a stricter version of the neo4j schema. It defines the types of nodes, which properties they have and the relations the node type can have. The relations define the multiplicity of relationships. The database meta-model feels more like a class definition than a graph definition, which makes sense when you realize that the data eventually needs to be loaded into objects. Having a database meta-model in this way has the added advantage that the refactor actions can be applied to the data in the database as well as to the type-safe model.
 
 ## Refactor the `Movie` and `Person` entity
 
@@ -54,11 +54,11 @@ protected void RefactorProperties()
 }
 ```
 
-2. After implementing the code for refactoring the datastore model, next step is to generate the type-safe models based on the updated data store model. Make sure to Build the `MovieGraph.Model` and `Run Custom Tool` the `Generate.tt` on `MovieGraph.Generated`. See [generate type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model).
+2. After implementing the code for refactoring the datastore model, the next step is to generate the type-safe models based on the updated data store model. Make sure to Build the `MovieGraph.Model` and `Run Custom Tool` the `Generate.tt` on `MovieGraph.Generated`. See [generate type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model).
 
 3.  Run the **"MovieGraph"** application. Select **Debug > Start Debugging** or you can press **F5**.
 
-       Oopps! There are errors while compiling the "MovieGraph" project.
+       Oops! There are errors while compiling the "MovieGraph" project.
 
 ![Refactor-Compile Error](https://i.imgur.com/aK9KYpJ.png)
 
@@ -90,7 +90,7 @@ After updating the codes, build the **"MovieGraph"** project to check if there a
 
 ![Fix](https://i.imgur.com/UPulm6m.png)
 
-As you can see, the `Movie` property names has not yet changed.
+As you can see, the `Movie` property names have not yet changed.
 
 6.  Comment the lines where these methods called `CreateMoviesAndActors`, `DeleteMovie`, `UpdateMovie` and `DisplayMoviesForActorName`. Leave the method `GetMoviesAndTheActors` uncommented, then press **F5** to run the **"MovieGraph"** application.
 
