@@ -76,10 +76,27 @@ Relations.New(Entities["Person"], Entities["Movie"], "ACTED_IN", "ACTED_IN")
          .SetInProperty("ActedMovies", PropertyType.Collection)
          .SetOutProperty("Actors", PropertyType.Collection);
 ```
+The Generated classes will produce the following:
+```csharp
+public class Person 
+{
+    public IEnumerable<Movie> ActedMovies { get; set; }
+    ...
+}
+
+public class Movie
+{
+    public IEnumerable<Person> Actors{ get; set; }
+    ...
+}
+```
+*** More on [Generating Type-Safe Model](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model)
+
 
 The `Relations.New(Entity, Entity, string, string)` method will create a relationship between the `Person` and the `Movie` entity.
 
 It accepts the following parameters:
+
 |Type   | Name                  | Description                             |
 |-------|-----------------------|-----------------------------------------|
 |Entity | inEntity              | Source entity                           |
