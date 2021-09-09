@@ -11,6 +11,8 @@ Using the database model, we generate classes that you can use to construct cyph
 ```csharp
 private static void DisplayMoviesForActorName(string actorName)
 {
+    List<Movie> movies = new List<Movie>();
+
     using (Transaction.Begin())
     {
         var query = Transaction.CompiledQuery
@@ -23,9 +25,9 @@ private static void DisplayMoviesForActorName(string actorName)
             .Where(actor.name == Parameter.New<string>("ActorName"))
             .Return(movie)
             .Compile();
+
+        movies = Movie.LoadWhere(query, new Parameter("ActorName", actorName));
     }
-    
-    List<Movie> movies = Movie.LoadWhere(query, new Parameter("ActorName", actorName));
     
     if (movies.Count > 0)
     {
