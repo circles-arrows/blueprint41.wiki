@@ -21,7 +21,7 @@ using Domain.Data.Query;
 
 ```csharp
 PersistenceProvider.CurrentPersistenceProvider =
-    new Neo4JPersistenceProvider($"bolt://localhost:7687", $"neo4j", $"neo");
+    new Neo4jPersistenceProvider($"bolt://localhost:7687", $"neo4j", $"neo");
 ```
 
 3. In the `Main` method, create an instance of your datastore model `DataStore` and call the `Execute` method to perform a database upgrade if it already exists or creates the database if it's not.
