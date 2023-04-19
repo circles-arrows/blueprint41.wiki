@@ -11,7 +11,7 @@ Before your application can access the database using Blueprint41, you need to l
 ```csharp
 using Blueprint41;
 using Blueprint41.Core;
-using Blueprint41.Neo4j.Persistence;
+using neo4j = Blueprint41.Neo4j.Persistence.Driver.v4;  // Driver.v5 will be coming soon
 using Domain.Data.Manipulation;
 using MovieGraph.Model;
 using Domain.Data.Query;
@@ -20,8 +20,8 @@ using Domain.Data.Query;
 2. In the `Main` method, set up the database connection, specify the database server and its authentication credentials.
 
 ```csharp
-PersistenceProvider.CurrentPersistenceProvider =
-    new Neo4jPersistenceProvider($"bolt://localhost:7687", $"neo4j", $"neo");
+neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+PersistenceProvider.CurrentPersistenceProvider = driver;
 ```
 
 3. In the `Main` method, create an instance of your datastore model `DataStore` and call the `Execute` method to perform a database upgrade if it already exists or creates the database if it's not.
@@ -106,8 +106,8 @@ This code will add `Person` `keanu` and `laurence` as `Actors` on the `Matrix` `
 ```csharp
 static void Main(string[] args)
 {
-    PersistenceProvider.CurrentPersistenceProvider =
-        new Neo4JPersistenceProvider($"bolt://localhost:7687", $"neo4j", $"neo");
+    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+    PersistenceProvider.CurrentPersistenceProvider = driver;
 
     Datastore model = new Datastore();
     model.Execute(true);
@@ -159,14 +159,14 @@ private static void GetMoviesAndTheActors()
 ```csharp
 static void Main(string[] args)
 {
-    PersistenceProvider.CurrentPersistenceProvider =
-        new Neo4JPersistenceProvider($"bolt://localhost:7687", $"neo4j", $"neo");
+    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+    PersistenceProvider.CurrentPersistenceProvider = driver;
 
     Datastore model = new Datastore();
     model.Execute(true);
 
     //CreateMoviesAndActors();
-    //
+    
     GetMoviesAndTheActors();
 
     Console.ReadKey();
@@ -210,8 +210,8 @@ private static void DeleteMovie(string movieTitle)
 ```csharp
 static void Main(string[] args)
 {
-    PersistenceProvider.CurrentPersistenceProvider =
-        new Neo4JPersistenceProvider($"bolt://localhost:7687", $"neo4j", $"neo");
+    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+    PersistenceProvider.CurrentPersistenceProvider = driver;
 
     Datastore model = new Datastore();
     model.Execute(true);
@@ -266,8 +266,8 @@ private static void UpdateMovie()
 ```csharp
 static void Main(string[] args)
 {
-    PersistenceProvider.CurrentPersistenceProvider =
-        new Neo4JPersistenceProvider($"bolt://localhost:7687", $"neo4j", $"neo");
+    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+    PersistenceProvider.CurrentPersistenceProvider = driver;
 
     Datastore model = new Datastore();
     model.Execute(true);
