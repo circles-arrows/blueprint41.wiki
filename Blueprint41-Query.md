@@ -86,8 +86,8 @@ _**Note:** Comment the methods: `CreateRecords`, `UpdateRecord`, `DeleteRecord` 
 ```csharp
 static void Main(string[] args)
 {
-    PersistenceProvider.CurrentPersistenceProvider =
-      new Neo4JPersistenceProvider($"bolt://localhost:7687", $"neo4j", $"neo");
+    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+    PersistenceProvider.CurrentPersistenceProvider = driver;
 
     Datastore model = new Datastore();
     model.Execute(true);
