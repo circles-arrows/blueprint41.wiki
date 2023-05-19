@@ -6,8 +6,8 @@ Before getting started with Blueprint41 we must first install required plugins f
 
 ### Installation
 
-* Download Blueprint41 plugin for Neo4j v5 [here](https://github.com/circles-arrows/functionalid/blob/master/blueprint41-5.0.0.jar?raw=true), for Neo4j v4 [here](https://github.com/circles-arrows/functionalid/blob/master/blueprint41-4.0.3.jar?raw=true) and for Neo4j v3 [here](https://github.com/circles-arrows/functionalid/blob/master/blueprint41-1.0.3.jar?raw=true).
-* Download APOC plugin for Neo4j v5 [here](https://github.com/neo4j/apoc/releases) and for Neo4j v4 and older [here](https://github.com/neo4j-contrib/neo4j-apoc-procedures/releases).
+* Download Blueprint41 plugin for [Neo4j v5](https://github.com/circles-arrows/functionalid/blob/master/blueprint41-5.0.0.jar?raw=true), [Neo4j v4](https://github.com/circles-arrows/functionalid/blob/master/blueprint41-4.0.3.jar?raw=true) or [Neo4j v3](https://github.com/circles-arrows/functionalid/blob/master/blueprint41-1.0.3.jar?raw=true).
+* Download APOC plugin for [Neo4j v5](https://github.com/neo4j/apoc/releases) or look at the [older versions](https://github.com/neo4j-contrib/neo4j-apoc-procedures/releases).
 
 1. After you've downloaded the plugins, stop the neo4j service.
 2. Put the plugins (jar-file) into your `<neo4j-home>\plugins` folder (e.g `C:\neo4j\plugins`).
