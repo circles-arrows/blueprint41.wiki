@@ -69,7 +69,7 @@ _**Warning:** Neo4j has a reserved property name `Id`. Don't add `Id` as propert
 
 ## Relationships
 
-3. Create relationships between entities. To create a relationship between `Person` (actor) and `Movie`, write or copy the following codes:
+3. Create relationships between entities. To create a relationship between `Person` (actor) and `Movie`, copy the codes below and paste it on the `Initial` method.
 
 ```csharp
 Relations.New(Entities["Person"], Entities["Movie"], "ACTED_IN", "ACTED_IN")
