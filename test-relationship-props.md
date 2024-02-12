@@ -10,7 +10,7 @@ Start by creating the default **`FunctionalId`** for the **`MovieGraph`** projec
 
 **Functional Id** is responsible for generating custom unique Id for a specific entity or node. The default functional ID will be used automatically to every entity that doesn’t have its own.
 
-> 📝 **Important:** Always set the **`FunctionalIds.Default`** to avoid issues when running the blueprint41.
+> _⚠️ **Important:** Always set the **`FunctionalIds.Default`** to avoid issues when running the blueprint41._
 
 1. On the **`MovieGraph.Model`** project, select the file **`Datastore.cs`**. In the **`Initial`** method, write or copy the code below to provide the format for the default **`FunctionalId`**. For more details, see [Functional ID](https://github.com/circles-arrows/functionalid/blob/master/README.md).
 
@@ -55,9 +55,9 @@ Entities.New("Genre")
 
 > 📝 **Note:** For the **`Genre`** entity, set the **`HasStaticData`** to **`true`**, so that it can contain static data.
 
-> 📝 _**Important:** A Key is inherent to the Entity. The Entity can acquire Key from a Base class or another Entity. In the **`AddProperty`** method, you must specify its **`IndexType`** as **`Unique`**. Perform the **`SetKey`** method and pass the property name as the first argument and set the second argument as a boolean value to allow auto-generated key or not._
+> ⚠️ _**Important:** A Key is inherent to the Entity. The Entity can acquire Key from a Base class or another Entity. In the **`AddProperty`** method, you must specify its **`IndexType`** as **`Unique`**. Perform the **`SetKey`** method and pass the property name as the first argument and set the second argument as a boolean value to allow auto-generated key or not._
 
-_**Warning:** Neo4j has a reserved property name **`Id`**. Don't add **`Id`** as property so that it won't experience unexpected behaviours._
+> ⚠️ _**Warning:** Neo4j has a reserved property name **`Id`**. Don't add **`Id`** as property so that it won't experience unexpected behaviours._
 
 ## Relationships
 
@@ -154,7 +154,7 @@ Entities["Genre"].Refactor.CreateNode(new { Uid = "14", Name = "Talk-Show" });
 Entities["Genre"].Refactor.CreateNode(new { Uid = "15", Name = "Thriller" });
 ```
 
-**Important:** Make sure you have set the **`HasStaticData`** to **`true`** for the **`Genre`** entity.
+> ⚠️ _**Important:** Make sure you have set the **`HasStaticData`** to **`true`** for the **`Genre`** entity._
 
 ## Movie Graph Model
 5. Below is the final code for the definition of the **`MovieGraph`** data store model.
