@@ -57,11 +57,11 @@ Entities.New("Genre")
 
 _**Important:** A Key is inherent to the Entity. The Entity can acquire Key from a Base class or another Entity. In the **`AddProperty`** method, you must specify its **`IndexType`** as **`Unique`**. Perform the **`SetKey`** method and pass the property name as the first argument and set the second argument as a boolean value to allow auto-generated key or not._
 
-_**Warning:** Neo4j has a reserved property name `Id`. Don't add `Id` as property so that it won't experience unexpected behaviours._
+_**Warning:** Neo4j has a reserved property name **`Id`**. Don't add **`Id`** as property so that it won't experience unexpected behaviours._
 
 ## Relationships
 
-3. Create relationships between entities. To create a relationship between `Person` (actor) and `Movie`, copy the codes below and paste it on the `Initial` method.
+3. Create relationships between entities. To create a relationship between **`Person`** (actor) and **`Movie`**, copy the codes below and paste it on the `Initial` method.
 
 ```csharp
 Relations.New(Entities["Person"], Entities["Movie"], "ACTED_IN", "ACTED_IN")
@@ -86,7 +86,7 @@ public class Movie
 *** More on [Generating Type-Safe Model](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model)
 
 
-The `Relations.New(Entity, Entity, string, string)` method will create a relationship between the `Person` and the `Movie` entity.
+The **`Relations.New(Entity, Entity, string, string)`** method will create a relationship between the **`Person`** and the **`Movie`** entity.
 
 It accepts the following parameters:
 
@@ -97,13 +97,13 @@ It accepts the following parameters:
 |string | name                  | Relationship name                       |
 |string | neo4jRelationshipType | Relationship name in the Neo4j database |
 
-The `SetInProperty(string, PropertyType)` method accepts parameters for the property name and property type in the **source** entity.
+The **`SetInProperty(string, PropertyType)`** method accepts parameters for the property name and property type in the **source** entity.
 
-The `SetOutProperty(string, PropertyType)` method accepts parameters for the property name and property type in the **target** entity.
+The **`SetOutProperty(string, PropertyType)`** method accepts parameters for the property name and property type in the **target** entity.
 
-The `AddProperty(string, type, boolean, indexType)` method accepts parameters for the property name, property type, nullability (true by default), and IndexType (None by default).
+The **`AddProperty(string, type, boolean, indexType)`** method accepts parameters for the property name, property type, nullability (true by default), and IndexType (None by default).
 
-Define other relationships. Write or copy the codes below and paste it on the `Initial` method.
+Define other relationships. Write or copy the codes below and paste it on the **`Initial`** method.
 
 ```csharp
 Relations.New(Entities["Person"], Entities["Movie"], "DIRECTED", "DIRECTED")
@@ -133,7 +133,7 @@ Relations.New(Entities["Movie"], Entities["Genre"], "CONTAINS_GENRE", "CONTAINS_
 
 ## Static Data
 
-4. Create static data for the `Genre` entity. Write or copy the codes below for the creation of static data.
+4. Create static data for the **`Genre`** entity. Write or copy the codes below for the creation of static data.
 
 ```csharp
 Entities["Genre"].Refactor.CreateNode(new { Uid = "1", Name = "Action" });
@@ -153,10 +153,10 @@ Entities["Genre"].Refactor.CreateNode(new { Uid = "14", Name = "Talk-Show" });
 Entities["Genre"].Refactor.CreateNode(new { Uid = "15", Name = "Thriller" });
 ```
 
-**Important:** Make sure you have set the `HasStaticData` to `true` for the `Genre` entity.
+**Important:** Make sure you have set the **`HasStaticData`** to **`true`** for the **`Genre`** entity.
 
 ## Movie Graph Model
-5. Below is the final code for the definition of the `MovieGraph` data store model.
+5. Below is the final code for the definition of the **`MovieGraph`** data store model.
 
 ```csharp
 protected void Initial()
@@ -227,6 +227,6 @@ protected void Initial()
 }
 ```
 
-You've successfully created and defined the `MovieGraph` data store model. Next topic will guide you on how to [generate type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model) based on the entity that you have created in `DataStore` class.
+You've successfully created and defined the **`MovieGraph`** data store model. Next topic will guide you on how to [generate type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model) based on the entity that you have created in **`DataStore`** class.
 
 ### **Next :** [Generating Type-Safe Model](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model)
