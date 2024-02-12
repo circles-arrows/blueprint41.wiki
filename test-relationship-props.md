@@ -12,7 +12,7 @@ Start by creating the default **`FunctionalId`** for the **`MovieGraph`** projec
 
 **Important:** Always set the **`FunctionalIds.Default`** to avoid issues when running the blueprint41.
 
-1. On the **`MovieGraph.Model`** project, select the file** `Datastore.cs`**. In the **`Initial`** method, write or copy the code below to provide the format for the default **`FunctionalId`**. For more details, see [Functional ID](https://github.com/circles-arrows/functionalid/blob/master/README.md).
+1. On the **`MovieGraph.Model`** project, select the file **`Datastore.cs`**. In the **`Initial`** method, write or copy the code below to provide the format for the default **`FunctionalId`**. For more details, see [Functional ID](https://github.com/circles-arrows/functionalid/blob/master/README.md).
 
 ```csharp
 FunctionalIds.Default = FunctionalIds.New("Shared", "SH_", IdFormat.Numeric, 0);
@@ -61,7 +61,7 @@ _**Warning:** Neo4j has a reserved property name **`Id`**. Don't add **`Id`** as
 
 ## Relationships
 
-3. Create relationships between entities. To create a relationship between **`Person`** (actor) and **`Movie`**, copy the codes below and paste it on the `Initial` method.
+3. Create relationships between entities. To create a relationship between **`Person`** (actor) and **`Movie`**, copy the codes below and paste it on the **`Initial`** method.
 
 ```csharp
 Relations.New(Entities["Person"], Entities["Movie"], "ACTED_IN", "ACTED_IN")
