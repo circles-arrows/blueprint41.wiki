@@ -22,7 +22,7 @@ FunctionalIds.Default = FunctionalIds.New("Shared", "SH_", IdFormat.Numeric, 0);
 
 ## Entities
 
-2.  Define the **`Movie`** entity. In the **`Initial`** method, add new properties **`title`**, **`tagline`** and** `released`** of type **`string`**. Add the new property **`Uid`** of type **`int`**, set **`nullable`** to **`false`** and set its **`IndexType`** to **`IndexType.Unique`**. Set the **`Uid`** property as the key for the **`Movie**` entity.
+2.  Define the **`Movie`** entity. In the **`Initial`** method, add new properties **`title`**, **`tagline`** and **`released`** of type **`string`**. Add the new property **`Uid`** of type **`int`**, set **`nullable`** to **`false`** and set its **`IndexType`** to **`IndexType.Unique`**. Set the **`Uid`** property as the key for the **`Movie`** entity.
 
 ```csharp
 Entities.New("Movie")
