@@ -1,28 +1,28 @@
 ## Defining the MovieGraph model
 
-In this topic, you will define the MovieGraph data store model, create entities, relationships and static data.
+In this topic, you will define the **`MovieGraph`** data store model, create entities, relationships and static data.
 
 ![image](https://github.com/circles-arrows/blueprint41/assets/121929116/ae02e014-284d-451b-87c1-412cf5200a96)
 
 
-Start by creating the default `FunctionalId` for the `MovieGraph` project.
+Start by creating the default **`FunctionalId`** for the **`MovieGraph`** project.
 
 ## Functional ID
 **Functional Id** is responsible for generating custom unique Id for a specific entity or node. The default functional ID will be used automatically to every entity that doesn’t have its own.
 
-**Important:** Always set the `FunctionalIds.Default` to avoid issues when running the blueprint41.
+**Important:** Always set the **`FunctionalIds.Default`** to avoid issues when running the blueprint41.
 
-1. On the `MovieGraph.Model` project, select the file `Datastore.cs`. In the `Initial` method, write or copy the code below to provide the format for the default `FunctionalId`. For more details, see [Functional ID](https://github.com/circles-arrows/functionalid/blob/master/README.md).
+1. On the **`MovieGraph.Model`** project, select the file** `Datastore.cs`**. In the **`Initial`** method, write or copy the code below to provide the format for the default **`FunctionalId`**. For more details, see [Functional ID](https://github.com/circles-arrows/functionalid/blob/master/README.md).
 
 ```csharp
 FunctionalIds.Default = FunctionalIds.New("Shared", "SH_", IdFormat.Numeric, 0);
 ```
 
-**Note:** Remove the line of code that will throw `NotImplementedException`.
+**Note:** Remove the line of code that will throw **`NotImplementedException`**.
 
 ## Entities
 
-2.  Define the `Movie` entity. In the `Initial` method, add new properties `title`, `tagline` and `released` of type `string`. Add the new property `Uid` of type `int`, set `nullable` to `false` and set its `IndexType` to `IndexType.Unique`. Set the `Uid` property as the key for the `Movie` entity.
+2.  Define the **`Movie`** entity. In the **`Initial`** method, add new properties **`title`**, **`tagline`** and** `released`** of type **`string`**. Add the new property **`Uid`** of type **`int`**, set **`nullable`** to **`false`** and set its **`IndexType`** to **`IndexType.Unique`**. Set the **`Uid`** property as the key for the **`Movie**` entity.
 
 ```csharp
 Entities.New("Movie")
@@ -33,11 +33,11 @@ Entities.New("Movie")
         .SetKey("Uid", true);
 ```
 
-The `Entities.New(string)` method will create the entity `Movie` and accepts a parameter as type string for its entity name.
+The **`Entities.New(string)`** method will create the entity **`Movie`** and accepts a parameter as type string for its entity name.
 
-The `AddProperty(string, type, boolean, indexType)` method accepts parameters for the property name, property type, nullability (true by default), and IndexType (None by default).
+The **`AddProperty(string, type, boolean, indexType)`** method accepts parameters for the property name, property type, nullability (true by default), and IndexType (None by default).
 
-Define the other entities (`Person`, `MovieReview`, `MovieRole`, `Genre`). Write or copy the codes below and paste it on the `Initial` method.
+Define the other entities (**`Person`** and **`Genre`**). Write or copy the codes below and paste it on the **`Initial`** method.
 
 ```csharp
 Entities.New("Person")
@@ -53,9 +53,9 @@ Entities.New("Genre")
         .AddProperty("Name", typeof(string), false);
 ```
 
-**Note:** For the `Genre` entity, set the `HasStaticData` to `true`, so that it can contain static data.
+**Note:** For the **`Genre`** entity, set the **`HasStaticData`** to **`true`**, so that it can contain static data.
 
-_**Important:** A Key is inherent to the Entity. The Entity can acquire Key from a Base class or another Entity. In the `AddProperty `method, you must specify its `IndexType` as `Unique`. Perform the `SetKey` method and pass the property name as the first argument and set the second argument as a boolean value to allow auto-generated key or not._
+_**Important:** A Key is inherent to the Entity. The Entity can acquire Key from a Base class or another Entity. In the **`AddProperty`** method, you must specify its **`IndexType`** as **`Unique`**. Perform the **`SetKey`** method and pass the property name as the first argument and set the second argument as a boolean value to allow auto-generated key or not._
 
 _**Warning:** Neo4j has a reserved property name `Id`. Don't add `Id` as property so that it won't experience unexpected behaviours._
 
