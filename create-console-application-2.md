@@ -9,11 +9,17 @@ This topic contains a step-by-step introduction to building a simple C# .NET con
 ## A simple console application
 Begin by creating a "MovieGraph" project solution. Follow these steps:
 
-1. Launch Visual Studio 2017. Select **File > New > Project** from the menu bar. In the _New Project*_ dialog, select the **Visual C#** node. Then select the **Blueprint41** project template. In the **Name** text box, type "MovieGraph". Select the **OK** button.
+1. Launch Visual Studio. Select **File > New > Project** from the menu bar. In the _New Project*_ dialog, search the **Blueprint41** project template and click **Next**. 
 
-![New Project](https://i.imgur.com/rYV2J4S.png)
+![New Project](https://github.com/circles-arrows/blueprint41/assets/121929116/bec69ace-8846-4c7a-9219-f2ce3d586206)
+
+In the **Project Name** text box, type "MovieGraph" and click the **Create** button.
+
+![Create Project](https://github.com/circles-arrows/blueprint41/assets/121929116/292db590-a4fe-4c46-ab77-46b8788ad507)
 
 2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `MovieGraph.Model` and `MovieGraph.Generated` and it has already the Blueprint41 NuGet package reference. 
+
+![Blueprint41 Solution](https://github.com/circles-arrows/blueprint41/assets/121929116/4d5432b6-0a24-4852-9df8-a65671b3c412)
 
 ![Blueprint41 Solution](https://i.imgur.com/OzdGPgt.png)
 
