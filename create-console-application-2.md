@@ -23,7 +23,7 @@ In the **Project Name** text box, type "MovieGraph" and click the **Create** but
 
    The `MovieGraph.Model` project contains a class `Datastore` which inherits from `Blueprint41`'s `DatastoreModel` and the `MovieGraph.Generated` project contains folders (Entities, Nodes, Relationships) and the "Generate.tt" file.
 
-3. Add new project "MovieGraph" console application. Select **File > Add > New Project** from the menu bar. In the _**Add New Project**_ dialog, select the **Visual C#** node. Then select the **Console App (.NET Framework)** project template. In the **Name** text box, type "MovieGraph". Select the **Browse** button.
+3. Add new project "MovieGraph" console application. Select **File > Add > New Project** from the menu bar. In the _Add New Project*_ dialog, select the **Visual C#** node. Then select the **Console App (.NET Framework)** project template. In the **Name** text box, type "MovieGraph". Select the **Browse** button.
 
 ![Add New Project](https://github.com/circles-arrows/blueprint41/assets/121929116/4ae7b4f8-1f91-4bc6-86b4-1dbf223eb285)
 
