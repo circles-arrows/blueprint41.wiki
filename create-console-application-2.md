@@ -29,11 +29,12 @@ In the **Project Name** text box, type "MovieGraph" and click the **Create** but
 
    Select the **MovieGraph** folder and click **Select Folder**. 
 
+![Folder](https://i.imgur.com/XU78Xwr.png)
+
 ![image](https://github.com/circles-arrows/blueprint41/assets/121929116/02b61a21-bcaf-4889-8df1-2d3dedb8877d)
 
 In the _**Additional information**_ page, select the **Create** button to create the project.
 
-![Folder](https://i.imgur.com/XU78Xwr.png)
 ![Folder](https://github.com/circles-arrows/blueprint41/assets/121929116/f7de8c43-817e-4c80-af60-a8ace4d162d1)
 
    Set the "MovieGraph" console application as startup project, right-click the "MovieGraph" project and click **Set as StartUp Project**. The C# Console Application template automatically creates a class `Program` with a single method `Main`. `Main` is automatically executed by the runtime when it launches the application.
