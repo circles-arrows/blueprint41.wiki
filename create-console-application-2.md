@@ -1,0 +1,45 @@
+# Create a C# console application with Blueprint41
+This topic contains a step-by-step introduction to building a simple C# .NET console application with Blueprint41. 
+
+## Prerequisites
+* Install [Neo4j](https://neo4j.com) server on your machine.
+* Download the Neo4j [plugins](https://github.com/circles-arrows/blueprint41/wiki/Extension-and-Plugins#neo4j-plugins).
+* Install the [Blueprint41 extension](https://marketplace.visualstudio.com/items?itemName=Xirqlz.Blueprint41) for Visual Studio project template.
+
+## A simple console application
+Begin by creating a "MovieGraph" project solution. Follow these steps:
+
+1. Launch Visual Studio 2017. Select **File > New > Project** from the menu bar. In the _New Project*_ dialog, select the **Visual C#** node. Then select the **Blueprint41** project template. In the **Name** text box, type "MovieGraph". Select the **OK** button.
+
+![New Project](https://i.imgur.com/rYV2J4S.png)
+
+2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `MovieGraph.Model` and `MovieGraph.Generated` and it has already the Blueprint41 NuGet package reference. 
+
+![Blueprint41 Solution](https://i.imgur.com/OzdGPgt.png)
+
+   The `MovieGraph.Model` project contains a class `Datastore` which inherits from `Blueprint41`'s `DatastoreModel` and the `MovieGraph.Generated` project contains folders (Entities, Nodes, Relationships) and the "Generate.tt" file.
+
+3. Add new project "MovieGraph" console application. Select **File > Add > New Project** from the menu bar. In the _Add New Project*_ dialog, select the **Visual C#** node. Then select the **Console App (.NET Framework)** project template. In the **Name** text box, type "MovieGraph". Select the **Browse** button.
+
+![Add New Project](https://i.imgur.com/m6p5UYH.png)
+
+   Select the **MovieGraph** folder and click **Select Folder**. In the _Add New Project*_ dialog, select the **OK** button to create the project.
+
+![Folder](https://i.imgur.com/XU78Xwr.png)
+
+   Set the "MovieGraph" console application as startup project, right-click the "MovieGraph" project and click **Set as StartUp Project**. The C# Console Application template automatically creates a class `Program` with a single method `Main`. `Main` is automatically executed by the runtime when it launches the application.
+
+![ConsoleApp](https://i.imgur.com/LEXafTc.png)
+
+4. Add References to `MovieGraph` Console Application. Right-click `MovieGraph` project, select **Add > Reference**. In the _Reference Manager*_ dialog, select **Projects** node, check the `MovieGraph.Generated` and `MovieGraph.Model` projects. Select the **OK** button.
+
+![AddReference](https://i.imgur.com/1mBAzVm.png)
+
+  Add Blueprint41 Nuget package reference to "MovieGraph" Console Application.
+Select **Tools > NuGet Package Manager > Package Manager Console** from the menu bar. In the **NuGet Package Manager Console**, type `Install-Package Blueprint41` and wait until the Blueprint41 and necessary packages successfully installs.
+
+![Blueprint41 Solution](https://i.imgur.com/98L4XUe.png)
+
+You've created the "MovieGraph" console application using the Blueprint41 project template and successfully added the project references and the Blueprint41 package on it. On the next topics, we'll discuss the step-by-step guide on how to create entities and [generating type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model).
+
+### **Next :** [Defining the MovieGraph Model](https://github.com/circles-arrows/blueprint41/wiki/MovieGraph-Model)    
