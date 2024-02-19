@@ -29,6 +29,8 @@ In the **Project Name** text box, type "MovieGraph" and click the **Create** but
 
    Select the **MovieGraph** folder and click **Select Folder**. 
 
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/02b61a21-bcaf-4889-8df1-2d3dedb8877d)
+
 In the _**Additional information**_ page, select the **Create** button to create the project.
 
 ![Folder](https://i.imgur.com/XU78Xwr.png)
