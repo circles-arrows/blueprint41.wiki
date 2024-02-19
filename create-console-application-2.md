@@ -11,26 +11,22 @@ Begin by creating a "MovieGraph" project solution. Follow these steps:
 
 1. Launch Visual Studio. Select **File > New > Project** from the menu bar. In the _New Project*_ dialog, search the **Blueprint41** project template and click **Next**. 
 
-![New Project](https://github.com/circles-arrows/blueprint41/assets/121929116/bec69ace-8846-4c7a-9219-f2ce3d586206)
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/974c7bfb-f4ad-4c49-9f00-b4c9a89e4a4d)
+![New Project](https://github.com/circles-arrows/blueprint41/assets/121929116/974c7bfb-f4ad-4c49-9f00-b4c9a89e4a4d)
 
 In the **Project Name** text box, type "MovieGraph" and click the **Create** button.
 
-![Create Project](https://github.com/circles-arrows/blueprint41/assets/121929116/292db590-a4fe-4c46-ab77-46b8788ad507)
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/0ef267d8-7ca5-4b0b-9f3a-73bf8acb1ebc)
+![Create Project](https://github.com/circles-arrows/blueprint41/assets/121929116/0ef267d8-7ca5-4b0b-9f3a-73bf8acb1ebc)
 
 2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `MovieGraph.Model` and `MovieGraph.Generated` and it has already the Blueprint41 NuGet package reference. 
 
-![Blueprint41 Solution](https://github.com/circles-arrows/blueprint41/assets/121929116/4d5432b6-0a24-4852-9df8-a65671b3c412)
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/91e70f9b-7225-48b9-8d81-bcb9fd0b453e)
-
-![Blueprint41 Solution](https://i.imgur.com/OzdGPgt.png)
+![Blueprint41 Solution](https://github.com/circles-arrows/blueprint41/assets/121929116/91e70f9b-7225-48b9-8d81-bcb9fd0b453e)
 
    The `MovieGraph.Model` project contains a class `Datastore` which inherits from `Blueprint41`'s `DatastoreModel` and the `MovieGraph.Generated` project contains folders (Entities, Nodes, Relationships) and the "Generate.tt" file.
 
 3. Add new project "MovieGraph" console application. Select **File > Add > New Project** from the menu bar. In the _Add New Project*_ dialog, select the **Visual C#** node. Then select the **Console App (.NET Framework)** project template. In the **Name** text box, type "MovieGraph". Select the **Browse** button.
 
-![Add New Project](https://i.imgur.com/m6p5UYH.png)
+![Add New Project](https://github.com/circles-arrows/blueprint41/assets/121929116/1117b9ae-3016-4f94-bb55-257d98150c9a)
+![Add New Project](https://github.com/circles-arrows/blueprint41/assets/121929116/4ae7b4f8-1f91-4bc6-86b4-1dbf223eb285)
 
    Select the **MovieGraph** folder and click **Select Folder**. In the _Add New Project*_ dialog, select the **OK** button to create the project.
 
