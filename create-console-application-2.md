@@ -20,6 +20,7 @@ In the **Project Name** text box, type "MovieGraph" and click the **Create** but
 2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `MovieGraph.Model` and `MovieGraph.Generated` and it has already the Blueprint41 NuGet package reference. 
 
 ![Blueprint41 Solution](https://github.com/circles-arrows/blueprint41/assets/121929116/4d5432b6-0a24-4852-9df8-a65671b3c412)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/91e70f9b-7225-48b9-8d81-bcb9fd0b453e)
 
 ![Blueprint41 Solution](https://i.imgur.com/OzdGPgt.png)
 
