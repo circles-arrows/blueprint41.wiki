@@ -6,7 +6,7 @@ _**Important:** It is necessary to always rebuild the `MovieGraph.Model` project
 
 1. On the `MovieGraph.Generated` project, right-click the file `Generate.tt` and select **Run Custom Tool**.
 
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/9940941d-fb66-4e7d-96b4-123b7b65170b)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/da1a6ebf-5d2b-4904-8880-44ec5c76d06d)
 
 2. After running the custom tool, on the `MovieGraph.Generated` project, expand the folders to see the generated files.
 
