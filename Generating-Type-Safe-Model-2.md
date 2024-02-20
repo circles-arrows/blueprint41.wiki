@@ -10,7 +10,7 @@ _**Important:** It is necessary to always rebuild the `MovieGraph.Model` project
 
 2. After running the custom tool, on the `MovieGraph.Generated` project, expand the folders to see the generated files.
 
-![](https://i.imgur.com/UA9QKs0.png)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/fe812497-6db5-4644-acd2-2d320a0f84d0)
 
 You've successfully generated the type-safe models from blueprint41 data store model.
 You haven’t yet created a new instance of a blueprint41 entity. Next topic will guide you on how to [create, retrieve, manipulate and delete a node](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-CRUD).
