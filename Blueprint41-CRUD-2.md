@@ -123,7 +123,7 @@ toyStory.AddActor(keanu, roles: new string[] { "Duke Caboom (voice)" });
 toyStory.AddGenre(Genre.Load(Genre.StaticData.Name.Animation)!);
 
 ```
-This code will add `Person` `keanu` and `laurence` as `Actors` on the `The Matrix` movie, and `tom` on `"Cloud Atlas"` movie. The `Movie` `Matrix` will also have `Action` and `Sci-Fi` genres; `Sci-Fi` for `"Cloud Atlas"` `Movie`.
+This code will add `Person` `keanu` and `laurence` as `Actors` on the `"The Matrix"` movie, and `tom` on `"Cloud Atlas"` movie. The `Movie` `Matrix` will also have `Action` and `Sci-Fi` genres; `Sci-Fi` for `"Cloud Atlas"` `Movie`.
 
 3. In the `Main` method, call the `CreateMoviesAndActors` method.
 
