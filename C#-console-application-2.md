@@ -49,6 +49,7 @@ In the _**Additional information**_ page, select the **Create** button to create
 Select **Tools > NuGet Package Manager > Package Manager Console** from the menu bar. In the **NuGet Package Manager Console**, type `Install-Package Blueprint41` and wait until the Blueprint41 and necessary packages successfully installs.
 
 ![Blueprint41 Solution](https://github.com/circles-arrows/blueprint41/assets/121929116/3b417870-d26e-435e-bc87-fdd35a60ef8f)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/9c8e87b6-6ab2-4e05-b178-0cce220320cb)
 
 You've created the "MovieGraph" console application using the Blueprint41 project template and successfully added the project references and the Blueprint41 package on it. On the next topics, we'll discuss the step-by-step guide on how to create entities and [generating type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model).
 
