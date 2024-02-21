@@ -121,6 +121,7 @@ static void Main(string[] args)
 You have successfully created records of the `Movie` and `Person` entity.
 
 ![Create Records](https://github.com/circles-arrows/blueprint41/assets/121929116/94992055-51e3-420d-8dab-12151d6d38e6)
+![GetActorsAndAddToMovie](https://github.com/circles-arrows/blueprint41/assets/121929116/0a25c5da-23b9-467e-8133-735733e17934)
 
 **Note:** _After creating the records, in the `Main` method, comment the line where the method `CreateMoviesAndActors` is called so that it won't create duplicate records._
 
