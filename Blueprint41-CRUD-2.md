@@ -11,7 +11,7 @@ Before your application can access the database using Blueprint41, you need to l
 ```csharp
 using Blueprint41;
 using Blueprint41.Core;
-using neo4j = Blueprint41.Neo4j.Persistence.Driver.v4;  // Driver.v5 will be coming soon
+using neo4j = Blueprint41.Neo4j.Persistence.Driver.v5;
 using Domain.Data.Manipulation;
 using MovieGraph.Model;
 using Domain.Data.Query;
@@ -20,7 +20,7 @@ using Domain.Data.Query;
 2. In the `Main` method, set up the database connection, specify the database server and its authentication credentials.
 
 ```csharp
-neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]", "[OPTIONAL_DATABASE_NAME]");
 PersistenceProvider.CurrentPersistenceProvider = driver;
 ```
 
@@ -49,6 +49,27 @@ private static void CreateMoviesAndActors()
             released = 1999
         };
 
+        Movie johnWick = new Movie()
+        {
+            title = "John Wick",
+            tagline = "Revenge is all he has left",
+            released = 2014
+        };
+
+        Movie toyStory = new Movie()
+        {
+            title = "Toy Story 4",
+            tagline = "Welcome to the Real World",
+            released = 2019
+        };
+
+        Movie cloudAtlas = new Movie()
+        {
+            title = "Cloud Atlas",
+            tagline = "Everything is connected",
+            released = 2012
+        };
+
         Person keanu = new Person()
         {
             name = "Keanu Reeves",
@@ -59,21 +80,14 @@ private static void CreateMoviesAndActors()
         {
             name = "Laurence Fishburne",
             born = 1961
-        };
-        
-        Movie cloudAtlas = new Movie()
-        {
-            title = "Cloud Atlas",
-            tagline = "Everything is connected",
-            released = 2012
-        };
+        };              
 
-        Person tomH = new Person()
+        Person tom = new Person()
         {
             name = "Tom Hanks",
             born = 1956
         };
-
+        
         Transaction.Commit();
     }
 }
@@ -89,17 +103,27 @@ _**Note:** When having database changes, you should use the `Transaction.Begin(t
 2. In the `CreateMoviesAndActors` method, copy the code below and paste it before the line `Transaction.Commit()`.
 
 ```csharp
-matrix.Actors.Add(keanu);
-matrix.Actors.Add(laurence);
-matrix.Actors.Add(tomH);
-matrix.Genres.Add(Genre.Load(Genre.StaticData.Name.Action));
-matrix.Genres.Add(Genre.Load(Genre.StaticData.Name.Sci_Fi));
+matrix.AddActor(keanu, roles: new string[] { "Thomas Anderson" });
+matrix.AddActor(laurence, roles: new string[] { "Morpheus" });
+matrix.AddGenre(Genre.Load(Genre.StaticData.Name.Action));
+matrix.AddGenre(Genre.Load(Genre.StaticData.Name.Sci_Fi));
 
-cloudAtlas.Actors.Add(tomH);
-cloudAtlas.Genres.Add(Genre.Load(Genre.StaticData.Name.Sci_Fi));
+tom.AddMovieReview(matrix, rating: 5, summary: "Nice Movie! Excellent!");
+keanu.AddFollower(laurence);                               
+
+johnWick.AddActor(keanu, roles: new string[] { "John Wick" });
+johnWick.AddGenre(Genre.Load(Genre.StaticData.Name.Action));
+
+cloudAtlas.AddActor(tom, roles: new string[] { "Dr. Henry Goose", "Hotel Manager", "Isaac Sachs", "Dermot Hoggins", "Zachry" });
+cloudAtlas.AddGenre(Genre.Load(Genre.StaticData.Name.Sci_Fi)!);
+cloudAtlas.AddGenre(Genre.Load(Genre.StaticData.Name.Drama)!);
+
+toyStory.AddActor(tom, roles: new string[] { "Woody (voice)" });
+toyStory.AddActor(keanu, roles: new string[] { "Duke Caboom (voice)" });
+toyStory.AddGenre(Genre.Load(Genre.StaticData.Name.Animation)!);
 
 ```
-This code will add `Person` `keanu` and `laurence` as `Actors` on the `Matrix` `Movie`, and `tomH` on `"Cloud Atlas"` movie. The `Movie` `Matrix` will also have `Action` and `Sci-Fi` genres; `Sci-Fi` for `"Cloud Atlas"` `Movie`.
+This code will add `Person` `keanu` and `laurence` as `Actors` on the `The Matrix` movie, and `tom` on `"Cloud Atlas"` movie. The `Movie` `Matrix` will also have `Action` and `Sci-Fi` genres; `Sci-Fi` for `"Cloud Atlas"` `Movie`.
 
 3. In the `Main` method, call the `CreateMoviesAndActors` method.
 
