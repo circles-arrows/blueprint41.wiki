@@ -20,6 +20,8 @@ In the **Project Name** text box, type "MovieGraph" and click the **Create** but
 2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `MovieGraph.Model` and `MovieGraph.Generated` and it has already the Blueprint41 NuGet package reference. 
 
 ![Blueprint41 Solution](https://github.com/circles-arrows/blueprint41/assets/121929116/4f4337cb-809b-410c-ab28-2b1f60ae48be)
+![Blueprint41 Solution](https://github.com/circles-arrows/blueprint41/assets/121929116/fa5aeb5d-629e-422b-9f86-244cd337f14f)
+<img width="526" alt="image" src="https://github.com/circles-arrows/blueprint41/assets/121929116/fa5aeb5d-629e-422b-9f86-244cd337f14f">
 
    The `MovieGraph.Model` project contains a class `Datastore` which inherits from `Blueprint41`'s `DatastoreModel` and the `MovieGraph.Generated` project contains folders (Entities, Nodes, Relationships) and the "Generate.tt" file.
 
