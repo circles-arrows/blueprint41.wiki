@@ -39,8 +39,6 @@ In the _**Additional information**_ page, select the **Create** button to create
 
    Set the "MovieGraph" console application as startup project, right-click the "MovieGraph" project and click **Set as Startup Project**. The C# Console Application template automatically creates a class `Program` with a single method `Main`. `Main` is automatically executed by the runtime when it launches the application.
 
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/cf57a466-bd6d-4d13-a4b6-1db64da10c24)
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/7fed1d4d-aecc-46b5-a7a1-3a133d6fa43b)
 ![image](https://github.com/circles-arrows/blueprint41/assets/121929116/74f524d7-0a08-46c3-b57d-9f4cfe99c23b)
 
 4. Add References to `MovieGraph` Console Application. Right-click `MovieGraph` project, select **Add > Reference**. In the _Reference Manager*_ dialog, select **Projects** node, check the `MovieGraph.Generated` and `MovieGraph.Model` projects. Select the **OK** button.
