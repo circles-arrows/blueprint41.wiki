@@ -518,7 +518,7 @@ static void Main(string[] args)
 
 ![image](https://github.com/circles-arrows/blueprint41/assets/121929116/740fd50b-8f06-48c4-b10c-727ec3d5fd45)
 
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/c64ffdc3-5fdb-44cb-a621-cb775ea70c6a)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/14332a56-8222-4fc0-8e37-ae49818d3c14)
 
 You've successfully created, read, updated and deleted a `Movie` record and `ACTED_IN` relationship. Next topic, we will change the way on how we get the `Movie` records by using [Blueprint41 query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query).
 
