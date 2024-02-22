@@ -114,7 +114,7 @@ static void Main(string[] args)
 
 6. Press **F5** to run the **"MovieGraph"** application.
 
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/ff20f010-4683-4d10-9304-fbb620ec4fad)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/b8f66dbe-6190-48f9-800b-883dce9d47bb)
 
 7. Change the `actorName` parameter value to **"Johnny Depp"** on calling `DisplayMoviesForActorName(string)` method.
 
@@ -124,7 +124,7 @@ DisplayMoviesForActorName("Johnny Depp");
 
 8. Press **F5** to run the **"MovieGraph"** application again.
 
-![Blueprint41 Query Not Found](https://i.imgur.com/aw9MsSx.png)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/4ff4c187-5415-44b1-840f-4e6780685269)
 
 You've successfully created the `Blueprint41` query and used to get the `Movie` records by `Person.name` (actor's name).
 
