@@ -12,7 +12,7 @@
       * [Delete](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-CRUD#deleting-a-movie-record)
       * [Update](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-CRUD#updating-a-movie-record)      
   * [Relationships](./Blueprint41-Relationships)
-    * [Load](#)
+    * [Load](/Blueprint41-Relationships#load-relationships)
     * [Update](#)
   * [Blueprint41 Query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query)
   * [Refactoring Model](https://github.com/circles-arrows/blueprint41/wiki/Refactoring-Model)
