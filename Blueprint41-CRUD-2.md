@@ -153,8 +153,7 @@ You have successfully created records of the `Movie` and `Person` entity.
 
 ### Get `Movies` and its `Actors`
 
-1. To display the `Movie` records with its properties `title`, `tagline` and `released`, 
-create the static method `GetMoviesAndTheActors`. Then in that method, create a transaction and use the `Movie.GetAll()` method to get all `Movie` records. 
+1. To display the `Movie` records with its properties (`title`, `tagline`,`released`), `Genres` and it's `Actors`. Create the static method `GetMoviesAndTheActors`. Then in that method, create a transaction and use the `Movie.GetAll()` method to get all `Movie` records. 
 
 ```csharp
 private static void GetMoviesAndTheActors()
