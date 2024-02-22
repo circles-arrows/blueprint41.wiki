@@ -2,7 +2,7 @@
 
 When generating the type-safe models, codes will be generated based on your `DataStoreModel` (i.e `DataStore`) from `MovieGraph.Model` project.
 
-_**Important:** It is necessary to always rebuild the `MovieGraph.Model` project first before running the custom tool._
+> ❗ _**Important:** It is necessary to always rebuild the `MovieGraph.Model` project first before running the custom tool._
 
 1. On the `MovieGraph.Generated` project, right-click the file `Generate.tt` and select **Run Custom Tool**.
 
