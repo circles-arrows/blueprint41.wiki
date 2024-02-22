@@ -36,7 +36,8 @@ To update relationship values, use the `Assign(jsonNotation)` method.
     |----------|------------------------------------|
     |roles     |"Thomas Anderson", "Neo", "The One" |
 
-    We can choose either option 3 or 4, because we only need to update the `ACTED_IN` relationship where the `roles` are **`"Thomas Anderson"`**.
+    For loading relationship, we can choose either option 3 or 4, because we only need to update the `ACTED_IN` relationship where the `roles` are **`"Thomas Anderson"`**.
+
     ```csharp
     private static void UpdateRelationships()
     {
