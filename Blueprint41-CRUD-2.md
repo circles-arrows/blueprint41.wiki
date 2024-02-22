@@ -352,16 +352,7 @@ private static void UpdateRelationships()
 {
     using (Transaction.Begin(true))
     {
-        var movie = Movie.LoadBytitle("The Matrix");
-
         var actor = Person.LoadByname("Keanu Reeves");
-
-        // option 1 - Load all ACTED_IN and filter via blueprint41 expression and assign new values via json notation.
-        //ACTED_IN.Where(alias => alias.Person(actor))
-        //        .Assign(roles: new string[] { "Neo", "The One" });
-
-        // option 2 - Load ACTED_IN via actor only and assign new values via json notation.
-        //actor.ActedMovieRelations().Assign(roles: new string[] { "Neo", "The One" });
 
         // option 3 - Load ACTED_IN via actor and blueprint41 expression and assign new value via json notation.
         //actor.ActedMoviesWhere(alias => alias.roles == new string[] { "Thomas Anderson" })
