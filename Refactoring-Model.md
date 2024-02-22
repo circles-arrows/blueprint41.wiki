@@ -60,7 +60,6 @@ To adjust the casing of the properties for the `Movie` and `Person` entity, go t
 
        Oops! There are errors while compiling the "MovieGraph" project. 😢 
 
-![Refactor-Compile Error](https://i.imgur.com/aK9KYpJ.png)
 ![Refactor-Compile Error](https://github.com/circles-arrows/blueprint41/assets/121929116/94473362-d6c9-4089-b71c-2b8db570ff66)
 
 Since the database meta-model has changed by generating the type-safe models, the `Movie` and `Person` entity properties have now changed. Now, you need to update the codes that still uses the previous properties.
