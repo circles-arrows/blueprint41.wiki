@@ -6,10 +6,10 @@ Install and [configure](https://github.com/circles-arrows/blueprint41/wiki/Exten
 
 You can get started using Blueprint41 by following these step-by-step tutorials.
 
-* [Creating a C# Console Application with Blueprint41](https://github.com/circles-arrows/blueprint41/wiki/C%23-console-application)
-* [Defining the MovieGraph Model](https://github.com/circles-arrows/blueprint41/wiki/MovieGraph-Model)
-* [Generating a type-safe model](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model)
+* [Creating a C# Console Application with Blueprint41](./C%23-console-application)
+* [Defining the MovieGraph Model](./MovieGraph-Model)
+* [Generating a type-safe model](./Generating-Type-Safe-Model)
 * [CRUD](./Blueprint41-CRUD)
 * [Relationships](./Blueprint41-Relationships)
-* [Blueprint41 Query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query)
-* [Refactoring Model](https://github.com/circles-arrows/blueprint41/wiki/Refactoring-Model)
+* [Blueprint41 Query](./Blueprint41-Query)
+* [Refactoring Model](./Refactoring-Model)
