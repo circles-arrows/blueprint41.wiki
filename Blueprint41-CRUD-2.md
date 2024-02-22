@@ -368,7 +368,7 @@ static void Main(string[] args)
    }
    ```
 
-2. In the `Main` method, call the `UpdateMovie` method after the `DeleteMovie` method and before the `GetMoviesAndTheActors` method.
+2. In the `Main` method, call the `UpdateRelationships` method after the `UpdateMovie` method and before the `GetMoviesAndTheActors` method.
 
 ```csharp
 static void Main(string[] args)
