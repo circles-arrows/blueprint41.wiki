@@ -11,6 +11,9 @@
       * [Read](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-CRUD#get-movies-and-its-actors)
       * [Delete](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-CRUD#deleting-a-movie-record)
       * [Update](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-CRUD#updating-a-movie-record)
+      * [Relationship](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-CRUD#updating-a-movie-record)
+        * [Load](#)
+        * [Update](#)
   * [Blueprint41 Query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query)
   * [Refactoring Model](https://github.com/circles-arrows/blueprint41/wiki/Refactoring-Model)
 ---
