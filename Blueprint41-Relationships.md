@@ -21,7 +21,7 @@ There are 4 options on how to load the ACTED_IN relationship:
     actor.ActedMoviesWhere(alias => alias.roles == new string[] { "Thomas Anderson" });
     ```
 
-4. Load **`ACTED_IN`** via actor and json notation.
+4. Load all **`ACTED_IN`** via actor and json notation.
     ```csharp
     actor.ActedMoviesWhere(roles: new string[] { "Thomas Anderson" });
     ```
