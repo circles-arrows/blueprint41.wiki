@@ -84,15 +84,15 @@ For the other errors, you can fix it similarly by applying the steps mentioned a
 
 After updating the codes, build the **"MovieGraph"** project to check if there are still errors.
 
-5.  After the errors have been fixed and successfully build the project, perform this statement `MATCH (g:Movie) RETURN g` in the Neo4j browser to check the current properties of the `Movie` entity.
+5.  After the errors have been fixed and successfully build the project, perform this statement `MATCH (n:Movie) RETURN n LIMIT 25` in the Neo4j browser to check the current properties of the `Movie` entity.
 
-![Fix](https://i.imgur.com/UPulm6m.png)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/8994b364-f877-473c-a63c-fc3ce206f10d)
 
 As you can see, the `Movie` property names have not yet changed.
 
 6.  Comment other methods call except the `GetMoviesAndTheActors` method, then press **F5** to run the **"MovieGraph"** application.
 
-![RunApplication](https://i.imgur.com/Wc5jDsd.png)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/b06afa14-ff4f-4288-bf4a-6599678e6db0)
 
 Voila! Your console application works perfectly again.
 
