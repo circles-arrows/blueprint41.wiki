@@ -100,7 +100,7 @@ _**Note:** When having database changes, you should use the `Transaction.Begin(t
 
 ### Creating Relationship for `Movie`, `Person` and `Genre` 
 
-2. In the `CreateMoviesAndActors` method, copy the code below and paste it before the line `Transaction.Commit()`.
+1. In the `CreateMoviesAndActors` method, copy the code below and paste it before the line `Transaction.Commit()`.
 
     ```csharp
     matrix.AddActor(keanu, roles: new string[] { "Thomas Anderson" });
@@ -125,7 +125,7 @@ _**Note:** When having database changes, you should use the `Transaction.Begin(t
     ```
 This code will add `Person` `keanu` and `laurence` as `Actors` on the `"The Matrix"` movie, and `tom` on `"Cloud Atlas"` movie. The `Movie` `Matrix` will also have `Action` and `Sci-Fi` genres; `Sci-Fi` for `"Cloud Atlas"` `Movie`.
 
-3. In the `Main` method, call the `CreateMoviesAndActors` method.
+2. In the `Main` method, call the `CreateMoviesAndActors` method.
 
     ```csharp
     static void Main(string[] args)
