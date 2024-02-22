@@ -116,7 +116,7 @@ Relations.New(Entities["Person"], Entities["Movie"], "PRODUCED", "PRODUCED")
          .SetOutProperty("Producers", PropertyType.Collection);
 
 Relations.New(Entities["Person"], Entities["Movie"], "WROTE", "WROTE")
-         .SetInProperty("WritedMovies", PropertyType.Collection)
+         .SetInProperty("WrittenMovies", PropertyType.Collection)
          .SetOutProperty("Writers", PropertyType.Collection);
 
 Relations.New(Entities["Person"], Entities["Movie"], "REVIEWED", "REVIEWED")
