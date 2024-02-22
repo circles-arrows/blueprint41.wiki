@@ -151,7 +151,7 @@ You have successfully created records of the `Movie` and `Person` entity.
 
 **Note:** _After creating the records, in the `Main` method, comment the line where the method `CreateMoviesAndActors` is called so that it won't create duplicate records._
 
-### Get `Movies` and its `Actors`
+### Get `Movies` and its `Genres` and `Actors`
 
 1. To display the `Movie` records with its properties (`title`, `tagline`,`released`), `Genres` and it's `Actors`. Create the static method `GetMoviesAndTheActors`. Then in that method, create a transaction and use the `Movie.GetAll()` method to get all `Movie` records. 
 
