@@ -395,7 +395,6 @@ static void Main(string[] args)
 
 3. Press **F5** to run the **"MovieGraph"** application. You've successfully updated the `ACTED_IN` relationship.
 
-
 ### Get Relationships By Property Value
 
 1. To get the `ACTED_IN` relationships by property value, create the static method `GetRelationshipsByPropertyValue`. In the method, create a transaction and get the `ACTED_IN` relationship by calling the `ACTED_IN.Where(jsonNotation)` or the `ACTED_IN.Where(expression)`.
@@ -452,6 +451,74 @@ static void Main(string[] args)
 3. Press **F5** to run the **"MovieGraph"** application.
 
 ![image](https://github.com/circles-arrows/blueprint41/assets/121929116/f461fba5-7565-4c39-b14a-491299b9c403)
+
+
+### Get `Actors` from relationship and Add to a `Movie`
+
+1. To get the actors from `ACTED_IN` relationship and add to a new `Movie`, create the static method `GetActorsFromRelationshipAndAddToMovie`. In the method, create a transaction and get the `Movie` record by calling the `Movie.LoadBytitle(string)` method and set `movieTitle` parameter value to **`"The Matrix Reloaded"`**. After getting the record, load `ACTED_IN` relationship by calling the method `matrix.ActorsWhere(jsonNotation)`.
+
+    ```csharp
+    private static void GetActorsFromRelationshipAndAddToMovie()
+    {
+        using (Transaction.Begin(true))
+        {
+            var matrix = Movie.LoadBytitle("The Matrix Reloaded");
+
+            var acted_in = matrix.ActorsWhere(roles: new string[] { "Morpheus" }).First();
+
+            var laurence = acted_in.Person;
+
+            acted_in = matrix.ActorsWhere(roles: new string[] { "Thomas Anderson", "Neo", "The One" }).First();
+
+            var keanu = acted_in.Person;
+
+            Movie johnWick2 = new Movie()
+            {
+                title = "John Wick: Chapter 2",
+                tagline = "The Only Way Out Is Back In",
+                released = 2017
+            };
+
+            johnWick2.AddActor(keanu, roles: new string[] { "John Wick" });
+            johnWick2.AddActor(laurence, roles: new string[] { "Bowery King" });
+
+            Transaction.Commit();
+        }
+    }
+    ```
+
+2. In the `Main` method, call the `GetActorsFromRelationshipAndAddToMovie` method after the `UpdateRelationships` method and before the `GetMoviesAndTheActors` method.
+
+```csharp
+static void Main(string[] args)
+{
+    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+    PersistenceProvider.CurrentPersistenceProvider = driver;
+
+    Datastore model = new Datastore();
+    model.Execute(true);
+
+    //CreateMoviesAndActors();
+    
+    //DeleteMovie("Cloud Atlas");
+    
+    //UpdateMovie();
+
+    //UpdateRelationships();
+
+    GetActorsFromRelationshipAndAddToMovie();
+
+    GetMoviesAndTheActors();
+    
+    //GetRelationshipsByPropertyValue();
+
+    Console.ReadKey();
+}
+```
+
+3. Press **F5** to run the **"MovieGraph"** application.
+
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/740fd50b-8f06-48c4-b10c-727ec3d5fd45)
 
 You've successfully created, read, updated and deleted a `Movie` record. Next topic, we will change the way on how we get the `Movie` records by using [Blueprint41 query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query).
 
