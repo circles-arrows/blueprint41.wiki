@@ -66,21 +66,19 @@ Since the database meta-model has changed by generating the type-safe models, th
 
 4.  To fix the errors, click each item in the error list and you will go directly to the line of codes that needs to be fixed.
 
-![Refactor-Compile Error](https://i.imgur.com/SaAXhAW.png)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/9230c7c5-a13e-4bbf-9243-4d624755d2b5)
 
 To fix the query in the `DisplayMoviesForActorName` method, focus the cursor to the `name` and press **Ctrl + Space** to display the available members of the `Person` entity and select `Name`. You can also do the same to fix other properties of `Person` and `Movie` entity.
-
-![Fix](https://i.imgur.com/6LwZcKw.png)
-
-![Fix](https://i.imgur.com/MtVc7HH.png)
+ 
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/988df9db-424e-4d6e-a89c-d739b17de764)
 
 To fix the `UpdateMovie` and `DeleteMovie` methods, it uses the method `LoadBytitle(string)` but since the `title` property has changed to `Title`, the method `Movie.LoadBytitle(string)` will also changed its name to `Movie.LoadByTitle(string)`.
 
 Focus the cursor to the `Movie.LoadBytitle(string)` method and press **Ctrl + Space**, then select the `Movie.LoadByTitle(string)` method.
 
-![Fix_UpdateMovie](https://i.imgur.com/Iq8bxtg.png)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/7c90a8fe-120a-4578-a0ee-0f7ac51fbe91)
 
-![Fix_DeleteMovie](https://i.imgur.com/RbLGYaV.png)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/cc44a410-accc-4a09-ae24-c7776b8f2dba)
 
 For the other errors, you can fix it similarly by applying the steps mentioned above.
 
