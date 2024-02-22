@@ -142,7 +142,7 @@ To update relationship values, use the `Assign(jsonNotation)` method.
 
 ![image](https://github.com/circles-arrows/blueprint41/assets/121929116/d719d153-bdc3-4f09-ba0c-1d5f42a9f98f)
 
-### Get `Actors` from relationship and Add to a `Movie`
+### Get `Actors` from a relationship and Add to a `Movie`
 
 1. To get the actors from `ACTED_IN` relationship and add to a new `Movie`, create the static method `GetActorsFromRelationshipAndAddToMovie`. In the method, create a transaction and get the `Movie` record by calling the `Movie.LoadBytitle(string)` method and set `movieTitle` parameter value to **`"The Matrix Reloaded"`**. After getting the record, load `ACTED_IN` relationship by calling the method `matrix.ActorsWhere(jsonNotation)`.
 
