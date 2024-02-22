@@ -78,7 +78,7 @@ Focus the cursor to the `Movie.LoadBytitle(string)` method and press **Ctrl + Sp
 
 ![image](https://github.com/circles-arrows/blueprint41/assets/121929116/7c90a8fe-120a-4578-a0ee-0f7ac51fbe91)
 
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/cc44a410-accc-4a09-ae24-c7776b8f2dba)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/baaa8aaa-4272-4b75-965b-440672fb23b0)
 
 For the other errors, you can fix it similarly by applying the steps mentioned above.
 
