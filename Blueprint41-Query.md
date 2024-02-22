@@ -41,7 +41,7 @@ private static void DisplayMoviesForActorName(string actorName)
     }
     else
     {
-        Console.WriteLine($@"Movies for actor ""{ actorName }"" not found.");
+        Console.WriteLine($"\n Movies for actor \"{actorName}\" not found.");
     }
 }
 ```
@@ -69,19 +69,19 @@ if (movies.Count > 0)
 }
 else
 {
-    Console.WriteLine($@"Movies for actor ""{ actorName }"" not found.");
+    Console.WriteLine($"\n Movies for actor \"{actorName}\" not found.");
 }
 ```
 
 You've successfully created the method `DisplayMoviesForActorName(string)` that queries the `Movie` records by the parameter `actorName`.
 
-4. On the `Main` method, before the `Console.Read()`, call the `DisplayMoviesForActorName(string)` method with `actorName` parameter value **"Keanu Reeves"**. 
+4. On the `Main` method, before the `Console.ReadKey()`, call the `DisplayMoviesForActorName(string)` method with `actorName` parameter value **"Keanu Reeves"**. 
 
 ```csharp
 DisplayMoviesForActorName("Keanu Reeves");
 ```
 
-_**Note:** Comment the methods: `CreateRecords`, `UpdateRecord`, `DeleteRecord` and `ReadAllRecords`._
+_**Note:** Comment other the method calls except `DisplayMoviesForActorName("Keanu Reeves")`._
 
 ```csharp
 static void Main(string[] args)
@@ -92,13 +92,19 @@ static void Main(string[] args)
     Datastore model = new Datastore();
     model.Execute(true);
 
-    //CreateRecords();
+    //CreateMoviesAndActors();
 
-    //UpdateRecord();
-    
-    //DeleteRecord();
-    
-    //ReadAllRecords();
+    //DeleteMovie("Cloud Atlas");
+
+    //UpdateMovie();
+
+    //UpdateRelationships();
+
+    //GetActorsFromRelationshipAndAddToMovie();
+
+    //GetMoviesAndTheActors();
+
+    //GetRelationshipsByPropertyValue();
 
     DisplayMoviesForActorName("Keanu Reeves");
     
@@ -108,7 +114,7 @@ static void Main(string[] args)
 
 6. Press **F5** to run the **"MovieGraph"** application.
 
-![Blueprint41 Query](https://i.imgur.com/y4IZck7.png)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/b8f66dbe-6190-48f9-800b-883dce9d47bb)
 
 7. Change the `actorName` parameter value to **"Johnny Depp"** on calling `DisplayMoviesForActorName(string)` method.
 
@@ -118,7 +124,7 @@ DisplayMoviesForActorName("Johnny Depp");
 
 8. Press **F5** to run the **"MovieGraph"** application again.
 
-![Blueprint41 Query Not Found](https://i.imgur.com/aw9MsSx.png)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/4ff4c187-5415-44b1-840f-4e6780685269)
 
 You've successfully created the `Blueprint41` query and used to get the `Movie` records by `Person.name` (actor's name).
 
