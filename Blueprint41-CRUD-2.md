@@ -256,7 +256,7 @@ static void Main(string[] args)
 
 3. Press **F5** to run the **"MovieGraph"** application.
 
-![Run_DeleteMovie](https://i.imgur.com/nSaOhas.png)
+![Run_DeleteMovie](https://github.com/circles-arrows/blueprint41/assets/121929116/e648a624-4ba2-4882-b835-dda04c4faf4f)
 
 You've successfully deleted the `Movie` `"Cloud Atlas"`. Next is to update a `Movie` record.
 
