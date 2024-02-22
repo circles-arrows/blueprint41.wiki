@@ -102,43 +102,43 @@ _**Note:** When having database changes, you should use the `Transaction.Begin(t
 
 2. In the `CreateMoviesAndActors` method, copy the code below and paste it before the line `Transaction.Commit()`.
 
-```csharp
-matrix.AddActor(keanu, roles: new string[] { "Thomas Anderson" });
-matrix.AddActor(laurence, roles: new string[] { "Morpheus" });
-matrix.AddGenre(Genre.Load(Genre.StaticData.Name.Action));
-matrix.AddGenre(Genre.Load(Genre.StaticData.Name.Sci_Fi));
+    ```csharp
+    matrix.AddActor(keanu, roles: new string[] { "Thomas Anderson" });
+    matrix.AddActor(laurence, roles: new string[] { "Morpheus" });
+    matrix.AddGenre(Genre.Load(Genre.StaticData.Name.Action));
+    matrix.AddGenre(Genre.Load(Genre.StaticData.Name.Sci_Fi));
 
-tom.AddMovieReview(matrix, rating: 5, summary: "Nice Movie! Excellent!");
-keanu.AddFollower(laurence);                               
+    tom.AddMovieReview(matrix, rating: 5, summary: "Nice Movie! Excellent!");
+    keanu.AddFollower(laurence);                               
 
-johnWick.AddActor(keanu, roles: new string[] { "John Wick" });
-johnWick.AddGenre(Genre.Load(Genre.StaticData.Name.Action));
+    johnWick.AddActor(keanu, roles: new string[] { "John Wick" });
+    johnWick.AddGenre(Genre.Load(Genre.StaticData.Name.Action));
 
-cloudAtlas.AddActor(tom, roles: new string[] { "Dr. Henry Goose", "Hotel Manager", "Isaac Sachs", "Dermot Hoggins", "Zachry" });
-cloudAtlas.AddGenre(Genre.Load(Genre.StaticData.Name.Sci_Fi));
-cloudAtlas.AddGenre(Genre.Load(Genre.StaticData.Name.Drama));
+    cloudAtlas.AddActor(tom, roles: new string[] { "Dr. Henry Goose", "Hotel Manager", "Isaac Sachs", "Dermot Hoggins", "Zachry" });
+    cloudAtlas.AddGenre(Genre.Load(Genre.StaticData.Name.Sci_Fi));
+    cloudAtlas.AddGenre(Genre.Load(Genre.StaticData.Name.Drama));
 
-toyStory.AddActor(tom, roles: new string[] { "Woody (voice)" });
-toyStory.AddActor(keanu, roles: new string[] { "Duke Caboom (voice)" });
-toyStory.AddGenre(Genre.Load(Genre.StaticData.Name.Animation));
+    toyStory.AddActor(tom, roles: new string[] { "Woody (voice)" });
+    toyStory.AddActor(keanu, roles: new string[] { "Duke Caboom (voice)" });
+    toyStory.AddGenre(Genre.Load(Genre.StaticData.Name.Animation));
 
-```
+    ```
 This code will add `Person` `keanu` and `laurence` as `Actors` on the `"The Matrix"` movie, and `tom` on `"Cloud Atlas"` movie. The `Movie` `Matrix` will also have `Action` and `Sci-Fi` genres; `Sci-Fi` for `"Cloud Atlas"` `Movie`.
 
 3. In the `Main` method, call the `CreateMoviesAndActors` method.
 
-```csharp
-static void Main(string[] args)
-{
-    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
-    PersistenceProvider.CurrentPersistenceProvider = driver;
+    ```csharp
+    static void Main(string[] args)
+    {
+        neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+        PersistenceProvider.CurrentPersistenceProvider = driver;
 
-    Datastore model = new Datastore();
-    model.Execute(true);
+        Datastore model = new Datastore();
+        model.Execute(true);
 
-    CreateMoviesAndActors();
-}
-```
+        CreateMoviesAndActors();
+    }
+    ```
 
 3.  Run the **"MovieGraph"** application. Select **Debug > Start Debugging** or press **F5**.
 
@@ -155,50 +155,50 @@ You have successfully created records of the `Movie` and `Person` entity.
 1. To display the `Movie` records with its properties (`title`, `tagline`,`released`), `Genres` and it's `Actors`. Create the static method `GetMoviesAndTheActors`. Then in that method, create a transaction and use the `Movie.GetAll()` method to get all `Movie` records. 
 
 ```csharp
-private static void GetMoviesAndTheActors()
-{
-    using (Transaction.Begin())
+    private static void GetMoviesAndTheActors()
     {
-        foreach (Movie movie in Movie.GetAll())
+        using (Transaction.Begin())
         {
-            Console.WriteLine($"Movie: { movie.title }, Tagline: { movie.tagline }, Released: { movie.released }");
-
-            // Get Genres
-            foreach (Genre genre in movie.Genres)
+            foreach (Movie movie in Movie.GetAll())
             {
-                Console.WriteLine($"    Genre: { genre.Name }");
+                Console.WriteLine($"Movie: { movie.title }, Tagline: { movie.tagline }, Released: { movie.released }");
+
+                // Get Genres
+                foreach (Genre genre in movie.Genres)
+                {
+                    Console.WriteLine($"    Genre: { genre.Name }");
+                }
+
+                // Get Actors
+                foreach (Person actor in movie.Actors)
+                {
+                    Console.WriteLine($"    Actor: { actor.name }, Born: { actor.born }");
+                }
             }
 
-            // Get Actors
-            foreach (Person actor in movie.Actors)
-            {
-                Console.WriteLine($"    Actor: { actor.name }, Born: { actor.born }");
-            }
+            //No commit needed, since we're only reading anyway...
         }
-
-        //No commit needed, since we're only reading anyway...
     }
-}
-```
+    ```
 
 2. In the `Main` method, call the `GetMoviesAndTheActors` method after the `CreateMoviesAndActors` method and perform the `Console.Read` method so that you can see the message in the console.
 
-```csharp
-static void Main(string[] args)
-{
-    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
-    PersistenceProvider.CurrentPersistenceProvider = driver;
+    ```csharp
+    static void Main(string[] args)
+    {
+        neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+        PersistenceProvider.CurrentPersistenceProvider = driver;
 
-    Datastore model = new Datastore();
-    model.Execute(true);
+        Datastore model = new Datastore();
+        model.Execute(true);
 
-    //CreateMoviesAndActors();
-    
-    GetMoviesAndTheActors();
+        //CreateMoviesAndActors();
+        
+        GetMoviesAndTheActors();
 
-    Console.ReadKey();
-}
-```
+        Console.ReadKey();
+    }
+    ```
 
 3. Press **F5** to run the **"MovieGraph"** application.
 
@@ -210,48 +210,49 @@ After you've successfully displayed all the `Movie` records, next steps will gui
 
 1. To delete the `Movie` record, create the static method `DeleteMovie(string)`. In the method, create a transaction and get the `Movie` record by calling the `Movie.LoadBytitle(string)` method and set `movieTitle` parameter value to `"Cloud Atlas"`. After getting the record, make sure to remove the relationships for `Actors` and `Genres` first. Use the method `movie.Delete()` to delete the record.
 
-```csharp
-private static void DeleteMovie(string movieTitle)
-{
-    using (Transaction.Begin(true))
+    ```csharp
+    private static void DeleteMovie(string movieTitle)
     {
-        Movie movie = Movie.LoadBytitle(movieTitle);
-
-        if (movie is not null)
+        using (Transaction.Begin(true))
         {
-            movie.Actors.Clear();
-            movie.Genres.Clear();
-            movie.Delete();
-            Console.WriteLine($@"Movie ""{ movieTitle }"" successfully deleted.");
-        }
+            Movie movie = Movie.LoadBytitle(movieTitle);
 
-        Transaction.Commit();
+            if (movie is not null)
+            {
+                movie.Actors.Clear();
+                movie.Genres.Clear();
+                movie.Delete();
+
+                Console.WriteLine($@"Movie ""{ movieTitle }"" successfully deleted.");
+            }
+
+            Transaction.Commit();
+        }
     }
-}
-```
+    ```
 
 2. In the `Main` method, call the `DeleteMovie` method after the `CreateMoviesAndActors` method and before the `GetMoviesAndTheActors` method. 
 
 **Note:** _Comment the line where the method `GetMoviesAndTheActors` is called so that it won't display the other movie records._ 
 
-```csharp
-static void Main(string[] args)
-{
-    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
-    PersistenceProvider.CurrentPersistenceProvider = driver;
+    ```csharp
+    static void Main(string[] args)
+    {
+        neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+        PersistenceProvider.CurrentPersistenceProvider = driver;
 
-    Datastore model = new Datastore();
-    model.Execute(true);
+        Datastore model = new Datastore();
+        model.Execute(true);
 
-    //CreateMoviesAndActors();    
+        //CreateMoviesAndActors();    
     
-    DeleteMovie("Cloud Atlas");
+        DeleteMovie("Cloud Atlas");
     
-    //GetMoviesAndTheActors();
+        //GetMoviesAndTheActors();
 
-    Console.ReadKey();
-}
-```
+        Console.ReadKey();
+    }
+    ```
 
 3. Press **F5** to run the **"MovieGraph"** application.
 
@@ -269,47 +270,47 @@ You've successfully deleted the `Movie` `"Cloud Atlas"`. Next is to update a `Mo
     |tagline   |Reload before the revolution begins.|
     |released  |2003                                |
 
-```csharp
-private static void UpdateMovie()
-{
-    using (Transaction.Begin(true))
+    ```csharp
+    private static void UpdateMovie()
     {
-        Movie movie = Movie.LoadBytitle("The Matrix");
-
-        if (movie is not null)
+        using (Transaction.Begin(true))
         {
-            movie.title = "The Matrix Reload";
-            movie.tagline = "Reload before the revolution begins.";
-            movie.released = 2003;
-        }
+            Movie movie = Movie.LoadBytitle("The Matrix");
 
-        Transaction.Commit();
+            if (movie is not null)
+            {
+                movie.title = "The Matrix Reload";
+                movie.tagline = "Reload before the revolution begins.";
+                movie.released = 2003;
+            }
+
+            Transaction.Commit();
+        }
     }
-}
-```
+    ```
 
 2. In the `Main` method, call the `UpdateMovie` method after the `DeleteMovie` method and before the `GetMoviesAndTheActors` method.
 
-```csharp
-static void Main(string[] args)
-{
-    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
-    PersistenceProvider.CurrentPersistenceProvider = driver;
+    ```csharp
+    static void Main(string[] args)
+    {
+        neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+        PersistenceProvider.CurrentPersistenceProvider = driver;
 
-    Datastore model = new Datastore();
-    model.Execute(true);
+        Datastore model = new Datastore();
+        model.Execute(true);
 
-    //CreateMoviesAndActors();
+        //CreateMoviesAndActors();
     
-    //DeleteMovie("Cloud Atlas");
+        //DeleteMovie("Cloud Atlas");
     
-    UpdateMovie();
+        UpdateMovie();
     
-    GetMoviesAndTheActors();
+        GetMoviesAndTheActors();
 
-    Console.ReadKey();
-}
-```
+        Console.ReadKey();
+    }
+    ```
 
 3. Press **F5** to run the **"MovieGraph"** application.
 
@@ -347,50 +348,51 @@ static void Main(string[] args)
          .Assign(roles: new string[] { "Thomas Anderson", "Neo", "The One" });
     ```
    We can choose either option 1 or 4, because we only need to update the `ACTED_IN` relationship where the `roles` are **`"Thomas Anderson"`**.
-   ```csharp
-   private static void UpdateRelationships()
-   {
-       using (Transaction.Begin(true))
-       {
-           var actor = Person.LoadByname("Keanu Reeves");
+   
+    ```csharp
+    private static void UpdateRelationships()
+    {
+        using (Transaction.Begin(true))
+        {
+            var actor = Person.LoadByname("Keanu Reeves");
 
-           // Option 3 - Load ACTED_IN via actor and blueprint41 expression and assign new value via json notation.
-           //actor.ActedMoviesWhere(alias => alias.roles == new string[] { "Thomas Anderson" })
-           //     .Assign(roles: new string[] { "Thomas Anderson", "Neo", "The One" });
+            // Option 3 - Load ACTED_IN via actor and blueprint41 expression and assign new value via json notation.
+            //actor.ActedMoviesWhere(alias => alias.roles == new string[] { "Thomas Anderson" })
+            //     .Assign(roles: new string[] { "Thomas Anderson", "Neo", "The One" });
 
-           // Option 4 - Load ACTED_IN via actor and json notation and assign new values via json notation.
-           actor.ActedMoviesWhere(roles: new string[] { "Thomas Anderson" })
-                .Assign(roles: new string[] { "Thomas Anderson", "Neo", "The One" });
+            // Option 4 - Load ACTED_IN via actor and json notation and assign new values via json notation.
+            actor.ActedMoviesWhere(roles: new string[] { "Thomas Anderson" })
+                 .Assign(roles: new string[] { "Thomas Anderson", "Neo", "The One" });
 
-           Transaction.Commit();
-       }
-   }
-   ```
+            Transaction.Commit();
+        }
+    }
+    ```
 
 2. In the `Main` method, call the `UpdateRelationships` method after the `UpdateMovie` method and before the `GetMoviesAndTheActors` method.
 
-```csharp
-static void Main(string[] args)
-{
-    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
-    PersistenceProvider.CurrentPersistenceProvider = driver;
+    ```csharp
+    static void Main(string[] args)
+    {
+        neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+        PersistenceProvider.CurrentPersistenceProvider = driver;
 
-    Datastore model = new Datastore();
-    model.Execute(true);
+        Datastore model = new Datastore();
+        model.Execute(true);
 
-    //CreateMoviesAndActors();
+        //CreateMoviesAndActors();
     
-    //DeleteMovie("Cloud Atlas");
+        //DeleteMovie("Cloud Atlas");
     
-    //UpdateMovie();
+        //UpdateMovie();
 
-    UpdateRelationships();
+        UpdateRelationships();
     
-    GetMoviesAndTheActors();
+        GetMoviesAndTheActors();
 
-    Console.ReadKey();
-}
-```
+        Console.ReadKey();
+    }
+    ```
 
 3. Press **F5** to run the **"MovieGraph"** application. You've successfully updated the `ACTED_IN` relationship.
 
@@ -422,30 +424,30 @@ static void Main(string[] args)
 
 2. In the `Main` method, call the `GetRelationshipsByPropertyValue` method after the `GetMoviesAndTheActors` method.
 
-```csharp
-static void Main(string[] args)
-{
-    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
-    PersistenceProvider.CurrentPersistenceProvider = driver;
+    ```csharp
+    static void Main(string[] args)
+    {
+        neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+        PersistenceProvider.CurrentPersistenceProvider = driver;
 
-    Datastore model = new Datastore();
-    model.Execute(true);
+        Datastore model = new Datastore();
+        model.Execute(true);
 
-    //CreateMoviesAndActors();
+        //CreateMoviesAndActors();
+        
+        //DeleteMovie("Cloud Atlas");
     
-    //DeleteMovie("Cloud Atlas");
-    
-    //UpdateMovie();
+        //UpdateMovie();
 
-    //UpdateRelationships();
+        //UpdateRelationships();
     
-    //GetMoviesAndTheActors();
+        //GetMoviesAndTheActors();
     
-    GetRelationshipsByPropertyValue();
+        GetRelationshipsByPropertyValue();
 
-    Console.ReadKey();
-}
-```
+        Console.ReadKey();
+    }
+    ```
 
 3. Press **F5** to run the **"MovieGraph"** application.
 
@@ -487,32 +489,32 @@ static void Main(string[] args)
 
 2. In the `Main` method, call the `GetActorsFromRelationshipAndAddToMovie` method after the `UpdateRelationships` method and before the `GetMoviesAndTheActors` method.
 
-```csharp
-static void Main(string[] args)
-{
-    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
-    PersistenceProvider.CurrentPersistenceProvider = driver;
+    ```csharp
+    static void Main(string[] args)
+    {
+        neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+        PersistenceProvider.CurrentPersistenceProvider = driver;
 
-    Datastore model = new Datastore();
-    model.Execute(true);
+        Datastore model = new Datastore();
+        model.Execute(true);
 
-    //CreateMoviesAndActors();
+        //CreateMoviesAndActors();
     
-    //DeleteMovie("Cloud Atlas");
+        //DeleteMovie("Cloud Atlas");
     
-    //UpdateMovie();
+        //UpdateMovie();
 
-    //UpdateRelationships();
+        //UpdateRelationships();
 
-    GetActorsFromRelationshipAndAddToMovie();
+        GetActorsFromRelationshipAndAddToMovie();
 
-    GetMoviesAndTheActors();
+        GetMoviesAndTheActors();
     
-    //GetRelationshipsByPropertyValue();
+        //GetRelationshipsByPropertyValue();
 
-    Console.ReadKey();
-}
-```
+        Console.ReadKey();
+    }
+    ```
 
 3. Press **F5** to run the **"MovieGraph"** application.
 
