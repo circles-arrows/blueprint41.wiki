@@ -316,6 +316,89 @@ static void Main(string[] args)
 
 ![Run_Update](https://github.com/circles-arrows/blueprint41/assets/121929116/a24c6f90-69a9-4515-a0f4-8475a59e7f8d)
 
+### Updating a Relationship property
+
+1. To update the `ACTED_IN` relationship property, create the static method `UpdateRelationships`. In the method, create a transaction and get the `Movie` record by calling the `Movie.LoadBytitle(string)` and get `Actor` by calling the `Person.LoadByname(string)` method. Change the value of the `ACTED_IN` relationship `roles` property:
+
+    | Property | Value                              |
+    |----------|------------------------------------|
+    |roles     |"Thomas Anderson", "Neo", "The One" |
+
+   There are 4 options on how to query the `ACTED_IN` relationship:
+
+    **Option 1** - Load all ACTED_IN and filter via blueprint41 expression and assign new values via json notation.
+    ```csharp
+    ACTED_IN.Where(alias => alias.Person(actor))
+            .Assign(roles: new string[] { "Neo", "The One" });
+    ```
+    **Option 2** - Load all ACTED_IN via actor only and assign new values via json notation.
+    ```csharp
+    actor.ActedMovieRelations().Assign(roles: new string[] { "Neo", "The One" });
+    ```
+
+    **Option 3** - Load all ACTED_IN and filter via blueprint41 expression and assign new values via json notation.
+    ```csharp
+    actor.ActedMoviesWhere(alias => alias.roles == new string[] { "Thomas Anderson" })
+         .Assign(roles: new string[] { "Thomas Anderson", "Neo", "The One" });
+    ```
+
+    **Option 4** - Load ACTED_IN via actor and json notation and assign new values via json notation.
+    ```csharp
+    actor.ActedMoviesWhere(roles: new string[] { "Thomas Anderson" })
+         .Assign(roles: new string[] { "Thomas Anderson", "Neo", "The One" });
+    ```
+```csharp
+private static void UpdateRelationships()
+{
+    using (Transaction.Begin(true))
+    {
+        var movie = Movie.LoadBytitle("The Matrix");
+
+        var actor = Person.LoadByname("Keanu Reeves");
+
+        // option 1 - Load all ACTED_IN and filter via blueprint41 expression and assign new values via json notation.
+        //ACTED_IN.Where(alias => alias.Person(actor))
+        //        .Assign(roles: new string[] { "Neo", "The One" });
+
+        // option 2 - Load ACTED_IN via actor only and assign new values via json notation.
+        //actor.ActedMovieRelations().Assign(roles: new string[] { "Neo", "The One" });
+
+        // option 3 - Load ACTED_IN via actor and blueprint41 expression and assign new value via json notation.
+        //actor.ActedMoviesWhere(alias => alias.roles == new string[] { "Thomas Anderson" })
+        //     .Assign(roles: new string[] { "Thomas Anderson", "Neo", "The One" });
+
+        // option 4 - Load ACTED_IN via actor and json notation and assign new values via json notation.
+        actor.ActedMoviesWhere(roles: new string[] { "Thomas Anderson" })
+             .Assign(roles: new string[] { "Thomas Anderson", "Neo", "The One" });
+
+        Transaction.Commit();
+    }
+}```
+
+2. In the `Main` method, call the `UpdateMovie` method after the `DeleteMovie` method and before the `GetMoviesAndTheActors` method.
+
+```csharp
+static void Main(string[] args)
+{
+    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+    PersistenceProvider.CurrentPersistenceProvider = driver;
+
+    Datastore model = new Datastore();
+    model.Execute(true);
+
+    //CreateMoviesAndActors();
+    
+    //DeleteMovie("Cloud Atlas");
+    
+    UpdateMovie();
+    
+    GetMoviesAndTheActors();
+
+    Console.ReadKey();
+}
+```
+
+3. Press **F5** to run the **"MovieGraph"** application.
 You've successfully created, read, updated and deleted a `Movie` record. Next topic, we will change the way on how we get the `Movie` records by using [Blueprint41 query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query).
 
 ### **Next :** [Blueprint41 Query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query)
