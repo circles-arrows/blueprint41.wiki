@@ -115,12 +115,12 @@ johnWick.AddActor(keanu, roles: new string[] { "John Wick" });
 johnWick.AddGenre(Genre.Load(Genre.StaticData.Name.Action));
 
 cloudAtlas.AddActor(tom, roles: new string[] { "Dr. Henry Goose", "Hotel Manager", "Isaac Sachs", "Dermot Hoggins", "Zachry" });
-cloudAtlas.AddGenre(Genre.Load(Genre.StaticData.Name.Sci_Fi)!);
-cloudAtlas.AddGenre(Genre.Load(Genre.StaticData.Name.Drama)!);
+cloudAtlas.AddGenre(Genre.Load(Genre.StaticData.Name.Sci_Fi));
+cloudAtlas.AddGenre(Genre.Load(Genre.StaticData.Name.Drama));
 
 toyStory.AddActor(tom, roles: new string[] { "Woody (voice)" });
 toyStory.AddActor(keanu, roles: new string[] { "Duke Caboom (voice)" });
-toyStory.AddGenre(Genre.Load(Genre.StaticData.Name.Animation)!);
+toyStory.AddGenre(Genre.Load(Genre.StaticData.Name.Animation));
 
 ```
 This code will add `Person` `keanu` and `laurence` as `Actors` on the `"The Matrix"` movie, and `tom` on `"Cloud Atlas"` movie. The `Movie` `Matrix` will also have `Action` and `Sci-Fi` genres; `Sci-Fi` for `"Cloud Atlas"` `Movie`.
