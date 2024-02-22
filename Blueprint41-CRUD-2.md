@@ -218,7 +218,7 @@ private static void DeleteMovie(string movieTitle)
     {
         Movie movie = Movie.LoadBytitle(movieTitle);
 
-        if (movie != null)
+        if (movie is not null)
         {
             movie.Actors.Clear();
             movie.Genres.Clear();
@@ -277,7 +277,7 @@ private static void UpdateMovie()
     {
         Movie movie = Movie.LoadBytitle("The Matrix");
 
-        if (movie != null)
+        if (movie is not null)
         {
             movie.title = "The Matrix Reload";
             movie.tagline = "Reload before the revolution begins.";
