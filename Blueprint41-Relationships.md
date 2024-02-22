@@ -207,7 +207,7 @@ To update relationship values, use the `Assign(jsonNotation)` method.
 
 3. Press **F5** to run the **"MovieGraph"** application.
 
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/740fd50b-8f06-48c4-b10c-727ec3d5fd45)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/340ba00a-0717-4ddd-9580-1b2eb375af13)
 
 ![image](https://github.com/circles-arrows/blueprint41/assets/121929116/14332a56-8222-4fc0-8e37-ae49818d3c14)
 
