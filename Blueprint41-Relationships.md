@@ -16,7 +16,7 @@ There are 4 options on how to load the ACTED_IN relationship:
     actor.ActedMovieRelations();
     ```
 
-3. Load all **`ACTED_IN`** and filter via blueprint41 expression.
+3. Load all **`ACTED_IN`** via actor and filter via blueprint41 expression.
     ```csharp
     actor.ActedMoviesWhere(alias => alias.roles == new string[] { "Thomas Anderson" });
     ```
