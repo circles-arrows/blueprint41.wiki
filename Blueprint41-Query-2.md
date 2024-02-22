@@ -75,13 +75,13 @@ else
 
 You've successfully created the method `DisplayMoviesForActorName(string)` that queries the `Movie` records by the parameter `actorName`.
 
-4. On the `Main` method, before the `Console.Read()`, call the `DisplayMoviesForActorName(string)` method with `actorName` parameter value **"Keanu Reeves"**. 
+4. On the `Main` method, before the `Console.ReadKey()`, call the `DisplayMoviesForActorName(string)` method with `actorName` parameter value **"Keanu Reeves"**. 
 
 ```csharp
 DisplayMoviesForActorName("Keanu Reeves");
 ```
 
-_**Note:** Comment the methods: `CreateRecords`, `UpdateRecord`, `DeleteRecord` and `ReadAllRecords`._
+_**Note:** Comment other the method calls except `DisplayMoviesForActorName("Keanu Reeves")`._
 
 ```csharp
 static void Main(string[] args)
@@ -92,13 +92,19 @@ static void Main(string[] args)
     Datastore model = new Datastore();
     model.Execute(true);
 
-    //CreateRecords();
+    //CreateMoviesAndActors();
 
-    //UpdateRecord();
-    
-    //DeleteRecord();
-    
-    //ReadAllRecords();
+    //DeleteMovie("Cloud Atlas");
+
+    //UpdateMovie();
+
+    //UpdateRelationships();
+
+    //GetActorsFromRelationshipAndAddToMovie();
+
+    //GetMoviesAndTheActors();
+
+    //GetRelationshipsByPropertyValue();
 
     DisplayMoviesForActorName("Keanu Reeves");
     
