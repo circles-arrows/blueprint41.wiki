@@ -92,7 +92,7 @@ As you can see, the `Movie` property names have not yet changed.
 
 6.  Comment other methods call except the `GetMoviesAndTheActors` method, then press **F5** to run the **"MovieGraph"** application.
 
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/b06afa14-ff4f-4288-bf4a-6599678e6db0)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/c8b0bac1-5082-47e2-9a34-4e68379481c8)
 
 Voila! Your console application works perfectly again.
 
