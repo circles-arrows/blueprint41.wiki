@@ -202,7 +202,7 @@ You have successfully created records of the `Movie` and `Person` entity.
 
 3. Press **F5** to run the **"MovieGraph"** application.
 
-![Run_GetMoviesAndTheActors](https://github.com/circles-arrows/blueprint41/assets/121929116/de552865-d9ac-4e7f-a389-3a6a3de852f9)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/06257575-6d1d-4a55-ba1c-8a13346c5f9d)
 
 After you've successfully displayed all the `Movie` records, next steps will guide you on how to delete a `Movie` record.
 
@@ -315,7 +315,7 @@ You've successfully deleted the `Movie` `"Cloud Atlas"`. Next is to update a `Mo
 
 3. Press **F5** to run the **"MovieGraph"** application.
 
-![Run_Update](https://github.com/circles-arrows/blueprint41/assets/121929116/a24c6f90-69a9-4515-a0f4-8475a59e7f8d)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/71f4b27d-6ce1-4a4b-ba52-a9d44e17b3d8)
 
 🎉 You've successfully created, read, updated and deleted a `Movie` record. Next topic, we will discuss on how to load and update a [relationship](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Relationships).
 
