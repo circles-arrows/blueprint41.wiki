@@ -100,10 +100,10 @@ Voila! Your console application works perfectly again.
 
 ![image](https://github.com/circles-arrows/blueprint41/assets/121929116/0dc8ab21-9b46-47ce-a7e4-b389d84e5ea4)
 
-8.  Perform this statement `MATCH (r:RefactorVersion) RETURN r`  in the Neo4j browser to check if the `Movie` entity successfully updated its property names.
+8.  Perform this statement `MATCH (n:Movie) RETURN n LIMIT 25`  in the Neo4j browser to check if the `Movie` entity successfully updated its property names.
 
-![Refactor_Movie](https://i.imgur.com/noZm0HL.png)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/7434ff97-3006-472b-95a0-1c241fdff18f)
 
-![Refactor_Person](https://i.imgur.com/p1c3lGF.png)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/b769395c-97fe-4f99-9e90-a9c81ffb025a)
 
 🎉 Congratulations! You've executed your upgrade script and refactored the `Movie` and `Person` entity successfully.
