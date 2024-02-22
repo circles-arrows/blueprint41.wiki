@@ -383,7 +383,9 @@ static void Main(string[] args)
     
     //DeleteMovie("Cloud Atlas");
     
-    UpdateMovie();
+    //UpdateMovie();
+
+    UpdateRelationships();
     
     GetMoviesAndTheActors();
 
@@ -394,6 +396,60 @@ static void Main(string[] args)
 3. Press **F5** to run the **"MovieGraph"** application. You've successfully updated the `ACTED_IN` relationship.
 
 
+### Get Relationships By Property Value
+
+1. To get the `ACTED_IN` relationships by property value, create the static method `GetRelationshipsByPropertyValue`. In the method, create a transaction and get the `ACTED_IN` relationship by calling the `ACTED_IN.Where(jsonNotation)` or the `ACTED_IN.Where(expression)`.
+
+    ```csharp
+    private static void GetRelationshipsByPropertyValue()
+    {
+        using (Transaction.Begin())
+        {
+            Console.WriteLine($"\n Get relationship with roles: \"Thomas Anderson\", \"Neo\", \"The One\" ");
+
+            foreach (var actedIn in ACTED_IN.Where(roles: new string[] { "Thomas Anderson", "Neo", "The One" }))
+            {
+                Console.WriteLine($" (in:Person {{ name: '{actedIn.Person.name}' }})-[rel:ACTED_IN {{ roles: [{string.Join(", ", actedIn.roles.Select(item => "'" + item + "'"))}] }}]-(out:Movie {{ title: '{actedIn.Movie.title}' }})");
+            }
+
+            Console.WriteLine($"\n Get relationship with roles: \"Neo\" ");
+
+            foreach (var actedIn in ACTED_IN.Where(rel => rel.roles.Any("Neo")))
+            {
+                Console.WriteLine($" (in:Person {{ name: '{actedIn.Person.name}' }})-[rel:ACTED_IN {{ roles: [{string.Join(", ", actedIn.roles.Select(item => "'" + item + "'"))}] }}]-(out:Movie {{ title: '{actedIn.Movie.title}' }})");
+            }
+        }
+    }
+    ```
+
+2. In the `Main` method, call the `GetRelationshipsByPropertyValue` method after the `GetMoviesAndTheActors` method.
+
+```csharp
+static void Main(string[] args)
+{
+    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+    PersistenceProvider.CurrentPersistenceProvider = driver;
+
+    Datastore model = new Datastore();
+    model.Execute(true);
+
+    //CreateMoviesAndActors();
+    
+    //DeleteMovie("Cloud Atlas");
+    
+    //UpdateMovie();
+
+    //UpdateRelationships();
+    
+    //GetMoviesAndTheActors();
+    
+    GetRelationshipsByPropertyValue();
+
+    Console.ReadKey();
+}
+```
+
+3. Press **F5** to run the **"MovieGraph"** application. You've successfully updated the `ACTED_IN` relationship.
 You've successfully created, read, updated and deleted a `Movie` record. Next topic, we will change the way on how we get the `Movie` records by using [Blueprint41 query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query).
 
 ### **Next :** [Blueprint41 Query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query)
