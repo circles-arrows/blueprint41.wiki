@@ -329,11 +329,11 @@ static void Main(string[] args)
     **Option 1 :** Load all ACTED_IN and filter via blueprint41 expression and assign new values via json notation.
     ```csharp
     ACTED_IN.Where(alias => alias.Person(actor))
-            .Assign(roles: new string[] { "Neo", "The One" });
+            .Assign(roles: new string[] { "Thomas Anderson", "Neo", "The One" });
     ```
     **Option 2 :** Load all ACTED_IN via actor only and assign new values via json notation.
     ```csharp
-    actor.ActedMovieRelations().Assign(roles: new string[] { "Neo", "The One" });
+    actor.ActedMovieRelations().Assign(roles: new string[] { "Thomas Anderson", "Neo", "The One" });
     ```
 
     **Option 3 :** Load all ACTED_IN and filter via blueprint41 expression and assign new values via json notation.
@@ -355,11 +355,11 @@ static void Main(string[] args)
        {
            var actor = Person.LoadByname("Keanu Reeves");
 
-           // option 3 - Load ACTED_IN via actor and blueprint41 expression and assign new value via json notation.
+           // Option 3 - Load ACTED_IN via actor and blueprint41 expression and assign new value via json notation.
            //actor.ActedMoviesWhere(alias => alias.roles == new string[] { "Thomas Anderson" })
            //     .Assign(roles: new string[] { "Thomas Anderson", "Neo", "The One" });
 
-           // option 4 - Load ACTED_IN via actor and json notation and assign new values via json notation.
+           // Option 4 - Load ACTED_IN via actor and json notation and assign new values via json notation.
            actor.ActedMoviesWhere(roles: new string[] { "Thomas Anderson" })
                 .Assign(roles: new string[] { "Thomas Anderson", "Neo", "The One" });
 
