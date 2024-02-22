@@ -449,7 +449,10 @@ static void Main(string[] args)
 }
 ```
 
-3. Press **F5** to run the **"MovieGraph"** application. You've successfully updated the `ACTED_IN` relationship.
+3. Press **F5** to run the **"MovieGraph"** application.
+
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/f461fba5-7565-4c39-b14a-491299b9c403)
+
 You've successfully created, read, updated and deleted a `Movie` record. Next topic, we will change the way on how we get the `Movie` records by using [Blueprint41 query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query).
 
 ### **Next :** [Blueprint41 Query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query)
