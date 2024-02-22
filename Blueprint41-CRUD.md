@@ -93,14 +93,14 @@ You've successfully set up your database and the database model. Next, you will 
     }
     ```
 
-_**Important:** Always commit the transaction to persist the objects created._
+    _**Important:** Always commit the transaction to persist the objects created._
 
-_**Note:** When having database changes, you should use the `Transaction.Begin(true)` else `Transaction.Begin()` when just having a query._
+    _**Note:** When having database changes, you should use the `Transaction.Begin(true)` else `Transaction.Begin()` when just having a query._
 
 
 ### Creating Relationship for `Movie`, `Person` and `Genre` 
 
-1. In the `CreateMoviesAndActors` method, copy the code below and paste it before the line `Transaction.Commit()`.
+ 2. In the `CreateMoviesAndActors` method, copy the code below and paste it before the line `Transaction.Commit()`.
 
     ```csharp
     matrix.AddActor(keanu, roles: new string[] { "Thomas Anderson" });
@@ -123,9 +123,9 @@ _**Note:** When having database changes, you should use the `Transaction.Begin(t
     toyStory.AddGenre(Genre.Load(Genre.StaticData.Name.Animation));
 
     ```
-This code will add `Person` `keanu` and `laurence` as `Actors` on the `"The Matrix"` movie, and `tom` on `"Cloud Atlas"` movie. The `Movie` `Matrix` will also have `Action` and `Sci-Fi` genres; `Sci-Fi` for `"Cloud Atlas"` `Movie`.
+    This code will add `Person` `keanu` and `laurence` as `Actors` on the `"The Matrix"` movie, and `tom` on `"Cloud Atlas"` movie. The `Movie` `Matrix` will also have `Action` and `Sci-Fi` genres; `Sci-Fi` for `"Cloud Atlas"` `Movie`.
 
-2. In the `Main` method, call the `CreateMoviesAndActors` method.
+3.  In the `Main` method, call the `CreateMoviesAndActors` method.
 
     ```csharp
     static void Main(string[] args)
@@ -154,7 +154,7 @@ You have successfully created records of the `Movie` and `Person` entity.
 
 1. To display the `Movie` records with its properties (`title`, `tagline`,`released`), `Genres` and it's `Actors`. Create the static method `GetMoviesAndTheActors`. Then in that method, create a transaction and use the `Movie.GetAll()` method to get all `Movie` records. 
 
-```csharp
+    ```csharp
     private static void GetMoviesAndTheActors()
     {
         using (Transaction.Begin())
@@ -210,6 +210,7 @@ After you've successfully displayed all the `Movie` records, next steps will gui
 
 1. To delete the `Movie` record, create the static method `DeleteMovie(string)`. In the method, create a transaction and get the `Movie` record by calling the `Movie.LoadBytitle(string)` method and set `movieTitle` parameter value to `"Cloud Atlas"`. After getting the record, make sure to remove the relationships for `Actors` and `Genres` first. Use the method `movie.Delete()` to delete the record.
 
+
     ```csharp
     private static void DeleteMovie(string movieTitle)
     {
@@ -233,7 +234,7 @@ After you've successfully displayed all the `Movie` records, next steps will gui
 
 2. In the `Main` method, call the `DeleteMovie` method after the `CreateMoviesAndActors` method and before the `GetMoviesAndTheActors` method. 
 
-**Note:** _Comment the line where the method `GetMoviesAndTheActors` is called so that it won't display the other movie records._ 
+    **Note:** _Comment the line where the method `GetMoviesAndTheActors` is called so that it won't display the other movie records._ 
 
     ```csharp
     static void Main(string[] args)
