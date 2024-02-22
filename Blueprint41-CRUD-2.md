@@ -315,6 +315,7 @@ static void Main(string[] args)
 3. Press **F5** to run the **"MovieGraph"** application.
 
 ![RunApplication](https://i.imgur.com/Wc5jDsd.png)
+![Run_Update](https://github.com/circles-arrows/blueprint41/assets/121929116/a24c6f90-69a9-4515-a0f4-8475a59e7f8d)
 
 You've successfully created, read, updated and deleted a `Movie` record. Next topic, we will change the way on how we get the `Movie` records by using [Blueprint41 query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query).
 
