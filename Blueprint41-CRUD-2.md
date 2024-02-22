@@ -449,8 +449,7 @@ static void Main(string[] args)
 
 3. Press **F5** to run the **"MovieGraph"** application.
 
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/f461fba5-7565-4c39-b14a-491299b9c403)
-
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/d719d153-bdc3-4f09-ba0c-1d5f42a9f98f)
 
 ### Get `Actors` from relationship and Add to a `Movie`
 
