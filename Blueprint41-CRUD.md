@@ -59,7 +59,7 @@ You've successfully set up your database and the database model. Next, you will 
             Movie toyStory = new Movie()
             {
                 title = "Toy Story 4",
-                tagline = "Welcome to the Real World",
+                tagline = "Get Ready To Hit The Road",
                 released = 2019
             };
 
