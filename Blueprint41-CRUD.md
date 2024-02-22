@@ -348,7 +348,7 @@ You've successfully deleted the `Movie` `"Cloud Atlas"`. Next is to update a `Mo
     actor.ActedMoviesWhere(roles: new string[] { "Thomas Anderson" })
          .Assign(roles: new string[] { "Thomas Anderson", "Neo", "The One" });
     ```
-   We can choose either option 1 or 4, because we only need to update the `ACTED_IN` relationship where the `roles` are **`"Thomas Anderson"`**.
+   We can choose either option 3 or 4, because we only need to update the `ACTED_IN` relationship where the `roles` are **`"Thomas Anderson"`**.
    
     ```csharp
     private static void UpdateRelationships()
