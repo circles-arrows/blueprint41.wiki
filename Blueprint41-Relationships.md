@@ -212,6 +212,6 @@ To update relationship values, use the `Assign(jsonNotation)` method.
 ![image](https://github.com/circles-arrows/blueprint41/assets/121929116/14332a56-8222-4fc0-8e37-ae49818d3c14)
 
 
-You've successfully load and updated an `ACTED_IN` relationship. Next topic, we will change the way on how we get the `Movie` records by using [Blueprint41 query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query).
+🎉 You've successfully load and updated an `ACTED_IN` relationship. Next topic, we will change the way on how we get the `Movie` records by using [Blueprint41 query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query).
 
 ### **Next :** [Blueprint41 Query](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Query)
