@@ -92,7 +92,7 @@ After updating the codes, build the **"MovieGraph"** project to check if there a
 
 As you can see, the `Movie` property names have not yet changed.
 
-6.  Comment the lines where these methods called `CreateMoviesAndActors`, `DeleteMovie`, `UpdateMovie` and `DisplayMoviesForActorName`. Leave the method `GetMoviesAndTheActors` uncommented, then press **F5** to run the **"MovieGraph"** application.
+6.  Comment other methods call except the `GetMoviesAndTheActors` method, then press **F5** to run the **"MovieGraph"** application.
 
 ![RunApplication](https://i.imgur.com/Wc5jDsd.png)
 
