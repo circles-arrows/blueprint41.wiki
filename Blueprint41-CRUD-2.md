@@ -203,7 +203,7 @@ static void Main(string[] args)
 
 3. Press **F5** to run the **"MovieGraph"** application.
 
-![Run_GetMoviesAndTheActors](https://i.imgur.com/vL7dsFx.png)
+![Run_GetMoviesAndTheActors](https://github.com/circles-arrows/blueprint41/assets/121929116/de552865-d9ac-4e7f-a389-3a6a3de852f9)
 
 After you've successfully displayed all the `Movie` records, next steps will guide you on how to delete a `Movie` record.
 
