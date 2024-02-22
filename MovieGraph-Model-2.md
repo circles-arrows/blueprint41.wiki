@@ -41,7 +41,7 @@ Define the other entities (**`Person`** and **`Genre`**). Write or copy the code
 
 ```csharp
 Entities.New("Person")
-        .AddProperty("name", typeof(string))
+        .AddProperty("name", typeof(string), IndexType.Unique)
         .AddProperty("born", typeof(int))
         .AddProperty("Uid", typeof(string), false, IndexType.Unique)
         .SetKey("Uid", true);
@@ -173,7 +173,7 @@ protected void Initial()
         .SetKey("Uid", true);
 
     Entities.New("Person")
-        .AddProperty("name", typeof(string))
+        .AddProperty("name", typeof(string), IndexType.Unique)
         .AddProperty("born", typeof(int))
         .AddProperty("Uid", typeof(string), false, IndexType.Unique)
         .SetKey("Uid", true);   
