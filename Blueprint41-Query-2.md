@@ -114,7 +114,7 @@ static void Main(string[] args)
 
 6. Press **F5** to run the **"MovieGraph"** application.
 
-![Blueprint41 Query](https://i.imgur.com/y4IZck7.png)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/ff20f010-4683-4d10-9304-fbb620ec4fad)
 
 7. Change the `actorName` parameter value to **"Johnny Depp"** on calling `DisplayMoviesForActorName(string)` method.
 
