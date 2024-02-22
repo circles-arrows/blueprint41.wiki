@@ -98,9 +98,9 @@ Voila! Your console application works perfectly again.
 
 7.   In the Neo4j browser, perform this statement `MATCH (r:RefactorVersion) RETURN r` to verify that your upgrade script `Version 1.0.1` has successfully executed in the database.
 
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/0dc8ab21-9b46-47ce-a7e4-b389d84e5ea4)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/cc2625cb-ec43-4aae-a955-f28824cdff2c)
 
-8.  Perform this statement `MATCH (n:Movie) RETURN n LIMIT 25`  in the Neo4j browser to check if the `Movie` entity successfully updated its property names.
+8.  Perform this statement `MATCH (n:Movie) RETURN n LIMIT 25` and `MATCH (n:Person) RETURN n LIMIT 25` in the Neo4j browser to check if the `Movie` and `Person` entity successfully updated its property names.
 
 ![image](https://github.com/circles-arrows/blueprint41/assets/121929116/7434ff97-3006-472b-95a0-1c241fdff18f)
 
