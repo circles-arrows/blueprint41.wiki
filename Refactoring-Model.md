@@ -39,20 +39,20 @@ To adjust the casing of the properties for the `Movie` and `Person` entity, go t
       </tr>
     </table>
 
-**Important:** Don't forget to set a `Version` attribute for the `RefactorProperties` method so that it will be included in the database update when running the application.
+    > ❗ **Important:** Don't forget to set a `Version` attribute for the `RefactorProperties` method so that it will be included in the database update when running the application.
 
-```csharp=
-[Version(1, 0, 1)]
-protected void RefactorProperties()
-{
-    Entities["Movie"].Properties["title"].Refactor.Rename("Title");
-    Entities["Movie"].Properties["tagline"].Refactor.Rename("Tagline");
-    Entities["Movie"].Properties["released"].Refactor.Rename("Released");
+    ```csharp
+    [Version(1, 0, 1)]
+    protected void RefactorProperties()
+    {
+        Entities["Movie"].Properties["title"].Refactor.Rename("Title");
+        Entities["Movie"].Properties["tagline"].Refactor.Rename("Tagline");
+        Entities["Movie"].Properties["released"].Refactor.Rename("Released");
 
-    Entities["Person"].Properties["name"].Refactor.Rename("Name");
-    Entities["Person"].Properties["born"].Refactor.Rename("Born");
-}
-```
+        Entities["Person"].Properties["name"].Refactor.Rename("Name");
+        Entities["Person"].Properties["born"].Refactor.Rename("Born");
+    }
+    ```
 
 2. After implementing the code for refactoring the datastore model, the next step is to generate the type-safe models based on the updated data store model. Make sure to Build the `MovieGraph.Model` and `Run Custom Tool` the `Generate.tt` on `MovieGraph.Generated`. See [generate type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model).
 
@@ -108,4 +108,4 @@ Voila! Your console application works perfectly again.
 
 ![Refactor_Person](https://i.imgur.com/p1c3lGF.png)
 
-Congratulations! You've executed your upgrade script and refactored the `Movie` and `Person` entity successfully.
+🎉 Congratulations! You've executed your upgrade script and refactored the `Movie` and `Person` entity successfully.
