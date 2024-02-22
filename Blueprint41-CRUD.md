@@ -317,6 +317,6 @@ You've successfully deleted the `Movie` `"Cloud Atlas"`. Next is to update a `Mo
 
 ![Run_Update](https://github.com/circles-arrows/blueprint41/assets/121929116/a24c6f90-69a9-4515-a0f4-8475a59e7f8d)
 
-You've successfully created, read, updated and deleted a `Movie` record. Next topic, we will discuss on how to load and update a [Blueprint41 relationships](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Relationships).
+You've successfully created, read, updated and deleted a `Movie` record. Next topic, we will discuss on how to load and update a [Blueprint41 relationship](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Relationships).
 
 ### **Next :** [Blueprint41 Relationships](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Relationships)
