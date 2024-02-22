@@ -8,28 +8,28 @@ Before your application can access the database using Blueprint41, you need to l
 
 1. On the `MovieGraph` project, select the file `Program.cs`, then include the following namespaces:
 
-```csharp
-using Blueprint41;
-using Blueprint41.Core;
-using neo4j = Blueprint41.Neo4j.Persistence.Driver.v5;
-using Domain.Data.Manipulation;
-using MovieGraph.Model;
-using Domain.Data.Query;
-```
+    ```csharp
+    using Blueprint41;
+    using Blueprint41.Core;
+    using neo4j = Blueprint41.Neo4j.Persistence.Driver.v5;
+    using Domain.Data.Manipulation;
+    using MovieGraph.Model;
+    using Domain.Data.Query;
+    ```
 
 2. In the `Main` method, set up the database connection, specify the database server and its authentication credentials.
 
-```csharp
-neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]", "[OPTIONAL_DATABASE_NAME]");
-PersistenceProvider.CurrentPersistenceProvider = driver;
-```
+    ```csharp
+    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]", "[OPTIONAL_DATABASE_NAME]");
+    PersistenceProvider.CurrentPersistenceProvider = driver;
+    ```
 
 3. In the `Main` method, create an instance of your datastore model `DataStore` and call the `Execute` method to perform a database upgrade if it already exists or creates the database if it's not.
 
-```csharp
-Datastore model = new Datastore();
-model.Execute(true);
-```
+    ```csharp
+    Datastore model = new Datastore();
+    model.Execute(true);
+    ```
 
 You've successfully set up your database and the database model. Next, you will create data for the `Movie` and `Person` entity.
 
@@ -37,61 +37,61 @@ You've successfully set up your database and the database model. Next, you will 
 
 1. In the file `Program.cs`, create a static method `CreateMoviesAndActors` and in that method, create a transaction and instantiate the new objects for the `Movie` and `Person` entity.
 
-```csharp
-private static void CreateMoviesAndActors()
-{
-    using (Transaction.Begin(true))
+    ```csharp
+    private static void CreateMoviesAndActors()
     {
-        Movie matrix = new Movie()
+        using (Transaction.Begin(true))
         {
-            title = "The Matrix",
-            tagline = "Welcome to the Real World",
-            released = 1999
-        };
+            Movie matrix = new Movie()
+            {
+                title = "The Matrix",
+                tagline = "Welcome to the Real World",
+                released = 1999
+            };
 
-        Movie johnWick = new Movie()
-        {
-            title = "John Wick",
-            tagline = "Revenge is all he has left",
-            released = 2014
-        };
+            Movie johnWick = new Movie()
+            {
+                title = "John Wick",
+                tagline = "Revenge is all he has left",
+                released = 2014
+            };
 
-        Movie toyStory = new Movie()
-        {
-            title = "Toy Story 4",
-            tagline = "Welcome to the Real World",
-            released = 2019
-        };
+            Movie toyStory = new Movie()
+            {
+                title = "Toy Story 4",
+                tagline = "Welcome to the Real World",
+                released = 2019
+            };
 
-        Movie cloudAtlas = new Movie()
-        {
-            title = "Cloud Atlas",
-            tagline = "Everything is connected",
-            released = 2012
-        };
+            Movie cloudAtlas = new Movie()
+            {
+                title = "Cloud Atlas",
+                tagline = "Everything is connected",
+                released = 2012
+            };
 
-        Person keanu = new Person()
-        {
-            name = "Keanu Reeves",
-            born = 1964
-        };
+            Person keanu = new Person()
+            {
+                name = "Keanu Reeves",
+                born = 1964
+            };
 
-        Person laurence = new Person()
-        {
-            name = "Laurence Fishburne",
-            born = 1961
-        };              
+            Person laurence = new Person()
+            {
+                name = "Laurence Fishburne",
+                born = 1961
+            };              
 
-        Person tom = new Person()
-        {
-            name = "Tom Hanks",
-            born = 1956
-        };
+            Person tom = new Person()
+            {
+                name = "Tom Hanks",
+                born = 1956
+            };
         
-        Transaction.Commit();
+            Transaction.Commit();
+        }
     }
-}
-```
+    ```
 
 _**Important:** Always commit the transaction to persist the objects created._
 
