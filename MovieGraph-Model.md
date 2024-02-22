@@ -228,6 +228,6 @@ Start by creating the default **`FunctionalId`** for the **`MovieGraph`** projec
     }
     ```
 
-🎆 You've successfully created and defined the **`MovieGraph`** data store model. Next topic will guide you on how to [generate type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model) based on the entity that you have created in **`DataStore`** class.
+🎉 You've successfully created and defined the **`MovieGraph`** data store model. Next topic will guide you on how to [generate type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model) based on the entity that you have created in **`DataStore`** class.
 
 ### **Next :** [Generating Type-Safe Model](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model)
