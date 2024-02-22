@@ -93,9 +93,9 @@ You've successfully set up your database and the database model. Next, you will 
     }
     ```
 
-    _**Important:** Always commit the transaction to persist the objects created._
+    > ❗ _**Important:** Always commit the transaction to persist the objects created._
 
-    _**Note:** When having database changes, you should use the `Transaction.Begin(true)` else `Transaction.Begin()` when just having a query._
+    > 📝 _**Note:** When having database changes, you should use the `Transaction.Begin(true)` else `Transaction.Begin()` when just having a query._
 
 
 ### Creating Relationship for `Movie`, `Person` and `Genre` 
@@ -148,7 +148,7 @@ You have successfully created records of the `Movie` and `Person` entity.
 
 ![contains genre](https://github.com/circles-arrows/blueprint41/assets/121929116/ae6ff348-825f-47de-babb-d2091091319e)
 
-**Note:** _After creating the records, in the `Main` method, comment the line where the method `CreateMoviesAndActors` is called so that it won't create duplicate records._
+> 📝 **Note:** _After creating the records, in the `Main` method, comment the line where the method `CreateMoviesAndActors` is called so that it won't create duplicate records._
 
 ### Get `Movies` and its `Genres` and `Actors`
 
@@ -234,7 +234,7 @@ After you've successfully displayed all the `Movie` records, next steps will gui
 
 2. In the `Main` method, call the `DeleteMovie` method after the `CreateMoviesAndActors` method and before the `GetMoviesAndTheActors` method. 
 
-    **Note:** _Comment the line where the method `GetMoviesAndTheActors` is called so that it won't display the other movie records._ 
+    > 📝 **Note:** _Comment the line where the method `GetMoviesAndTheActors` is called so that it won't display the other movie records._ 
 
     ```csharp
     static void Main(string[] args)
