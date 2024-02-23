@@ -86,6 +86,10 @@ You've successfully set up your database and the database model. Next, you will 
 
     > 📝 _**Note:** When having database changes, you should use the `Transaction.Begin(true)` else `Transaction.Begin()` when just having a query._
 
+    Add missing `using` directive.
+
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/bfd657ac-6b93-4be4-8ecc-79a679e3ed72)
+
 
 ### Creating Relationship for `Movie`, `Person` and `Genre` 
 
@@ -173,8 +177,8 @@ You have successfully created records of the `Person`, `Movie` and `Genre` entit
     ```csharp
     static void Main(string[] args)
     {
-        neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
-        PersistenceProvider.CurrentPersistenceProvider = driver;
+        Driver.Neo4jPersistenceProvider provider = new Driver.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+        PersistenceProvider.CurrentPersistenceProvider = provider ;
 
         Datastore model = new Datastore();
         model.Execute(true);
@@ -226,7 +230,7 @@ After you've successfully displayed all the `Movie` records, next steps will gui
     ```csharp
     static void Main(string[] args)
     {
-        neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+        Driver.Neo4jPersistenceProvider driver = new Driver.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
         PersistenceProvider.CurrentPersistenceProvider = driver;
 
         Datastore model = new Datastore();
@@ -282,7 +286,7 @@ You've successfully deleted the `Movie` `"Cloud Atlas"`. Next is to update a `Mo
     ```csharp
     static void Main(string[] args)
     {
-        neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+        Driver.Neo4jPersistenceProvider driver = new Driver.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
         PersistenceProvider.CurrentPersistenceProvider = driver;
 
         Datastore model = new Datastore();
