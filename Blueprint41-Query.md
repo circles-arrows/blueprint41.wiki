@@ -86,8 +86,8 @@ You've successfully created the method `DisplayMoviesForActorName(string)` that 
     ```csharp
     static void Main(string[] args)
     {
-        neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
-        PersistenceProvider.CurrentPersistenceProvider = driver;
+        Driver.Neo4jPersistenceProvider provider = new Driver.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+        PersistenceProvider.CurrentPersistenceProvider = provider;
 
         Datastore model = new Datastore();
         model.Execute(true);
