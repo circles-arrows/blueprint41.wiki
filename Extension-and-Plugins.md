@@ -23,7 +23,8 @@ Before getting started with Blueprint41 we must first install required plugins f
 * The project template will create **"{ProjectName}.Generated"** and **"{ProjectName}.Model"** projects.
 * **"{ProjectName}.Model"** project will contain your datastore model definition (`Datastore.cs`).
 * **"{ProjectName}.Generated"** project will contain all the generated type-safe models based on the datastore model definition in the **"{ProjectName}.Model"** project.
-	
+* **_"{ProjectName}"_** project is a console application that uses **Neo4j** or **Memgraph** driver.
+
 ### Installation
 
 You can download Blueprint41 visual studio extension [here](https://marketplace.visualstudio.com/items?itemName=Xirqlz.Blueprint41).
