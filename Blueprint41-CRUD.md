@@ -142,12 +142,10 @@ You've successfully set up your database and the database model. Next, you will 
 
 3.  Run the **"MovieGraph"** application. Select **Debug > Start Debugging** or press **F5**.
 
-You have successfully created records of the `Movie` and `Person` entity.
+You have successfully created records of the `Person`, `Movie` and `Genre` entity.
 
-![Create Records](https://github.com/circles-arrows/blueprint41/assets/121929116/94992055-51e3-420d-8dab-12151d6d38e6)
-
-![contains genre](https://github.com/circles-arrows/blueprint41/assets/121929116/ae6ff348-825f-47de-babb-d2091091319e)
-
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/5b170ee1-47d7-4696-b285-2c0aec5887cb)
+ 
 > 📝 **Note:** _After creating the records, in the `Main` method, comment the line where the method `CreateMoviesAndActors` is called so that it won't create duplicate records._
 
 ### Get `Movies` and its `Genres` and `Actors`
