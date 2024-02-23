@@ -1,7 +1,7 @@
 # Neo4j Plugins (Optional, you can skip this)
 Getting started with Blueprint41 we can install optional plugins for Neo4j.
 
-* **APOC (Awesome Procedures On Cypher)** - _To use older Neo4j versions, Blueprint41 needs APOC._ See [APOC: An Introduction to User-Defined Procedures and APOC](https://neo4j.com/blog/intro-user-defined-procedures-apoc). 
+* **APOC (Awesome Procedures On Cypher)** - _To use older Neo4j versions, Blueprint41 needs APOC._  See [APOC: An Introduction to User-Defined Procedures and APOC](https://neo4j.com/blog/intro-user-defined-procedures-apoc). 
 
 * **Blueprint41 Plugin** - contains Blueprint41 neo4j procedures (e.g auto-increment features of the [Functional ID](https://github.com/circles-arrows/functionalid/blob/master/README.md))
 
