@@ -106,4 +106,4 @@ Voila! Your console application works perfectly again.
 
 ![image](https://github.com/circles-arrows/blueprint41/assets/121929116/b769395c-97fe-4f99-9e90-a9c81ffb025a)
 
-🎉 Congratulations! You've executed your upgrade script and refactored the `Movie` and `Person` entity successfully.
+Congratulations! 🎉 You've executed your upgrade script and refactored the `Movie` and `Person` entity successfully.
