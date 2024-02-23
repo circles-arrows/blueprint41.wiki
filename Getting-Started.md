@@ -1,6 +1,4 @@
 # Get started with Blueprint41
- 
-Download the Neo4j [plugins](https://github.com/circles-arrows/blueprint41/wiki/Extension-and-Plugins#neo4j-plugins) required for Blueprint41.
 
 Install and [configure](https://github.com/circles-arrows/blueprint41/wiki/Extension-and-Plugins#blueprint41-visual-studio-extension) the [Blueprint41 extension](https://marketplace.visualstudio.com/items?itemName=Xirqlz.Blueprint41) for the project template in Visual Studio 2017, 2019 and 2022.
 
