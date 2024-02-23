@@ -3,7 +3,6 @@ This topic contains a step-by-step introduction to building a simple C# .NET con
 
 ## Prerequisites
 * Install [Neo4j](https://neo4j.com) server on your machine.
-* Download the Neo4j [plugins](https://github.com/circles-arrows/blueprint41/wiki/Extension-and-Plugins#neo4j-plugins).
 * Install the [Blueprint41 extension](https://marketplace.visualstudio.com/items?itemName=Xirqlz.Blueprint41) for Visual Studio project template.
 
 ## A simple console application
