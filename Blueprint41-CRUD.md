@@ -9,8 +9,8 @@ Before your application can access the database using Blueprint41, you need to l
 1. In the `Main` method, set up the database connection, specify the database server and its authentication credentials.
 
     ```csharp
-    neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]", "[OPTIONAL_DATABASE_NAME]");
-    PersistenceProvider.CurrentPersistenceProvider = driver;
+    Driver.Neo4jPersistenceProvider provider = new Driver.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]", "[OPTIONAL_DATABASE_NAME]");
+    PersistenceProvider.CurrentPersistenceProvider = provider;
     ```
 
 3. In the `Main` method, create an instance of your datastore model `DataStore` and call the `Execute` method to perform a database upgrade if it already exists or creates the database if it's not.
@@ -119,8 +119,8 @@ You've successfully set up your database and the database model. Next, you will 
     ```csharp
     static void Main(string[] args)
     {
-        neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
-        PersistenceProvider.CurrentPersistenceProvider = driver;
+        Driver.Neo4jPersistenceProvider provider = new Driver.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+        PersistenceProvider.CurrentPersistenceProvider = provider;
 
         Datastore model = new Datastore();
         model.Execute(true);
