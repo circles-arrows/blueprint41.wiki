@@ -310,4 +310,4 @@ You've successfully deleted the `Movie` `"Cloud Atlas"`. Next is to update a `Mo
 
 🎉 You've successfully created, read, updated and deleted a `Movie` record. Next topic, we will discuss on how to load and update a [relationship](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Relationships).
 
-### **Next :** [Bleuprint41 Relationships](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Relationships)
+### **Next :** [Blueprint41 Relationships](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-Relationships)
