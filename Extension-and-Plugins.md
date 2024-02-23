@@ -31,12 +31,12 @@ You can download Blueprint41 visual studio extension [here](https://marketplace.
 
 1. Installing Blueprint41 visual studio extension.
 
-![Blueprint41 VSIX](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Extensions-Plugins-01.png)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/9835cbe1-86a3-4d26-90da-a7c2aaa66e36)
 
 2. Updating configuration for Visual Studio.
 
-![Blueprint41 VSIX](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Extensions-Plugins-02.png)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/9f111469-3cc3-4291-aa81-2e4963b741d9)
 
 3. Installation Complete.
 
-![01-Blueprint41-VSIX](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Extensions-Plugins-03.png)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/4fc69782-e86f-44fe-a57b-07396c79e35d)
