@@ -16,39 +16,16 @@ In the **Project Name** text box, type "MovieGraph" and click the **Create** but
 
 ![Create Project](https://github.com/circles-arrows/blueprint41/assets/121929116/0ef267d8-7ca5-4b0b-9f3a-73bf8acb1ebc)
 
-2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `MovieGraph.Model` and `MovieGraph.Generated` and it has already the Blueprint41 NuGet package reference. 
+2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `MovieGraph.Model`, `MovieGraph.Generated` and `MovieGraph` console applicate and it has already the Blueprint41 NuGet package reference. 
 
 ![image](https://github.com/circles-arrows/blueprint41/assets/121929116/12202d8c-f978-4e6c-9962-e3b91c754e4c)
 
-   The `MovieGraph.Model` project contains a class `Datastore` which inherits from `Blueprint41`'s `DatastoreModel` and the `MovieGraph.Generated` project contains folders (Entities, Nodes, Relationships) and the "Generate.tt" file.
+   The `MovieGraph.Model` project contains a class `Datastore` which inherits from `Blueprint41`'s `DatastoreModel` and the `MovieGraph.Generated` project contains folders (Entities, Nodes, Relationships).
 
-3. Add new project "MovieGraph" console application. Select **File > Add > New Project** from the menu bar. In the _Add New Project*_ dialog, select the **Visual C#** node. Then select the **Console App (.NET Framework)** project template. In the **Name** text box, type "MovieGraph". Select the **Browse** button.
+3. Set the "MovieGraph" console application as startup project, right-click the "MovieGraph" project and click **Set as Startup Project**. The C# Console Application template automatically creates a class `Program` with a single method `Main`. `Main` is automatically executed by the runtime when it launches the application.
 
-![Add New Project](https://github.com/circles-arrows/blueprint41/assets/121929116/4ae7b4f8-1f91-4bc6-86b4-1dbf223eb285)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/80fe33af-e62c-495f-b106-0e71212fdb76)
 
-   Select the **MovieGraph** folder and click **Select Folder**. 
-
-![Folder](https://i.imgur.com/XU78Xwr.png)
-
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/02b61a21-bcaf-4889-8df1-2d3dedb8877d)
-
-In the _**Additional information**_ page, select the **Create** button to create the project.
-
-![Folder](https://github.com/circles-arrows/blueprint41/assets/121929116/f7de8c43-817e-4c80-af60-a8ace4d162d1)
-
-   Set the "MovieGraph" console application as startup project, right-click the "MovieGraph" project and click **Set as Startup Project**. The C# Console Application template automatically creates a class `Program` with a single method `Main`. `Main` is automatically executed by the runtime when it launches the application.
-
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/74f524d7-0a08-46c3-b57d-9f4cfe99c23b)
-
-4. Add References to `MovieGraph` Console Application. Right-click `MovieGraph` project, select **Add > Reference**. In the _Reference Manager*_ dialog, select **Projects** node, check the `MovieGraph.Generated` and `MovieGraph.Model` projects. Select the **OK** button.
-
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/7df8454c-ab3f-4739-bed3-20046b6721b9)
-
-  Add Blueprint41 Nuget package reference to "MovieGraph" Console Application.
-Select **Tools > NuGet Package Manager > Package Manager Console** from the menu bar. In the **NuGet Package Manager Console**, type `Install-Package Blueprint41` and wait until the Blueprint41 and necessary packages successfully installs.
-
-![Blueprint41 Solution](https://github.com/circles-arrows/blueprint41/assets/121929116/9c8e87b6-6ab2-4e05-b178-0cce220320cb)
-
-You've created the "MovieGraph" console application using the Blueprint41 project template and successfully added the project references and the Blueprint41 package on it. On the next topics, we'll discuss the step-by-step guide on how to create entities and [generating type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model).
+You've created the "MovieGraph" console application using the Blueprint41 project template. On the next topics, we'll discuss the step-by-step guide on how to create entities and [generating type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model).
 
 ### **Next :** [Defining the MovieGraph Model](https://github.com/circles-arrows/blueprint41/wiki/MovieGraph-Model)    
