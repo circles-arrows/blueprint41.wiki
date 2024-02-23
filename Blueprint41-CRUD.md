@@ -6,18 +6,7 @@ The following steps will guide you on how to create, read, update and delete an 
 
 Before your application can access the database using Blueprint41, you need to let it know where the database is, and what model of data that is stored in it.
 
-1. On the `MovieGraph` project, select the file `Program.cs`, then include the following namespaces:
-
-    ```csharp
-    using Blueprint41;
-    using Blueprint41.Core;
-    using neo4j = Blueprint41.Neo4j.Persistence.Driver.v5;
-    using Domain.Data.Manipulation;
-    using MovieGraph.Model;
-    using Domain.Data.Query;
-    ```
-
-2. In the `Main` method, set up the database connection, specify the database server and its authentication credentials.
+1. In the `Main` method, set up the database connection, specify the database server and its authentication credentials.
 
     ```csharp
     neo4j.Neo4jPersistenceProvider driver = new neo4j.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]", "[OPTIONAL_DATABASE_NAME]");
