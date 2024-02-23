@@ -12,7 +12,7 @@ Start by creating the default **`FunctionalId`** for the **`MovieGraph`** projec
 
 > ❗ _**Important:** Always set the **`FunctionalIds.Default`** to avoid issues when running the blueprint41._
 
-1. On the **`MovieGraph.Model`** project, select the file **`Datastore.cs`**. In the **`Initial`** method, write or copy the code below to provide the format for the default **`FunctionalId`**. For more details, see [Functional ID](https://github.com/circles-arrows/functionalid/blob/master/README.md).
+1. On the **`MovieGraph.Model`** project, select the file **`Datastore.cs`**. In the **`Initial`** method, uncomment the code below to provide the format for the default **`FunctionalId`**. For more details, see [Functional ID](https://github.com/circles-arrows/functionalid/blob/master/README.md).
 
     ```csharp
     FunctionalIds.Default = FunctionalIds.New("Shared", "SH_", IdFormat.Numeric, 0);
