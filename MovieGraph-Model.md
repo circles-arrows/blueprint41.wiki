@@ -161,8 +161,15 @@ Start by creating the default **`FunctionalId`** for the **`MovieGraph`** projec
 
     >❗ _**Important:** Make sure you have set the **`HasStaticData`** to **`true`** for the **`Genre`** entity._
 
+## Event Handlers (Optional)
+5. You can subscribe your event handlers in the `SubscribeEventHandlers` method. See code below for example:
+
+    ```csharp
+    Entities["Movie"].Events.OnAfterSave += (s,e) => Console.WriteLine($"Added New Movie with Uid: { e.Entity.Properties["Uid"].GetValue((OGM)s) }");
+    ```
+
 ## Movie Graph Model
-5. Below is the final code for the definition of the **`MovieGraph`** data store model.
+6. Below is the final code for the definition of the **`MovieGraph`** data store model.
 
     ```csharp
     protected void Initial()
