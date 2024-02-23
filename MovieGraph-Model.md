@@ -2,7 +2,7 @@
 
 In this topic, you will define the **`MovieGraph`** data store model, create entities, relationships and static data.
 
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/ae02e014-284d-451b-87c1-412cf5200a96)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/7ea7f4db-097a-49f0-84a6-af9748d71f7b)
 
 Start by creating the default **`FunctionalId`** for the **`MovieGraph`** project.
 
