@@ -178,7 +178,7 @@ You have successfully created records of the `Person`, `Movie` and `Genre` entit
     static void Main(string[] args)
     {
         Driver.Neo4jPersistenceProvider provider = new Driver.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
-        PersistenceProvider.CurrentPersistenceProvider = provider ;
+        PersistenceProvider.CurrentPersistenceProvider = provider;
 
         Datastore model = new Datastore();
         model.Execute(true);
@@ -230,8 +230,8 @@ After you've successfully displayed all the `Movie` records, next steps will gui
     ```csharp
     static void Main(string[] args)
     {
-        Driver.Neo4jPersistenceProvider driver = new Driver.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
-        PersistenceProvider.CurrentPersistenceProvider = driver;
+        Driver.Neo4jPersistenceProvider provider = new Driver.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+        PersistenceProvider.CurrentPersistenceProvider = provider;
 
         Datastore model = new Datastore();
         model.Execute(true);
@@ -286,8 +286,8 @@ You've successfully deleted the `Movie` `"Cloud Atlas"`. Next is to update a `Mo
     ```csharp
     static void Main(string[] args)
     {
-        Driver.Neo4jPersistenceProvider driver = new Driver.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
-        PersistenceProvider.CurrentPersistenceProvider = driver;
+        Driver.Neo4jPersistenceProvider provider = new Driver.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
+        PersistenceProvider.CurrentPersistenceProvider = provider;
 
         Datastore model = new Datastore();
         model.Execute(true);
