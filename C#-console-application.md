@@ -8,9 +8,9 @@ This topic contains a step-by-step introduction to building a simple C# .NET con
 ## A simple console application
 Begin by creating a "MovieGraph" project solution. Follow these steps:
 
-1. Launch Visual Studio. Select **File > New > Project** from the menu bar. In the _New Project*_ dialog, search the **Blueprint41** project template and click **Next**. 
+1. Launch Visual Studio. Select **File > New > Project** from the menu bar. In the _New Project*_ dialog, search the **Blueprint41** project template, select *Blueprint41 for Neo4j Application* and click **Next**. 
 
-![New Project](https://github.com/circles-arrows/blueprint41/assets/121929116/974c7bfb-f4ad-4c49-9f00-b4c9a89e4a4d)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/b6346718-4811-4fa5-b6e8-795c83e3e77f)
 
 In the **Project Name** text box, type "MovieGraph" and click the **Create** button.
 
@@ -18,7 +18,7 @@ In the **Project Name** text box, type "MovieGraph" and click the **Create** but
 
 2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `MovieGraph.Model` and `MovieGraph.Generated` and it has already the Blueprint41 NuGet package reference. 
 
-![Blueprint41 Solution](https://github.com/circles-arrows/blueprint41/assets/121929116/fa5aeb5d-629e-422b-9f86-244cd337f14f)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/12202d8c-f978-4e6c-9962-e3b91c754e4c)
 
    The `MovieGraph.Model` project contains a class `Datastore` which inherits from `Blueprint41`'s `DatastoreModel` and the `MovieGraph.Generated` project contains folders (Entities, Nodes, Relationships) and the "Generate.tt" file.
 
