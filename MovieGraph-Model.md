@@ -167,7 +167,10 @@ Start by creating the default **`FunctionalId`** for the **`MovieGraph`** projec
     ```csharp
     protected void Initial()
     {
-        FunctionalIds.Default = FunctionalIds.New("Shared", "SH_", IdFormat.Numeric, 0);
+        FunctionalIds.Default = FunctionalIds.UUID;
+
+        // To use auto-increment id instead of guid, use the code below instead.
+        //FunctionalIds.Default = FunctionalIds.New("Shared", "SH_", IdFormat.Numeric, 0);
 
 
         Entities.New("Movie")
