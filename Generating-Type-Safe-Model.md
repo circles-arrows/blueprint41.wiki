@@ -4,7 +4,7 @@ When generating the type-safe models, codes will be generated based on your `Dat
 
 1. Build the `MovieGraph.Model` project to generate type-safe generated models.
 
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/b4c5ac36-3a18-4500-9fb2-7eb46d21ea7b)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/22facd3f-3ca9-43d0-8f80-8e3a6f463cf1)
 
 2. On the `MovieGraph.Generated` project, expand the folders to see the generated files.
 
