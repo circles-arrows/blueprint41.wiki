@@ -8,7 +8,7 @@ When generating the type-safe models, codes will be generated based on your `Dat
 
 2. On the `MovieGraph.Generated` project, expand the folders to see the generated files.
 
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/1c967bb2-7ea5-4507-b728-b61f3c153ed2)
+![image](https://github.com/circles-arrows/blueprint41/assets/121929116/2efda934-e1de-4671-bd2e-d5ea5b25d759)
 
 🎉 You've successfully generated the type-safe models from blueprint41 data store model.
 You haven’t yet created a new instance of a blueprint41 entity. Next topic will guide you on how to [create, retrieve, manipulate and delete a node](https://github.com/circles-arrows/blueprint41/wiki/Blueprint41-CRUD).
