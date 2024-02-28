@@ -16,7 +16,7 @@ In the **Project Name** text box, type "MovieGraph" and click the **Create** but
 
 ![Create Project](https://github.com/circles-arrows/blueprint41/assets/121929116/0ef267d8-7ca5-4b0b-9f3a-73bf8acb1ebc)
 
-2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `MovieGraph.Model`, `MovieGraph.Generated` and `MovieGraph` console applicate and it has already the Blueprint41 NuGet package reference. 
+2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `MovieGraph.Model`, `MovieGraph.Generated` and `MovieGraph` console application and it has already the `Blueprint41.Neo4jDriver` NuGet package reference. 
 
 ![image](https://github.com/circles-arrows/blueprint41/assets/121929116/12202d8c-f978-4e6c-9962-e3b91c754e4c)
 
