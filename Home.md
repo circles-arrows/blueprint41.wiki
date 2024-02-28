@@ -1,6 +1,6 @@
 ### What is Blueprint41?
 
-**.NET ORM for Neo4j Graph Database**
+**.NET ORM for Neo4j and Memgraph Database**
 
 It has support for defining the object model as a schema. 
 It supports refactor scripts written in CSharp, which you can add to your project. 
