@@ -9,7 +9,7 @@ It also supports the generation of type-safe data objects, so you know at compil
 
 ### Who should use Blueprint41?
 - You are a DOT NET developer
-- You want to write an application that uses Neo4j
+- You want to write an application that uses **Neo4j** or **Memgraph**
 
 ### Why should I use Blueprint41?
 - It will map your graph to objects, just like an ORM
