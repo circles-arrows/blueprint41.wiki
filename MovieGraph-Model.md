@@ -165,7 +165,7 @@ Start by creating the default **`FunctionalId`** for the **`MovieGraph`** projec
 5. You can subscribe your event handlers in the `SubscribeEventHandlers` method. See code below for example:
 
     ```csharp
-    Entities["Movie"].Events.OnAfterSave += (s,e) => Console.WriteLine($"Added New Movie with Uid: { e.Entity.Properties["Uid"].GetValue((OGM)s) }");
+    Entities["Movie"].Events.OnAfterSave += (s,e) => Console.WriteLine($"Added New Movie with Uid: { e.Entity.Properties["Uid"].GetValue((Blueprint41.Core.OGM)s) }");
     ```
 
 ## Movie Graph Model
