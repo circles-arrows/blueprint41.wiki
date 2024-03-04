@@ -14,7 +14,15 @@ Getting started with Blueprint41 we can install optional plugins for Neo4j.
 2. Put the plugins (jar-file) into your `<neo4j-home>\plugins` folder (e.g `C:\neo4j\plugins`).
 3. Start the neo4j service.
 
-**Important:** When using Neo4j 3.2 and above, security for procedures and functions has increased. To allow procedures, edit the configuration file `<neo4j-home>\conf\neo4j.conf` with `dbms.security.procedures.unrestricted=apoc.*,blueprint41.*`. See [Neo4j APOC Procedures](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#_notices).
+> ℹ️ **Important:** When using Neo4j 3.2 and above, security for procedures and functions has increased. To allow procedures, edit the configuration file `<neo4j-home>\conf\neo4j.conf` with `dbms.security.procedures.unrestricted=apoc.*,blueprint41.*`. See [Neo4j APOC Procedures](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#_notices).
+
+# Memgraph Configuration
+
+ If you are using Memgraph you need to add the following configuration:
+
+```
+--storage-enable-schema-metadata=true
+```
 
 ***
 
