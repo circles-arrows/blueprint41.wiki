@@ -2,9 +2,9 @@
 
 ## Prerequisites
 
-Before installing Graph Modeller tool, we need to have the **[Microsoft .NET Framework](https://www.microsoft.com/en-us/download/details.aspx?id=30653)** (version **4.7.1** or higher) installed.
+Before installing Graph Modeller tool, we need to have the **[Microsoft .NET Framework](https://go.microsoft.com/fwlink/?LinkId=2085155)** (version **4.8** or higher) installed.
 
-[Download](https://www.blueprint41.com/download/Blueprint41ModellerSetup.exe) and install Graph Modeller to get started.
+[Download](https://github.com/circles-arrows/blueprint41/releases/download/ModellerVersion_v1.10.0/Blueprint41Modeller-v1.10.0.msi) and install Graph Modeller to get started.
 
 ## The "MovieGraph" Dataset
 
