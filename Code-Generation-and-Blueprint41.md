@@ -36,11 +36,9 @@ In this tutorial, we will see how to generate codes and use it on a Blueprint41 
 
 ![Code Generation](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/52-GraphModeller.png)
 
-8. Rebuild the **"MovieGraph.Model"** project.
+8. Rebuild the **"MovieGraph.Model"** project to generate type-safe generated models..
 
 ![Rebuild Project](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/55-GraphModeller.png)
-
-9. On the **"MovieGraph.Generated"**, select the file **"Generate.tt"** and perform **"Run Custom Tool"** to generate codes.
 
 ![Code Generation](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/53-GraphModeller.png)
 
@@ -48,30 +46,30 @@ As you can see, you have now the generated files based on the graph modeller's g
 
 ![Code Generation](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/54-GraphModeller.png)
 
-10. Rebuild the **"MovieGraph.Generated"** project.
+9. Rebuild the **"MovieGraph.Generated"** project.
 
-11. Now, let's use our datastore **``MovieGraph.Model``**. Add a new project "MovieGraph" console application. Select **File > Add > New Project** from the menu bar. In the _Add New Project*_ dialog, select the **Visual C#** node. Then select the **Console App (.NET Framework)** project template. In the **Name** text box, type "MovieGraph". Select the **Browse** button.
+10. Now, let's use our datastore **``MovieGraph.Model``**. Add a new project "MovieGraph" console application. Select **File > Add > New Project** from the menu bar. In the _Add New Project*_ dialog, select the **Visual C#** node. Then select the **Console App (.NET Framework)** project template. In the **Name** text box, type "MovieGraph". Select the **Browse** button.
 
 ![Code Generation](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/70-GraphModeller.png)
 
-12. Select the **MovieGraph** folder and click **Select Folder**. In the _Add New Project*_ dialog, select the **OK** button to create the project.
+11. Select the **MovieGraph** folder and click **Select Folder**. In the _Add New Project*_ dialog, select the **OK** button to create the project.
 
 ![Code Generation](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/71-GraphModeller.png)
 
-13. Set the "MovieGraph" console application as a startup project, right-click the "MovieGraph" project and click **Set as StartUp Project**.
+12. Set the "MovieGraph" console application as a startup project, right-click the "MovieGraph" project and click **Set as StartUp Project**.
 
 ![Code Generation](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/72-GraphModeller.png)
 
-14. Add References to `MovieGraph` Console Application. Right-click `MovieGraph` project, select **Add > Reference**. In the _Reference Manager*_ dialog, select **Projects** node, check the `MovieGraph.Generated` and `MovieGraph.Model` projects. Select the **OK** button.
+13. Add References to `MovieGraph` Console Application. Right-click `MovieGraph` project, select **Add > Reference**. In the _Reference Manager*_ dialog, select **Projects** node, check the `MovieGraph.Generated` and `MovieGraph.Model` projects. Select the **OK** button.
 
 ![Code Generation](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/73-GraphModeller.png)
 
-15. Add Blueprint41 Nuget package reference to "MovieGraph" Console Application. 
+14. Add Blueprint41 Nuget package reference to "MovieGraph" Console Application. 
 Select **Tools > NuGet Package Manager > Package Manager Console** from the menu bar. In the **NuGet Package Manager Console**, type `Install-Package Blueprint41` and wait until the Blueprint41 package successfully installs.
 
 ![Code Generation](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/74-GraphModeller.png)
 
-16. After you've created the "MovieGraph" project, select the file `Program.cs`, then include the following namespaces: 
+15. After you've created the "MovieGraph" project, select the file `Program.cs`, then include the following namespaces: 
 
 ```csharp
 using Blueprint41;
@@ -82,21 +80,21 @@ using MovieGraph.Model;
 using System;
 ```
 
-17. On the `Main` method, setup your neo4j database connection. Specify the database server and its authentication credentials.
+16. On the `Main` method, setup your neo4j database connection. Specify the database server and its authentication credentials.
 
 ```csharp
     PersistenceProvider.CurrentPersistenceProvider =
         new Neo4JPersistenceProvider($"bolt://localhost:7687", $"neo4j", $"neo");
 ```
 
-18. On the `Main` method, create an instance of your datastore `MovieGraph.Model` and call the `Execute` method to perform a database upgrade if it exists or creates the database if it's not.
+17. On the `Main` method, create an instance of your datastore `MovieGraph.Model` and call the `Execute` method to perform a database upgrade if it exists or creates the database if it's not.
 
 ```csharp
     Datastore model = new Datastore();
     model.Execute(true);
 ```
 
-19. To insert records on `MovieGraph` database, create the `InsertRecords` method.
+18. To insert records on `MovieGraph` database, create the `InsertRecords` method.
 
 ```csharp
 private static void InsertRecords()
@@ -172,7 +170,7 @@ private static void InsertRecords()
 }
 ```
 
-20. Invoke the `InsertRecords` method from the `Main` method.
+19. Invoke the `InsertRecords` method from the `Main` method.
 
 ```csharp
 static void Main(string[] args)
@@ -191,11 +189,11 @@ static void Main(string[] args)
 }
 ```
 
-21. Rebuild the solution and run the `MovieGraph` application.
+20. Rebuild the solution and run the `MovieGraph` application.
 
 ![Code Generation](https://raw.githubusercontent.com/circles-arrows/blueprint41/master/Documentation/Graph%20Modeller/75-GraphModeller.png)
 
-22. Open the Neo4j browser and execute the following script:
+21. Open the Neo4j browser and execute the following script:
 
 ```csharp
 MATCH p=()-->() RETURN p LIMIT 25
