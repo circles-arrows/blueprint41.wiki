@@ -54,7 +54,7 @@ To adjust the casing of the properties for the `Movie` and `Person` entity, go t
     }
     ```
 
-2. After implementing the code for refactoring the datastore model, the next step is to generate the type-safe models based on the updated data store model. Make sure to Build the `MovieGraph.Model` and `Run Custom Tool` the `Generate.tt` on `MovieGraph.Generated`. See [generate type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model).
+2. After implementing the code for refactoring the datastore model, the next step is to generate the type-safe models based on the updated data store model. Make sure to Build the `MovieGraph.Model` project to generate type-safe generated models. See [generate type-safe models](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model).
 
 3.  Run the **"MovieGraph"** application. Select **Debug > Start Debugging** or you can press **F5**.
 
