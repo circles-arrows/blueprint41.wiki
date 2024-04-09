@@ -83,7 +83,7 @@ You've successfully set up your database and the database model. Next, you will 
     ```
 
     > ❗ _**Important:** Always commit the transaction to persist the objects created._
-
+    >
     > 📝 _**Note:** When having database changes, you should use the `Transaction.Begin(true)` else `Transaction.Begin()` when just having a query._
 
     Add missing `using` directive.
