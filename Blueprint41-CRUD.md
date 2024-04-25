@@ -82,13 +82,16 @@ You've successfully set up your database and the database model. Next, you will 
     }
     ```
 
-    > ❗ _**Important:** Always commit the transaction to persist the objects created._
-    >
-    > 📝 _**Note:** When having database changes, you should use the `Transaction.Begin(true)` else `Transaction.Begin()` when just having a query._
+> [!Note] 
+> Always commit the transaction to persist the objects created.
 
-    Add missing `using` directive.
+> [!Note] 
+> When having database changes, you should use the `Transaction.Begin(true)` else `Transaction.Begin()` when just having a query.
 
-![image](https://github.com/circles-arrows/blueprint41/assets/121929116/bfd657ac-6b93-4be4-8ecc-79a679e3ed72)
+
+&nbsp;&nbsp;&nbsp;Add missing `using` directive.
+
+&nbsp;&nbsp;&nbsp;![image](https://github.com/circles-arrows/blueprint41/assets/121929116/bfd657ac-6b93-4be4-8ecc-79a679e3ed72)
 
 
 ### Creating Relationship for `Movie`, `Person` and `Genre` 
@@ -139,7 +142,8 @@ You have successfully created records of the `Person`, `Movie` and `Genre` entit
 
 ![image](https://github.com/circles-arrows/blueprint41/assets/121929116/5b170ee1-47d7-4696-b285-2c0aec5887cb)
  
-> 📝 **Note:** _After creating the records, in the `Main` method, comment the line where the method `CreateMoviesAndActors` is called so that it won't create duplicate records._
+> [!Note]
+> After creating the records, in the `Main` method, comment the line where the method `CreateMoviesAndActors` is called so that it won't create duplicate records.
 
 ### Get `Movies` and its `Genres` and `Actors`
 
@@ -225,9 +229,10 @@ After you've successfully displayed all the `Movie` records, next steps will gui
 
 2. In the `Main` method, call the `DeleteMovie` method after the `CreateMoviesAndActors` method and before the `GetMoviesAndTheActors` method. 
 
-    > 📝 **Note:** _Comment the line where the method `GetMoviesAndTheActors` is called so that it won't display the other movie records._ 
+> [!Note]
+> Comment the line where the method `GetMoviesAndTheActors` is called so that it won't display the other movie records.
 
-    ```csharp
+```csharp
     static void Main(string[] args)
     {
         Driver.Neo4jPersistenceProvider provider = new Driver.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
@@ -244,7 +249,7 @@ After you've successfully displayed all the `Movie` records, next steps will gui
 
         Console.ReadKey();
     }
-    ```
+```
 
 3. Press **F5** to run the **"MovieGraph"** application.
 
