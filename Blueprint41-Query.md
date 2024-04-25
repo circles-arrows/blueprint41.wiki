@@ -81,9 +81,10 @@ You've successfully created the method `DisplayMoviesForActorName(string)` that 
     DisplayMoviesForActorName("Keanu Reeves");
     ```
 
-    > 📝  _**Note:** Comment other the method calls except `DisplayMoviesForActorName("Keanu Reeves")`._
+> [!Note]
+> Comment other the method calls except `DisplayMoviesForActorName("Keanu Reeves")`.
 
-    ```csharp
+```csharp
     static void Main(string[] args)
     {
         Driver.Neo4jPersistenceProvider provider = new Driver.Neo4jPersistenceProvider("bolt://localhost:7687", "[USERNAME_HERE]", "[PASSWORD_HERE]");
@@ -110,7 +111,7 @@ You've successfully created the method `DisplayMoviesForActorName(string)` that 
     
         Console.ReadKey();
     }
-    ```
+```
 
 6. Press **F5** to run the **"MovieGraph"** application.
 
