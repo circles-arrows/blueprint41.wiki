@@ -64,10 +64,10 @@ Start by creating the default **`FunctionalId`** for the **`MovieGraph`** projec
 > For the **`Genre`** entity, set the **`HasStaticData`** to **`true`**, so that it can contain static data.
 
 > [!Important]
-> A Key is inherent to the Entity. The Entity can acquire Key from a Base class or another Entity. In the **`AddProperty`** method, you must specify its **`IndexType`** as **`Unique`**. Perform the **`SetKey`** method and pass the property name as the first argument and set the second argument as a boolean value to allow auto-generated key or not._
+> A Key is inherent to the Entity. The Entity can acquire Key from a Base class or another Entity. In the **`AddProperty`** method, you must specify its **`IndexType`** as **`Unique`**. Perform the **`SetKey`** method and pass the property name as the first argument and set the second argument as a boolean value to allow auto-generated key or not.
 
 > [!Warning]
-> Neo4j has a reserved property name **`Id`**. Don't add **`Id`** as property so that it won't experience unexpected behaviours._
+> Neo4j has a reserved property name **`Id`**. Don't add **`Id`** as property so that it won't experience unexpected behaviours.
 
 ## Relationships
 
@@ -94,8 +94,7 @@ Start by creating the default **`FunctionalId`** for the **`MovieGraph`** projec
     }
     ```
 
-> [!Note]
-> More on [Generating Type-Safe Model](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model)
+    > 📝 **Note** More on [Generating Type-Safe Model](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model)
 
 
     The **`Relations.New(Entity, Entity, string, string)`** method will create a relationship between the **`Person`** and the **`Movie`** entity.
