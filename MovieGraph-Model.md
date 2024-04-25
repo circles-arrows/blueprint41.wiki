@@ -10,7 +10,8 @@ Start by creating the default **`FunctionalId`** for the **`MovieGraph`** projec
 
 **Functional Id** is responsible for generating custom unique Id for a specific entity or node. The default functional ID will be used automatically to every entity that doesn’t have its own.
 
-> ❗ _**Important:** Always set the **`FunctionalIds.Default`** to avoid issues when running the blueprint41._
+> [!Important]
+> Always set the **`FunctionalIds.Default`** to avoid issues when running the blueprint41._
 
 1. On the **`MovieGraph.Model`** project, select the file **`Datastore.cs`**. In the **`Initial`** method, the default **`Functional Id`** uses guid. 
 
@@ -23,7 +24,8 @@ Start by creating the default **`FunctionalId`** for the **`MovieGraph`** projec
     FunctionalIds.Default = FunctionalIds.New("Shared", "SH_", IdFormat.Numeric, 0);
     ```
 
-> 📝 **Note:** Remove the line of code that will throw **`NotImplementedException`**.
+> [!Note]
+> Remove the line of code that will throw **`NotImplementedException`**.
 
 ## Entities
 
@@ -58,11 +60,14 @@ Start by creating the default **`FunctionalId`** for the **`MovieGraph`** projec
             .AddProperty("Name", typeof(string), false);
     ```
 
-    > 📝 **Note:** For the **`Genre`** entity, set the **`HasStaticData`** to **`true`**, so that it can contain static data.
+> [!Note]
+> For the **`Genre`** entity, set the **`HasStaticData`** to **`true`**, so that it can contain static data.
 
-    >❗  _**Important:** A Key is inherent to the Entity. The Entity can acquire Key from a Base class or another Entity. In the **`AddProperty`** method, you must specify its **`IndexType`** as **`Unique`**. Perform the **`SetKey`** method and pass the property name as the first argument and set the second argument as a boolean value to allow auto-generated key or not._
+> [!Important]
+> A Key is inherent to the Entity. The Entity can acquire Key from a Base class or another Entity. In the **`AddProperty`** method, you must specify its **`IndexType`** as **`Unique`**. Perform the **`SetKey`** method and pass the property name as the first argument and set the second argument as a boolean value to allow auto-generated key or not._
 
-    > ⚠️ _**Warning:** Neo4j has a reserved property name **`Id`**. Don't add **`Id`** as property so that it won't experience unexpected behaviours._
+> [!Warning]
+> Neo4j has a reserved property name **`Id`**. Don't add **`Id`** as property so that it won't experience unexpected behaviours._
 
 ## Relationships
 
@@ -89,7 +94,8 @@ Start by creating the default **`FunctionalId`** for the **`MovieGraph`** projec
     }
     ```
 
-    > ℹ️ More on [Generating Type-Safe Model](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model)
+> [!Note]
+> More on [Generating Type-Safe Model](https://github.com/circles-arrows/blueprint41/wiki/Generating-Type-Safe-Model)
 
 
     The **`Relations.New(Entity, Entity, string, string)`** method will create a relationship between the **`Person`** and the **`Movie`** entity.
@@ -159,7 +165,8 @@ Start by creating the default **`FunctionalId`** for the **`MovieGraph`** projec
     Entities["Genre"].Refactor.CreateNode(new { Uid = "15", Name = "Thriller" });
     ```
 
-    >❗ _**Important:** Make sure you have set the **`HasStaticData`** to **`true`** for the **`Genre`** entity._
+> [!Important]
+> Make sure you have set the **`HasStaticData`** to **`true`** for the **`Genre`** entity._
 
 ## Event Handlers (Optional)
 5. You can subscribe your event handlers in the `SubscribeEventHandlers` method. See code below for example:
