@@ -85,7 +85,7 @@ You've successfully set up your database and the database model. Next, you will 
 > [!Note] 
 > Always commit the transaction to persist the objects created.
 
-> [!Note] 
+> [!Important] 
 > When having database changes, you should use the `Transaction.Begin(true)` else `Transaction.Begin()` when just having a query.
 
 
